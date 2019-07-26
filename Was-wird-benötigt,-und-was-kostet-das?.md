@@ -8,10 +8,3 @@ Um eine Kommunikation mit dem Regler aufzubauen, wird folgendes benötigt:
 Als Werkzeug wird ein **Lötkoben mit dem üblichen Lötzubehör** benötigt (zm Anlöten des Kabels an die Buchsenleiste oder direkt an den TTL-Adapter).
 
 Wenn man irgendwo also noch ein altes Netzwerkkabel herumzuliegen hat, betragen die Kosten mit einem Elfin-Adapter also gerade einmal **~10-15 Euro** und etwas Bastelzeit.
-
-Hinweis:
-Bei Unix-basierten Systemen (z.B. Rasbian, Debian, Ubuntu etc) kann man sich mit bordmitteln die viruelle Schittstelle erstellen (siehe Seite zur Installation).
- 
-Für Windows liefern einige Adapterhersteller bereits entsprechende Treiber für eine virtuelle Schnittstellen mit (z.B. die Windows-Software VCOM). Hier ist nach Angaben einiger Nutzer zu beachten, dass kein zu hoher COM-Port für die Schnittstelle gewählt wird (bei einem User funktionierte COM14 nicht; nach Umstellung auf COM1 lief dann alles problemlos).
-
-Ein guter Test unter Windows ist das kostenlose Trovis View: Adapter mittels Kabeln mit Regler sowie LAN/USB verbinden, Virtuellen Port COMx erstellen, Trovis View auf COMx einstellen, Regler auslesen --> wenn kein Fehler kommt, ist alles ok).
