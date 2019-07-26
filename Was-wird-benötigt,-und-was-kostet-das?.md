@@ -4,7 +4,7 @@ Um eine Kommunikation mit dem Regler aufzubauen, wird folgendes benötigt:
 * ein serielles Kabel (Marke 'Eigenbau') für die Verbindung des Adapters mit der seitliche Buchse am Gerät,
 * eine virtuelle Software-Schnittstelle, über die der Computer (z.B. Raspi, NAS oder PC) mit dem Regler kommuniziert.
 
-Wenn man irgendwo noch ein altes netzwerkkabel herumzuliegen hat, betragen die Kosten beim Elfin-Adapter also gerade einmal ~10€ und etwas Bastelzeit.
+Wenn man irgendwo also noch ein altes Netzwerkkabel für die serielle Verbindung herumzuliegen hat, betragen die Kosten mit einem Elfin-Adapter also gerade einmal ~10€ und etwas Bastelzeit.
 
 Hinweis:
 Bei Unix-basierten Systemen (z.B. Rasbian, Debian, Ubuntu etc) kann man sich mit bordmitteln die viruelle Schittstelle erstellen (siehe Seite zur Installation).
