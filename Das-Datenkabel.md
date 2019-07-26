@@ -1,3 +1,13 @@
+# Ein geeignetes Kabel suchen
+
+Als Datenkabel eignet sich ein altes Netzwerk- oder Telefonkabel mit 8 Pins. Empfohlen wird eine Kabellänge von max. 50 cm; längere Kabel können, müssen aber nicht funktionieren. Vielleicht kann man die Kabellänge durch Beschaltung von RTS/CTS erhöhen - das habe ich aber nicht ausprobiert.
+
+Das Kabel bei ca. 50 cm abkneifen und abisolieren, danach die Farben der Pins 2, 3, 6 und 7 herausfinden und notieren (Sichtprüfung reicht meist nicht, also möglichst ein Multimeter oder einen Durchgangsprüfer verwenden).
+
+Für den Anschluss an den Adapter ist das Kabel jetzt an die entsprechenden Pins des Adapters anzuklemmen (siehe nächster Abschnitt). Ich selbst verwende hier gern auf die Breite des Adapters gekürzte Buchsenleisten; für die ersten Gehversuche kann man nürlich auch die Kabel mit dem Adapter verlöten oder Breadboard-Kabel ankneifen und aufstecken. 
+ 
+# Ein geeignetes Kabel suchen
+
 Die (seitliche) serielle Schnittstelle am Regler ist wie folgt beschaltet:
 
 > 1 - hier unbenutzt (Gerätebus)  
@@ -14,11 +24,11 @@ Die Beschaltung des von Dir gekauften TTL-Adapters hängt vom Modell ab und soll
 Grundsätzlich ist der Adapter über Masse/GND mit der Masse am Regler zu verbinden. Die Kommunikation läuft dann über eine Kreuzverbindung von jeweils TxD (Transmit Data) auf der einen und RxD (Receive Data) auf der anderen Seite. Vereinfacht gesagt wird also 'Masse' mit 'Masse' und jeweils 'Senden' auf der einen Seite mit 'Empfangen' auf der anderen Seite verbunden - klingt irgendwie logisch, oder?
 
 > Adapter &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;           Trovis  
-> TxD ------------> RxD  
-> RxD <------------ TxD  
-> GND ------------- GND  
+> TxD ------------> RxD (Pin 3)  
+> RxD <------------ TxD (Pin 6)  
+> GND ------------- GND (Pin 7) 
 
-Für die Schnittstellenprofis: Es stehen auch die Signale Ready-to-Send (RTS) und Clear-to-Send (CTS) zur Flußsteuerung zur Verfügung. Diese müssen jedoch nicht zwingend beschaltet sein. Falls jemand ausprobiert hat, ob das Auslesen mit Flußsteuerung tatsächlich signifikant schneller ist (was ich bezweifle): Lass mich bitte das Ergebnis wissen!
+Für die Schnittstellenprofis: Es stehen Ready-to-Send (RTS) und Clear-to-Send (CTS) zur Flußsteuerung zur Verfügung. Diese müssen jedoch nicht zwingend beschaltet sein. Falls jemand ausprobiert hat, ob das Auslesen mit Flußsteuerung tatsächlich signifikant schneller ist (was ich bezweifle): Lass mich bitte das Ergebnis wissen!
 
 Um für einen bestimmten Adapter also die Beschaltung des Kabels auszutüfteln, geht man also wie folgt vor:
 
