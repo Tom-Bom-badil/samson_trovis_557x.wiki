@@ -1,3 +1,3 @@
-Startseite
-Was wird benötigt?
-Installation
+* Startseite
+* Was wird benötigt?
+* Installation
