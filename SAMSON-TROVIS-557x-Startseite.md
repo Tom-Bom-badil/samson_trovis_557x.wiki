@@ -11,7 +11,7 @@ Das Projekt besteht aus 2 Teilen:
 * einer Erweiterung für [smarthomeNG](https://github.com/smarthomeNG/smarthome/wiki) zum Lesen und Aufbereiten der Daten („Plugin“),
 * einer Erweiterung für die [smartVISU](https://github.com/Martin-Gleiss/smartvisu/wiki) zum Anzeigen der Daten („Widget“).  --> ToDo
 
-Grundsätzlich verfügen die Regler -je nach Modell- über verschiedene Schnittstelen:
+Grundsätzlich verfügen die Regler -je nach Modell- über verschiedene Schnittstellen:
 
 - ein Gerätebus (vermutlich SPI) zur Kommunikation mit einem Leitsystem,
 - ein Zählerbus für ein oder mehrere Wärmemengenzähler,
