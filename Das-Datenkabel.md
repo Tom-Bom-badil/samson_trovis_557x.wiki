@@ -21,7 +21,13 @@ Die (seitliche) serielle Schnittstelle am Regler ist wie folgt belegt:
 > 7 - GND  
 > 8 - hier unbenutzt (Gerätebus)
 
+Wie man sieht, werden nur 4 der 8 Leitungen benutzt - ich empfehle, die anderen zu entfernen.
+
+![IMG_4137](https://user-images.githubusercontent.com/20954551/62138725-69e0ae80-b2e8-11e9-92b7-6b1bfcfe5f91.png)
+
 Die Beschaltung des von Dir gekauften TTL-Adapters hängt vom Modell ab und sollte darauf beschriftet sein.
+
+
 
 Grundsätzlich ist der Adapter über Masse/GND mit der Masse am Regler zu verbinden. Die Kommunikation läuft dann über eine Kreuzverbindung von jeweils TxD (Transmit Data) auf der einen und RxD (Receive Data) auf der anderen Seite. Vereinfacht gesagt wird also 'Masse' mit 'Masse' und jeweils 'Senden' auf der einen Seite mit 'Empfangen' auf der anderen Seite verbunden - klingt irgendwie logisch, oder?
 
