@@ -6,7 +6,7 @@ Das Kabel bei ca. 50 cm abkneifen und abisolieren, danach die Farben der Pins 2,
 
 Für den Anschluss an den Adapter ist das Kabel jetzt an die entsprechenden Pins des Adapters anzuklemmen (siehe nächster Abschnitt). Ich selbst verwende hier auf die Breite des Adapters gekürzte Buchsenleisten; für die ersten Gehversuche kann man natürlich auch die Kabel mit dem Adapter direkt verlöten oder Breadboard-Kabel abkneifen anlöten (die Buchsenseite wird benötígt).
  
-![IMG_4136](https://user-images.githubusercontent.com/20954551/62136573-a9a59700-b2e4-11e9-8c9e-f2c216b5283e.jpg)
+![kabel1](https://user-images.githubusercontent.com/20954551/62137041-921ade00-b2e5-11e9-8906-b1c2cca2d2dc.png)
 
 # Die Beschaltung
 
