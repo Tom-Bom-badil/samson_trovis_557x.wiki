@@ -36,10 +36,9 @@ Grundsätzlich ist der Adapter über Masse/GND mit der Masse am Regler zu verbin
 > RxD <------------ TxD (Pin 6)  
 > GND ------------- GND (Pin 7) 
 
+![IMG_4138](https://user-images.githubusercontent.com/20954551/62139364-7e717680-b2e9-11e9-9070-c4ba0aed6b4c.jpg)
+
 Für die Schnittstellenprofis: Es stehen Ready-to-Send (RTS) und Clear-to-Send (CTS) zur Flußsteuerung zur Verfügung. Diese müssen jedoch nicht zwingend beschaltet sein. Falls jemand ausprobiert hat, ob das Auslesen mit Flußsteuerung tatsächlich signifikant schneller ist (was ich bezweifle): Lass mich bitte das Ergebnis wissen!
-
-Um für einen bestimmten Adapter also die Beschaltung des Kabels auszutüfteln, geht man also wie folgt vor:
-
 
 # Spannungsversorgung des TTL-Apdaters
 
