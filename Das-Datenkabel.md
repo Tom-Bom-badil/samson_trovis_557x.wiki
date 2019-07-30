@@ -1,11 +1,13 @@
 # Ein geeignetes Kabel suchen
 
-Als Datenkabel eignet sich ein altes Netzwerk- oder Telefonkabel mit 8 Pins. Empfohlen wird eine Kabellänge von max. 50 cm; längere Kabel können, müssen aber nicht funktionieren. Vielleicht kann man die Kabellänge durch Beschaltung von RTS/CTS erhöhen - das habe ich aber nicht ausprobiert.
+Als Datenkabel eignet sich ein altes Netzwerk- oder Telefonkabel mit 8 Pins. Empfohlen wird eine Kabellänge von max. 50 cm; längere Kabel können, müssen aber nicht funktionieren. Vielleicht kann man die Kabellänge durch Beschaltung von RTS/CTS (bzw. DCD/DTR) erhöhen - das habe ich aber nicht ausprobiert.
 
 Das Kabel bei ca. 50 cm abkneifen und abisolieren, danach die Farben der Pins 2, 3, 6 und 7 herausfinden und notieren (Sichtprüfung reicht meist nicht, also möglichst ein Multimeter oder einen Durchgangsprüfer verwenden).
 
 Für den Anschluss an den Adapter ist das Kabel jetzt an die entsprechenden Pins des Adapters anzuklemmen (siehe nächster Abschnitt). Ich selbst verwende hier gern auf die Breite des Adapters gekürzte Buchsenleisten; für die ersten Gehversuche kann man nürlich auch die Kabel mit dem Adapter verlöten oder Breadboard-Kabel ankneifen und aufstecken. 
  
+
+
 # Die Beschaltung
 
 Die (seitliche) serielle Schnittstelle am Regler ist wie folgt belegt:
