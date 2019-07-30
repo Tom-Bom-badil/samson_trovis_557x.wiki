@@ -4,9 +4,9 @@ Als Datenkabel eignet sich ein altes Netzwerk- oder Telefonkabel mit 8 Pins. Emp
 
 Das Kabel bei ca. 50 cm abkneifen und abisolieren, danach die Farben der Pins 2, 3, 6 und 7 herausfinden und notieren (Sichtprüfung reicht meist nicht, also möglichst ein Multimeter oder einen Durchgangsprüfer verwenden).
 
-Für den Anschluss an den Adapter ist das Kabel jetzt an die entsprechenden Pins des Adapters anzuklemmen (siehe nächster Abschnitt). Ich selbst verwende hier gern auf die Breite des Adapters gekürzte Buchsenleisten; für die ersten Gehversuche kann man nürlich auch die Kabel mit dem Adapter verlöten oder Breadboard-Kabel ankneifen und aufstecken. 
+Für den Anschluss an den Adapter ist das Kabel jetzt an die entsprechenden Pins des Adapters anzuklemmen (siehe nächster Abschnitt). Ich selbst verwende hier auf die Breite des Adapters gekürzte Buchsenleisten; für die ersten Gehversuche kann man natürlich auch die Kabel mit dem Adapter direkt verlöten oder Breadboard-Kabel abkneifen anlöten (die Buchsenseite wird benötígt).
  
-
+![IMG_4136](https://user-images.githubusercontent.com/20954551/62136573-a9a59700-b2e4-11e9-8c9e-f2c216b5283e.jpg)
 
 # Die Beschaltung
 
