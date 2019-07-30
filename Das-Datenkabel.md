@@ -6,7 +6,7 @@ Das Kabel bei ca. 50 cm abkneifen und abisolieren, danach die Farben der Pins 2,
 
 Für den Anschluss an den Adapter ist das Kabel jetzt an die entsprechenden Pins des Adapters anzuklemmen (siehe nächster Abschnitt). Ich selbst verwende hier gern auf die Breite des Adapters gekürzte Buchsenleisten; für die ersten Gehversuche kann man nürlich auch die Kabel mit dem Adapter verlöten oder Breadboard-Kabel ankneifen und aufstecken. 
  
-# Ein geeignetes Kabel suchen
+# Die Beschaltung
 
 Die (seitliche) serielle Schnittstelle am Regler ist wie folgt beschaltet:
 
