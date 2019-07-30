@@ -50,3 +50,6 @@ Dies kann jedoch für andere Adapter (insbesondere solche mit stromhungrigem WiF
 
 POE habe ich übrigens noch nicht probiert, da mir noch kein entsprechender Adapter über den Weg gelaufen ist.
 
+# Und wo gehört das Kabel rein?
+
+An der Trovis befindet sich neben der offensichtlichen Frontbuche eine weitere seitliche Buchse (von vorn gesehen: links unten). Hier die Schutzabdeckung abnehmen und das Kabel einstecken.
