@@ -8,7 +8,7 @@ Für den Anschluss an den Adapter ist das Kabel jetzt an die entsprechenden Pins
  
 # Die Beschaltung
 
-Die (seitliche) serielle Schnittstelle am Regler ist wie folgt beschaltet:
+Die (seitliche) serielle Schnittstelle am Regler ist wie folgt belegt:
 
 > 1 - hier unbenutzt (Gerätebus)  
 > 2 - +5V  
