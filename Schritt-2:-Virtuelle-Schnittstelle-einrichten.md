@@ -7,7 +7,9 @@ Ein guter Test, ob Kabel und Adapter funktionieren, ist unter Windows das kosten
 
 In aktuellen Windows-Versionen (ab Win7) wird ein USB-TTL-Adapter nach dem Einstecken normalerweise automatisch erkannt und eine Schnittstelle 'COMx' (x=nächster freier COM-Port) eingerichtet. Welcher Port verwendet wird, lässt sich über den Gerätemanager ermitteln. Bitte den Port notieren, da wir diesen später noch in Trovis-View brauchen.
 
-Nach der Installation und dem ersten Aufruf von Trovis-View bitte den richtigen Regler mit der bitte 
+Nach der Installation und dem ersten Aufruf von Trovis-View bitte den richtigen Regler und die korrekte Firmware-Version auswählen (notfalls 1x Regler stromlos machen (Sicherung raus und wieder rein - beim Hochfahren zeigt der Regler die Firmware-Version an, z.B. '2.21'). Dann sollte unter Optionen --> Kommunikation --> Anschlusseinstellungen der richtige COM-Port (siehe oben) eingestellt werden.
+
+Über 'Regler auslesen' sollte Trovis-View jetzt Daten erhalten (dauert ca. 40s).
 
 
 
