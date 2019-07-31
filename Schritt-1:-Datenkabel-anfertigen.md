@@ -38,7 +38,11 @@ Grundsätzlich ist der Adapter über Masse/GND mit der Masse am Regler zu verbin
 
 ![IMG_4138](https://user-images.githubusercontent.com/20954551/62139364-7e717680-b2e9-11e9-9070-c4ba0aed6b4c.jpg)
 
-Für die Schnittstellenprofis: Es stehen Ready-to-Send (RTS) und Clear-to-Send (CTS) zur Flußsteuerung zur Verfügung. Diese müssen jedoch nicht zwingend beschaltet sein. Falls jemand ausprobiert hat, ob das Auslesen mit Flußsteuerung tatsächlich signifikant schneller ist (was ich bezweifle): Lass mich bitte das Ergebnis wissen!
+Wenn man beim Zusammenlöten die einzelnen Pins mit etwas Schrumpfschlauch isoliert und am Ende das ganze mit etwas Elektrikerband umwicklet, könnte das fertige Kabel ungefähr so aussehen:
+
+![IMG_4195](https://user-images.githubusercontent.com/20954551/62194082-66493800-b379-11e9-817c-37c865b30689.JPG)
+
+Anmerkung für die Schnittstellenprofis: Es stehen offensichtlich auch Ready-to-Send (RTS) und Clear-to-Send (CTS) zur Flußsteuerung zur Verfügung. Diese müssen jedoch nicht zwingend beschaltet sein. Falls jemand ausprobiert hat, ob das Auslesen mit Flußsteuerung tatsächlich signifikant schneller ist (was ich bezweifle): Lass mich bitte das Ergebnis wissen!
 
 # Spannungsversorgung des TTL-Apdaters
 
@@ -53,3 +57,7 @@ POE habe ich übrigens noch nicht probiert, da mir noch kein entsprechender Adap
 # Und wo gehört das Kabel rein?
 
 An der Trovis befindet sich neben der offensichtlichen Frontbuche eine weitere seitliche Buchse (von vorn gesehen: links unten). Hier die Schutzabdeckung abnehmen und das Kabel einstecken.
+
+An der Frontbuchse funtkioniert das Kabel nicht!
+
+![IMG_4197](https://user-images.githubusercontent.com/20954551/62194178-a4465c00-b379-11e9-855d-5392cece06e7.JPG)
