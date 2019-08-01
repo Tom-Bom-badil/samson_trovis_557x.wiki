@@ -12,3 +12,8 @@
 * [Kabel testen](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-1:-Datenkabel-anfertigen#test-ob-adapter-und-kabel-funktionieren-windows-usb-version)
 
 ## [Schritt 2 - Schnittstelle](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-2:-Virtuelle-Schnittstelle-einrichten)
+
+
+## [Schritt 3 - Erster Test](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Erster-Test-von-Kabel-und-Adapter)
+
+
