@@ -12,24 +12,10 @@ _Bitte beachten: Aus meinem Helios-Projekt weiss ich, dass Devices unter /dev/tt
 
 # Für LAN-/Wifi-Adapter
 
-LAN-/Wifi-Adapter sind am Anfang etwas aufwendiger zu konfigurieren, da diesen meist erst eine passende IP-Adresse zugewiesen werden muss. PC bzw. Raspi müssen sich im selben Netzwerk wie der Adapter befinden (z.B. 192.168.178.xx bei einer Fritzbox als Router mit Standardeinstellungen). Wichtig: Man sollte unbedint eine feste IP im Adapter einstellen, um spätere Probleme durch wechselnde IP's (DHCP) zu vermeiden.
+LAN-/Wifi-Adapter sind am Anfang etwas aufwendiger zu konfigurieren, da diesen meist erst eine passende IP-Adresse zugewiesen werden muss. PC bzw. Raspi müssen sich im selben Netzwerk wie der Adapter befinden (z.B. 192.168.178.xx bei einer Fritzbox als Router mit Standardeinstellungen). Wichtig: Man sollte unbedint eine feste IP im Adapter einstellen, um spätere Probleme durch wechselnde IP's (DHCP) zu vermeiden. Auch hier bitte den Port notieren, da wir diesen im nächsten Schritt zum Testen von Kabel und Adapter per Trovis-View benötigen.
 
 _*Tip:* Konfiguriere das Wifi Deines Smartphones kurzzeitig auf 'fixed IP' mit einer Adresse im Auslieferungs-Adreßbereich des Adapters - dann kann man von dort aus im Browser meist die Config-Seite des Adapters erreichen._
 
 **Windows:** Für Windows liefern einige Adapterhersteller bereits Software mit, um eine virtuelle Schnittstellen zu erstellen (z.B. die Windows-Software [VCOM](https://www.usriot.com/e/search/result/?searchid=162#!Downloads) von USRIOT). Vereinfacht gesagt wird bei dieser Art von Software ein Treiber bzw. Geräteport installiert, der dann auf einen COM-Port gemapped wird. Das weitere Prozedere ist  dann identisch zu USB-Apaptern.
 
 **Unix / Linux:** Hier kann man sich mit Bordmitteln eine virtuelle Schittstelle schnell selbst erstellen:
-
-
-
-
-
-
-
-
-
-
-Nach der Installation der VCOM-Software muß der verwendete Adapter
-
-
-: Adapter mittels Kabeln mit Regler sowie LAN/USB verbinden, Virtuellen Port COMx erstellen, Trovis View auf COMx einstellen, Regler auslesen --> wenn kein Fehler kommt, ist alles ok).
