@@ -5,7 +5,7 @@
 * [Plugin/Widget erweitern](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki#kann-ich-das-pluginwidget-erweitern)
 
 ## [Schritt 1 - Kabel](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-1:-Datenkabel-anfertigen)
-* [Kabel](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-1:-Datenkabel-anfertigen#ein-geeignetes-kabel-suchen)
+* [Geeignete Kabel](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-1:-Datenkabel-anfertigen#ein-geeignetes-kabel-suchen)
 * [Beschaltung](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-1:-Datenkabel-anfertigen#die-beschaltung)
 * [Spannungsversorgung](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-1:-Datenkabel-anfertigen#spannungsversorgung-des-ttl-apdaters)
 * [Anschluss](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-1:-Datenkabel-anfertigen#und-wo-geh%C3%B6rt-das-kabel-rein)
