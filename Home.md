@@ -21,14 +21,7 @@ In diesem Projekt wird der serielle Bus verwendet, um 16-bit Speicherplätze ("R
 
 Für nicht-5576-Modelle ist ggf. die Liste der verfügbaren Register und Coils anzupassen (eine Liste aller lesbaren Reister und Coils der Standard-Firmware ist im Projekt enthalten; allerdings machen nicht alle Register und Coils auf jedem Regler Sinn (je nach Ausstattung des Reglers)).
 
-
-# Kann ich das Plugin/Widget erweitern?
-
-Sofern Du bereits ein System für Dein 'Smarthome' einsetzt, kannst Du die Daten natürlich auch von smartHomeNG an Dein bestehendes System liefern lassen (z.B. KNX) und mit dem bereits vorhandenen System visualisieren.
-
-smartHomeNG ist in der Programmiersprache Python geschrieben. Die smartVISU verwendet HTML, php (erweitert durch die Template-Engine TWIG) und jQuery.
-
-Auch Erweiterungen und Anpassungen sind natürlich jederzeit möglich - Kenntnis der genannten Programmiersprachen vorausgesetzt. In diesem Fall würde ich mich über eine Rückmeldung freuen - vielleicht sind die Änderungen ja auch für andere Nutzer interessant ...
+# Was wird benötigt, und was kostet das?
 
 Um eine Kommunikation mit dem Regler aufzubauen, wird folgendes benötigt:
 
@@ -40,3 +33,11 @@ Um eine Kommunikation mit dem Regler aufzubauen, wird folgendes benötigt:
 Als Werkzeug wird ein **Lötkoben mit dem üblichen Lötzubehör** benötigt (zum Anlöten des Kabels an die Buchsenleiste oder direkt an den TTL-Adapter).
 
 Wenn man irgendwo also noch ein altes Netzwerkkabel herumzuliegen hat, betragen die Kosten mit einem günstigen USB-Adapter nicht einmal **~10 Euro**; bei einem LAN-Adapter dann etwas mehr.
+
+# Kann ich das Plugin/Widget erweitern?
+
+Sofern Du bereits ein System für Dein 'Smarthome' einsetzt, kannst Du die Daten natürlich auch von smartHomeNG an Dein bestehendes System liefern lassen (z.B. KNX) und mit dem bereits vorhandenen System visualisieren.
+
+smartHomeNG ist in der Programmiersprache Python geschrieben. Die smartVISU verwendet HTML, php (erweitert durch die Template-Engine TWIG) und jQuery.
+
+Auch Erweiterungen und Anpassungen sind natürlich jederzeit möglich - Kenntnis der genannten Programmiersprachen vorausgesetzt. In diesem Fall würde ich mich über eine Rückmeldung freuen - vielleicht sind die Änderungen ja auch für andere Nutzer interessant ...
