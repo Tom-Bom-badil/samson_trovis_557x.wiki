@@ -9,6 +9,6 @@
 * [Beschaltung](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-1:-Datenkabel-anfertigen#die-beschaltung)
 * [Spannungsversorgung](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-1:-Datenkabel-anfertigen#spannungsversorgung-des-ttl-apdaters)
 * [Anschluss](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-1:-Datenkabel-anfertigen#und-wo-geh%C3%B6rt-das-kabel-rein)
-
+* [Kabel testen](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-1:-Datenkabel-anfertigen#test-ob-adapter-und-kabel-funktionieren-windows-usb-version)
 
 ## [Schritt 2 - Schnittstelle](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-2:-Virtuelle-Schnittstelle-einrichten)
