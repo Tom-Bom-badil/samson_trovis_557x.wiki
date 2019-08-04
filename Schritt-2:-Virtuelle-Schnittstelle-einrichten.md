@@ -39,6 +39,6 @@ lib/systemd/system/trovis.service
 > RestartSec=10  
 > Type=simple  
 
-
-service trovis enable
-service trovis [start | stop | restart]
+ToDo:
+service trovis enable  
+service trovis [start | stop | restart]  
