@@ -23,8 +23,7 @@ _*Tip:* Konfiguriere das Wifi Deines Smartphones kurzzeitig auf 'fixed IP' mit e
 lib/systemd/system/trovis.service
 
 
-`
-[Install]  
+`[Install]  
 WantedBy=default.target  
   
 [Unit]
@@ -38,9 +37,7 @@ ExecStart=/usr/bin/socat -s -ly pty,link=/dev/ttytrovis,setuid=root,raw tcp:192.
 User=root  
 Restart=always  
 RestartSec=10  
-Type=simple  
-
-`
+Type=simple  `
 
 
 service trovis enable
