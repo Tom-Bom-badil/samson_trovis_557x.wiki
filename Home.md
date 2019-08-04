@@ -2,7 +2,8 @@
 
 Ziel ist das Lesen und Visualisieren der Parameter und Betriebsdaten von Samson Trovis 557x Heizungsreglern über LAN und/oder USB.
 
-Das Plugin wird für eine Trovis 5576-0003 entwickelt, sollte jedoch auch auf allen anderen Modellen mit Modbus-Schnittstelle lauffähig sein (z.B. 5571, 5573, 5578, 5579 - mangels Reglern nicht getestet).
+Das Plugin wird für eine Trovis 5576-0003 entwickelt, sollte jedoch auch auf allen anderen Modellen mit Modbus-Schnittstelle lauffähig sein (z.B. 5571, 5573, 5578, 5579 - das wurde mangels Reglern aber nicht getestet).
+
 # Wie funktioniert das?
 
 Das Projekt besteht aus 3 Teilen:
