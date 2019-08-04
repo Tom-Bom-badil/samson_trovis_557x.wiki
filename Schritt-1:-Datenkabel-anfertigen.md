@@ -48,7 +48,7 @@ Anmerkung für die Schnittstellenprofis: Es stehen offensichtlich auch Ready-to-
 
 Für USB-Adapter ist die Sache recht einfach; diese werden über die USB-Schnittstelle mit Strom versorgt.
 
-Für LAN-/WiFi-Adapter verhält sich die Sache ein wenig anders. Beim von mir verwendeten USRIOT-Adapter reichen die +5V am Regler, um diesen mit Strom zu versorgen. Es wird also keine externe Spannungsquelle bzw. Netzteil benötigt.
+Für LAN-/WiFi-Adapter verhält sich die Sache ein wenig anders. Beim von mir verwendeten USRIOT-Adapter reichen die +5V (Pin 2) am Regler, um diesen mit Strom zu versorgen. Es wird also keine externe Spannungsquelle bzw. Netzteil benötigt.
 
 Dies kann jedoch für andere Adapter (insbesondere solche mit stromhungrigem WiFi) anders sein. **Also hier bitte vorsichtig sein und das Netzteil der Trovis nicht überlasten! Im Zweifelsfall lieber ein externes Netzteil nehmen, als den Regler zu zerstören.**
 
