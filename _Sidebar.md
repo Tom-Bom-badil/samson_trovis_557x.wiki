@@ -12,7 +12,7 @@
 
 ## [Schritt 2 - Adapter](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Adapter-einrichten)
 
-## [Schritt 3 - Schnittstelle](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Adapter-einrichten)
+## [Schritt 3 - Schnittstelle](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-2:-Virtuelle-Schnittstelle-einrichten)
 * [USB-Adapter](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-2:-Virtuelle-Schnittstelle-einrichten#f%C3%BCr-usb-adapter)
 * [LAN/WiFi-Adapter](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-2:-Virtuelle-Schnittstelle-einrichten#f%C3%BCr-lan-wifi-adapter)
 
