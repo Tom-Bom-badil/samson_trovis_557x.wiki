@@ -26,12 +26,12 @@ lib/systemd/system/trovis.service
 > [Install]  
 > WantedBy=default.target  
 >   
-> [Unit]
+> [Unit]  
 > Description=Samson Trovis RS232C controller for smarthomeNG  
 > After=network.target  
 > Before=smarthome.service  
 >   
-> [Service]
+> [Service]  
 > PIDFile=/usr/local/smarthome/var/run/trovis.pid  
 > ExecStart=/usr/bin/socat -s -ly pty,link=/dev/ttytrovis,setuid=root,raw tcp:192.168.178.8:8234  
 > User=root  
