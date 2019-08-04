@@ -37,7 +37,7 @@ Wenn man irgendwo also noch ein altes Netzwerkkabel herumzuliegen hat, betragen 
 
 # Kann ich das Plugin/Widget erweitern?
 
-Sofern Du bereits ein System für Dein 'Smarthome' einsetzt, kannst Du die Daten natürlich auch von smartHomeNG an Dein bestehendes System liefern lassen (z.B. KNX) und mit dem bereits vorhandenen System visualisieren.
+Sofern Du bereits ein System für Dein 'Smarthome' einsetzt, kannst Du die Daten natürlich auch von smartHomeNG an Dein bestehendes System liefern lassen (z.B. KNX, MQTT) und mit dem bereits vorhandenen System visualisieren.
 
 smartHomeNG ist in der Programmiersprache Python geschrieben. Die smartVISU verwendet HTML, php (erweitert durch die Template-Engine TWIG) und jQuery.
 
