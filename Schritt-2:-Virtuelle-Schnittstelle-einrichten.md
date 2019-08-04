@@ -20,7 +20,7 @@ _*Tip:* Konfiguriere das Wifi Deines Smartphones kurzzeitig auf 'fixed IP' mit e
 
 **Unix / Linux:** Hier kann man sich mit Bordmitteln eine virtuelle Schittstelle schnell selbst erstellen:
 
-lib/systemd/system/trovis.service
+Unter /lib/systemd/system eine Datei `trovis.service`mit folgendem Inhalt erstellen (Achtung, root-Berechtigung erforderlich):
 
 
 > [Install]  
@@ -39,6 +39,8 @@ lib/systemd/system/trovis.service
 > RestartSec=10  
 > Type=simple  
 
-ToDo:
-service trovis enable  
-service trovis [start | stop | restart]  
+Bitte beachten: Am Ende der Zeile `ExecStart` die richtige IP und den Port von Deinem Adapter einstellen.
+
+Mit `sudo service trovis enable` kann der Dienst bzw. die Schnittstelle jetzt dauerhaft aktiviert werden.
+
+Weitere Befehle zur Steuerung der Schnittstelle: `sudo service trovis [start | stop | restart]`. Insbesondere ein `restart` kann manchmal bei einigen Adaptern erforderlich sein. Es scheint so, als würden manche LAN-Adapter nach einem gewissen Zeitraum ohne Aktivität (>z.B. 30 Minuten) die offene Verbindung kappen und in eine Art 'sleep mode' gehen; dann hilft ein einfaches `sudo service trovis restart`, und die Verbindung ist wieder da.
