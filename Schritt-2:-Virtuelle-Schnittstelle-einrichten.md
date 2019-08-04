@@ -19,3 +19,29 @@ _*Tip:* Konfiguriere das Wifi Deines Smartphones kurzzeitig auf 'fixed IP' mit e
 **Windows:** Für Windows liefern einige Adapterhersteller bereits Software mit, um eine virtuelle Schnittstellen zu erstellen (z.B. die Windows-Software [VCOM](https://www.usriot.com/e/search/result/?searchid=162#!Downloads) von USRIOT). Vereinfacht gesagt wird bei dieser Art von Software ein Treiber bzw. Geräteport installiert, der dann auf einen COM-Port gemapped wird. Das weitere Prozedere ist  dann identisch zu USB-Apaptern.  Auch hier bitte den Port notieren, da wir diesen im nächsten Schritt zum Testen von Kabel und Adapter per Trovis-View benötigen.
 
 **Unix / Linux:** Hier kann man sich mit Bordmitteln eine virtuelle Schittstelle schnell selbst erstellen:
+
+lib/systemd/system/trovis.service
+
+
+`
+[Install]
+WantedBy=default.target
+
+[Unit]
+Description=Samson Trovis RS232C controller for smarthomeNG
+After=network.target
+Before=smarthome.service
+
+[Service]
+PIDFile=/usr/local/smarthome/var/run/trovis.pid
+ExecStart=/usr/bin/socat -s -ly pty,link=/dev/ttytrovis,setuid=root,raw tcp:192.168.178.8:8234
+User=root
+Restart=always
+RestartSec=10
+Type=simple
+
+`
+
+
+service trovis enable
+service trovis [start | stop | restart]
