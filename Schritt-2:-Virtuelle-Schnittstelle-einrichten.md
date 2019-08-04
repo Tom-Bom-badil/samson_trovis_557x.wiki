@@ -23,21 +23,21 @@ _*Tip:* Konfiguriere das Wifi Deines Smartphones kurzzeitig auf 'fixed IP' mit e
 lib/systemd/system/trovis.service
 
 
-`[Install]  
-WantedBy=default.target  
-  
-[Unit]
-Description=Samson Trovis RS232C controller for smarthomeNG  
-After=network.target  
-Before=smarthome.service  
-  
-[Service]
-PIDFile=/usr/local/smarthome/var/run/trovis.pid  
-ExecStart=/usr/bin/socat -s -ly pty,link=/dev/ttytrovis,setuid=root,raw tcp:192.168.178.8:8234  
-User=root  
-Restart=always  
-RestartSec=10  
-Type=simple  `
+> [Install]  
+> WantedBy=default.target  
+>   
+> [Unit]
+> Description=Samson Trovis RS232C controller for smarthomeNG  
+> After=network.target  
+> Before=smarthome.service  
+>   
+> [Service]
+> PIDFile=/usr/local/smarthome/var/run/trovis.pid  
+> ExecStart=/usr/bin/socat -s -ly pty,link=/dev/ttytrovis,setuid=root,raw tcp:192.168.178.8:8234  
+> User=root  
+> Restart=always  
+> RestartSec=10  
+> Type=simple  
 
 
 service trovis enable
