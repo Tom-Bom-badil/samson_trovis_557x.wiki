@@ -1,4 +1,4 @@
-# Windows mit Trovis View, USB-Version
+# Windows mit Trovis View (USB-Version)
 
 Ein guter Test, ob Kabel und Adapter funktionieren, ist unter Windows das kostenlose [Trovis-View](https://www.samson.de/de/service-support/downloads/trovis-view/) des Reglerherstellers.
 
@@ -9,7 +9,7 @@ Nach der Installation und dem ersten Aufruf von Trovis-View bitte den richtigen 
 Über 'Regler auslesen' sollte Trovis-View jetzt Daten erhalten (dauert ca. 40s).
 
 
-# Linux mit Python-Bordmitteln
+# Linux mit Bordmitteln
 
 Wenn Python und PIP noch nicht installiert sind:  
 `sudo apt-install python3 python-pip`
@@ -22,6 +22,8 @@ Python starten:
 
 Testscript ausführen:  
 `> import minimalmodbus  `  
-`> instrument = minimalmodbus.schnittstelle('dev/ttyUSB0', 10) # hier ggf. andere Schnitstelle verwenden`  
+`> instrument = minimalmodbus.schnittstelle('dev/ttyUSB0', 10) # richtige Schnittstelle!!!
 `> print(schnittstelle.read_register(0, 0))`  
-`>>>5576`  
+`>>> 5576`  
+
+Die Ausgabe von Register 0 sollte also das Reglermodell (bei mir: 5576) ausgeben.
