@@ -25,7 +25,7 @@ Wie man sieht, werden nur 4 der 8 Leitungen benutzt - ich empfehle, die anderen 
 
 ![IMG_4137](https://user-images.githubusercontent.com/20954551/62138725-69e0ae80-b2e8-11e9-92b7-6b1bfcfe5f91.png)
 
-Die Beschaltung Deines TTL-Adapters hängt vom Modell ab und sollte darauf beschriftet sein.
+Die Beschaltung Deines TTL-Adapters hängt vom Modell ab und sollte darauf beschriftet sein. Sofern der Adapter einen Jumper besitzt, mit dem man zwischen 5V und 3.3V umschalten kann (dies ist oft bei USB-Adaptern der Fall), so empfehle ich, diesen noch auf 3.3V zu stellen.
 
 ![IMG_4132](https://user-images.githubusercontent.com/20954551/62138968-d8257100-b2e8-11e9-98a6-6bcffd70851e.JPG)
 
@@ -42,7 +42,7 @@ Wenn man beim Zusammenlöten die einzelnen Pins mit etwas Schrumpfschlauch isoli
 
 ![IMG_4195](https://user-images.githubusercontent.com/20954551/62194082-66493800-b379-11e9-817c-37c865b30689.JPG)
 
-Anmerkung für die Schnittstellenprofis: Es stehen offensichtlich auch Ready-to-Send (RTS) und Clear-to-Send (CTS) zur Flußsteuerung zur Verfügung. Diese müssen jedoch nicht zwingend beschaltet sein. Falls jemand ausprobiert hat, ob das Auslesen mit Flußsteuerung tatsächlich signifikant schneller ist (was ich bezweifle): Lass mich bitte das Ergebnis wissen!
+_Anmerkung für die Schnittstellenprofis: Es stehen offensichtlich auch Ready-to-Send (RTS) und Clear-to-Send (CTS) zur Flußsteuerung zur Verfügung. Diese müssen jedoch nicht zwingend beschaltet sein. Falls jemand ausprobiert hat, ob das Auslesen mit Flußsteuerung tatsächlich signifikant schneller ist (was ich bezweifle): Lass mich bitte das Ergebnis wissen!_
 
 # Spannungsversorgung des TTL-Apdaters
 
