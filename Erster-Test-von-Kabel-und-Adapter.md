@@ -11,17 +11,17 @@ Nach der Installation und dem ersten Aufruf von Trovis-View bitte den richtigen 
 
 # Linux mit Python-Bordmitteln
 
-Wenn Python und PIP noch nicht installiert sind:
+Wenn Python und PIP noch nicht installiert sind:  
 `sudo apt-install python3 python-pip`
 
-Minimalmodbus für Python installieren:
+Minimalmodbus für Python installieren:  
 `pip install minimalmodbus`
 
-Python starten:
+Python starten:  
 `python3`
 
 Testscript ausführen:  
 `> import minimalmodbus  `  
 `> instrument = minimalmodbus.schnittstelle('dev/ttyUSB0', 10) # hier ggf. andere Schnitstelle verwenden`  
-> print(schnittstelle.read_register(0, 0))`  
+`> print(schnittstelle.read_register(0, 0))`  
 `>>>5576`  
