@@ -20,8 +20,8 @@ Minimalmodbus für Python installieren:
 Python starten:
 `python3`
 
-Testscript ausführen:
-`> import minimalmodbus  
-> instrument = minimalmodbus.schnittstelle('dev/ttyUSB0', 10) # hier ggf. andere Schnitstelle verwenden
-> print(schnittstelle.read_register(0, 0))
->>>5576  `
+Testscript ausführen:  
+`> import minimalmodbus  `  
+`> instrument = minimalmodbus.schnittstelle('dev/ttyUSB0', 10) # hier ggf. andere Schnitstelle verwenden`  
+> print(schnittstelle.read_register(0, 0))`  
+`>>>5576`  
