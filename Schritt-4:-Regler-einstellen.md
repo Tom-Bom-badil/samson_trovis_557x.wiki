@@ -1,3 +1,5 @@
+# Reglereinstellungen
+
 An der Trovis sind nur wenige Einstellungen vorzunehmen:
 
 1. Mit einer Büroklammer den kleinen Schalter betätigen, um auf die Einstellungsebene zu kommen.
