@@ -24,6 +24,6 @@
 * [Windows / Trovis View](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-5:-Erster-Test-von-Kabel-und-Adapter#windows-mit-trovis-view-usb-version)
 * [Linux / Bordmittel](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-5:-Erster-Test-von-Kabel-und-Adapter#linux-mit-bordmitteln)
 
-## [Schritt 6 - smartHomeNG](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-6:-smartHomeNG-Plugin-einrichten)
+## [Schritt 6 - shNG](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-6:-smartHomeNG-Plugin-einrichten)
 
-## [Schritt 7 - smartVISU](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-6:-smartHomeNG-Plugin-einrichten)
+## [Schritt 7 - Visu](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-7:-smartVISU-einrichten)
