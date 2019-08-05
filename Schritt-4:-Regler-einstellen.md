@@ -2,7 +2,7 @@
 
 An der Trovis sind nur wenige Einstellungen vorzunehmen:
 
-1. Mit einer Büroklammer den kleinen Schalter betätigen, um auf die Einstellungsebene zu kommen.
+1. Mit einer Büroklammer den kleinen Taster betätigen, um auf die Einstellungsebene zu kommen.
 2. Schlüsselzahl `1732` eingeben.
 3. Nach rechts zu `CO6` (Modbus-Einstellungen) laufen und Drehtaste drücken.
 
