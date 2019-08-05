@@ -56,7 +56,7 @@ POE habe ich übrigens noch nicht probiert, da mir noch kein entsprechender Adap
 
 # Und wo gehört das Kabel rein?
 
-An der Trovis befindet sich neben der offensichtlichen Frontbuche eine weitere seitliche Buchse (von vorn gesehen: links unten). Hier die Schutzabdeckung abnehmen und das Kabel einstecken.
+An der Trovis befindet sich neben der offensichtlichen Frontbuchse eine weitere seitliche Buchse (von vorn gesehen: links unten). Hier die Schutzabdeckung abnehmen und das Kabel einstecken.
 
 **An der Frontbuchse funktioniert das Kabel nicht - nur an der seitlichen Buchse!**
 
