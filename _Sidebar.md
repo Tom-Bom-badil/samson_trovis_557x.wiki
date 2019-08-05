@@ -18,6 +18,6 @@
 * [Für USB-Adapter](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-2:-Virtuelle-Schnittstelle-einrichten#f%C3%BCr-usb-adapter)
 * [Für LAN/WiFi-Adapter](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-2:-Virtuelle-Schnittstelle-einrichten#f%C3%BCr-lan-wifi-adapter)
 
-## [Schritt 4 - Erster Test](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Erster-Test-von-Kabel-und-Adapter)
+## [Schritt 5 - Erster Test](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Erster-Test-von-Kabel-und-Adapter)
 
 
