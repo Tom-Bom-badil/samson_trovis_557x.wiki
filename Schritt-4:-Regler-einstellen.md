@@ -13,4 +13,4 @@ Nun zurück zur Hauptebene, dann:
 - PA6 --> Stationsadresse (ST.-NR.) von 255 auf 247 ändern
 - PA6 --> Baudrate (BAUD) auf 19200 ändern
 
-Der Regler ist nun fertig eingestellt.
+Alle relevanten Modbus-Einstellungen sind damit gemacht.
