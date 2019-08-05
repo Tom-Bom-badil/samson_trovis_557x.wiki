@@ -58,6 +58,6 @@ POE habe ich übrigens noch nicht probiert, da mir noch kein entsprechender Adap
 
 An der Trovis befindet sich neben der offensichtlichen Frontbuche eine weitere seitliche Buchse (von vorn gesehen: links unten). Hier die Schutzabdeckung abnehmen und das Kabel einstecken.
 
-**An der Frontbuchse funtkioniert das Kabel nicht - nur an der seitlichen Buchse!**
+**An der Frontbuchse funktioniert das Kabel nicht - nur an der seitlichen Buchse!**
 
 ![IMG_4197](https://user-images.githubusercontent.com/20954551/62194178-a4465c00-b379-11e9-855d-5392cece06e7.JPG)
