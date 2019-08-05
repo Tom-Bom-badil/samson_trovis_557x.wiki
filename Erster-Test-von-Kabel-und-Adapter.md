@@ -26,4 +26,4 @@ Testscript ausführen:
 `> print(schnittstelle.read_register(0, 0))`  
 `>>> 5576`  
 
-Die Ausgabe von Register 0 sollte also das Reglermodell (bei mir: 5576) ausgeben.
+Die Ausgabe sollte also das Reglermodell (bei mir: 5576) anzeigen.
