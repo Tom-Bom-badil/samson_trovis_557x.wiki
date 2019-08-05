@@ -38,7 +38,7 @@ Grundsätzlich ist der Adapter über Masse/GND mit der Masse am Regler zu verbin
 
 ![IMG_4138](https://user-images.githubusercontent.com/20954551/62139364-7e717680-b2e9-11e9-9070-c4ba0aed6b4c.jpg)
 
-Wer au Nummer sicher gehen will, verschließt noch die nicht benutzten Löcher an der Buchsenleiste und entfernt die nicht benötigten Kontakte am Adapter - dann ist das Kabel sogar verpolsicher und kann nur in eine Richtung aufgesteckt werden.
+Wer auf Nummer sicher gehen will, verschließt noch die nicht benutzten Löcher an der Buchsenleiste und entfernt die nicht benötigten Kontakte am Adapter - dann ist das Kabel sogar verpolsicher und kann nur in eine Richtung aufgesteckt werden.
 
 Wenn man beim Zusammenlöten die einzelnen Pins mit etwas Schrumpfschlauch isoliert und am Ende das ganze mit etwas Elektrikerband umwicklet, könnte das fertige Kabel ungefähr so aussehen:
 
