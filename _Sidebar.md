@@ -20,7 +20,7 @@
 
 ## [Schritt 4 - Regler](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-4:-Regler-einstellen)
 
-## [Schritt 5 - Erster Test](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Erster-Test-von-Kabel-und-Adapter)
-* [Windows / Trovis View](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Erster-Test-von-Kabel-und-Adapter#windows-mit-trovis-view-usb-version)
-* [Linux / Bordmittel](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Erster-Test-von-Kabel-und-Adapter#linux-mit-bordmitteln)
+## [Schritt 5 - Erster Test](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-5:-Erster-Test-von-Kabel-und-Adapter)
+* [Windows / Trovis View](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-5:-Erster-Test-von-Kabel-und-Adapter#windows-mit-trovis-view-usb-version)
+* [Linux / Bordmittel](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-5:-Erster-Test-von-Kabel-und-Adapter#linux-mit-bordmitteln)
 
