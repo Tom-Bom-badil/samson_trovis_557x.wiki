@@ -14,9 +14,9 @@
 * [USB-Adapter](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-2:-Adapter-einrichten#usb-adapter)
 * [LAN/WiFi-Adapter](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-2:-Adapter-einrichten#lanwifi-adapter)
 
-## [Schritt 3 - Schnittstelle](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-2:-Virtuelle-Schnittstelle-einrichten)
-* [Für USB-Adapter](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-2:-Virtuelle-Schnittstelle-einrichten#f%C3%BCr-usb-adapter)
-* [Für LAN/WiFi-Adapter](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-2:-Virtuelle-Schnittstelle-einrichten#f%C3%BCr-lan-wifi-adapter)
+## [Schritt 3 - Schnittstelle](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-3:-Virtuelle-Schnittstelle-einrichten)
+* [Für USB-Adapter](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-3:-Virtuelle-Schnittstelle-einrichten#f%C3%BCr-usb-adapter)
+* [Für LAN/WiFi-Adapter](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-3:-Virtuelle-Schnittstelle-einrichten#f%C3%BCr-lan-wifi-adapter)
 
 ## [Schritt 4 - Regler](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-4:-Regler-einstellen)
 
