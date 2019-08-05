@@ -27,22 +27,24 @@ Unter /lib/systemd/system eine Datei `trovis.service`mit folgendem Inhalt erstel
 >   
 > [Service]  
 > PIDFile=/usr/local/smarthome/var/run/trovis.pid  
-> ExecStart=/usr/bin/socat -s -ly pty,link=/dev/ttytrovis,setuid=root,raw tcp:192.168.178.8:8234  
+> ExecStart=/usr/bin/socat -s -ly pty,link=/dev/trovis,setuid=root,raw tcp:192.168.178.8:8234  
 > User=root  
 > Restart=always  
 > RestartSec=10  
 > Type=simple  
 
-Bitte beachten: Am Ende der Zeile `ExecStart` die richtige IP und den Port von Deinem Adapter einstellen.
+Bitte beachten: Am Ende der Zeile `ExecStart` die richtige IP und den Port Deines Adapters einstellen.
 
-Mit `sudo service trovis enable` kann der Dienst bzw. die Schnittstelle jetzt dauerhaft aktiviert werden.
+Mit `sudo systemctl enable trovis.service` kann der Dienst bzw. die Schnittstelle jetzt dauerhaft aktiviert werden. Bei `sudo systemctl status trovis.service` sollte der Dienst jetzt 'grün' und als gestartet dargestellt weren.
 
-Weitere Befehle zur Steuerung der Schnittstelle: `sudo service trovis [start | stop | restart]`. Insbesondere ein `restart` kann manchmal bei einigen Adaptern erforderlich sein. Es scheint so, als würden manche LAN-Adapter nach einem gewissen Zeitraum ohne Aktivität (>z.B. 30 Minuten) die offene Verbindung kappen und in eine Art 'sleep mode' gehen; dann hilft ein einfaches `sudo service trovis restart`, und die Verbindung ist wieder da.
+Abschließend mit `sudo chmod 777 /dev/trovis` den Zugriff auf die Schnittstelle auch für nicht-root-User zulassen.
+
+Weitere Befehle zur Steuerung der Schnittstelle: `sudo service trovis [start | stop | restart]`. Insbesondere ein `restart` kann manchmal bei einigen Adaptern erforderlich sein. Es scheint so, als würden manche LAN-Adapter nach einem gewissen Zeitraum ohne Aktivität (z.B. >30 Minuten) die offene Verbindung kappen und in eine Art 'sleep mode' gehen; dann hilft ein einfaches `sudo service trovis restart`, und die Verbindung ist wieder da.
 
 # Grundsätzliche Hinweise zu Unix/Linux-Systemen
 
-Aus meinem Helios-Projekt weiss ich, dass Devices unter /dev/tty* oft für Standard-Benutzer nicht ansprechbar sind. Grund sind fast immer fehlende Rechte.
+_Aus meinem Helios-Projekt weiss ich, dass Devices unter /dev/tty* oft für Standard-Benutzer nicht ansprechbar sind. Grund sind fast immer fehlende Rechte.
 
-Ein einmaliges `sudo chmod 777 /dev/ttyUSB0` (oder ttyAMA1, oder welcher Port auch immer zugewiesen ist) wirkt hier oft Wunder. (Für die Sicherheitsfetischisten: Sinn oder Unsinn von 777 möchte ich hier nicht diskutieren. Wem das nicht gefällt, der darf für seinen Adapter gern eigene Methoden austüfteln, um ihn zum Laufen zu bringen.)_
+Ein einmaliges `sudo chmod 777 /dev/ttyUSB0` (oder /dev/ttyAMA1, /dev/trovis oder welcher Port auch immer zugewiesen ist) wirkt hier oft Wunder. (Für die Sicherheitsfetischisten: Sinn oder Unsinn von 777 möchte ich hier nicht diskutieren. Wem das nicht gefällt, der darf für seinen Adapter gern eigene Methoden austüfteln, um ihn zum Laufen zu bringen.)
 
-Manchmal (wenn auch selten) ist die standardmäßig eingestellte Baudrate der verwendeten Device nicht korrekt. Dies läßt sich mit `stty -F /dev/ttyUSB0 19200 raw -echo` beheben (für /dev/ttyUSB0 natürlich die verwendete Device eintragen, wenn diese anders lautet).
+Manchmal (wenn auch selten) ist die standardmäßig eingestellte Baudrate der verwendeten Device nicht korrekt. Dies läßt sich mit `stty -F /dev/ttyUSB0 19200 raw -echo` beheben (für /dev/ttyUSB0 natürlich die verwendete Device eintragen, wenn diese anders lautet)._
