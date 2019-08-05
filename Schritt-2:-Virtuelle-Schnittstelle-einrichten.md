@@ -8,8 +8,6 @@ _Bitte beachten: Nach Angaben einiger Nutzer sollte kein zu hoher COM-Port für 
 
 **Unix / Linux:** Der USB-Adapter ist zumeist unter /dev/ttyUSBx oder /dev/ttyAMAx ansprechbar. x steht wie der COM-Port unter Windows für eine Zahl (hier meist 0).
 
-_Bitte beachten: Aus meinem Helios-Projekt weiss ich, dass Devices unter /dev/tty* oft für Standard-Benutzer nicht ansprechbar sind. Grund sind fast immer fehlende Rechte. Ein einmaliges `sudo chmod 777 /dev/ttyUSB0` (oder ttyAMA1, oder welcher Port auch immer zugewiesen ist) wirkt hier oft Wunder. (Für die Sicherheitsfetischisten: Sinn oder Unsinn von 777 möchte ich hier nicht diskutieren. Wem das nicht gefällt, der darf für seinen Adapter gern eigene Methoden austüfteln, um ihn zum Laufen zu bringen.)_
-
 # Für LAN-/Wifi-Adapter
 
 **Windows:** Für Windows liefern einige Adapterhersteller bereits Software mit, um eine virtuelle Schnittstellen zu erstellen (z.B. die Windows-Software [VCOM](https://www.usriot.com/e/search/result/?searchid=162#!Downloads) von USRIOT). Vereinfacht gesagt wird bei dieser Art von Software ein Treiber bzw. Geräteport installiert, der dann auf einen COM-Port gemapped wird. Das weitere Prozedere ist  dann identisch zu USB-Apaptern.  Auch hier bitte den Port notieren, da wir diesen im nächsten Schritt zum Testen von Kabel und Adapter per Trovis-View benötigen.
@@ -40,3 +38,11 @@ Bitte beachten: Am Ende der Zeile `ExecStart` die richtige IP und den Port von D
 Mit `sudo service trovis enable` kann der Dienst bzw. die Schnittstelle jetzt dauerhaft aktiviert werden.
 
 Weitere Befehle zur Steuerung der Schnittstelle: `sudo service trovis [start | stop | restart]`. Insbesondere ein `restart` kann manchmal bei einigen Adaptern erforderlich sein. Es scheint so, als würden manche LAN-Adapter nach einem gewissen Zeitraum ohne Aktivität (>z.B. 30 Minuten) die offene Verbindung kappen und in eine Art 'sleep mode' gehen; dann hilft ein einfaches `sudo service trovis restart`, und die Verbindung ist wieder da.
+
+# Grundsätzliche Hinweise zu Unix/Linux-Systemen
+
+Aus meinem Helios-Projekt weiss ich, dass Devices unter /dev/tty* oft für Standard-Benutzer nicht ansprechbar sind. Grund sind fast immer fehlende Rechte.
+
+Ein einmaliges `sudo chmod 777 /dev/ttyUSB0` (oder ttyAMA1, oder welcher Port auch immer zugewiesen ist) wirkt hier oft Wunder. (Für die Sicherheitsfetischisten: Sinn oder Unsinn von 777 möchte ich hier nicht diskutieren. Wem das nicht gefällt, der darf für seinen Adapter gern eigene Methoden austüfteln, um ihn zum Laufen zu bringen.)_
+
+Manchmal (wenn auch selten) ist die standardmäßig eingestellte Baudrate der verwendeten Device nicht korrekt. Dies läßt sich mit `stty -F /dev/ttyUSB0 19200 raw -echo` beheben (für /dev/ttyUSB0 natürlich die verwendete Device eintragen, wenn diese anders lautet).
