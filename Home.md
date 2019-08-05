@@ -29,11 +29,11 @@ Um eine Kommunikation mit dem Regler aufzubauen, wird folgendes benötigt:
 * Ein **TTL-USB-, TTL-LAN- oder TTL-WiFi-Adapter**  (ich selbst verwende den [USR-TCP232-T2](https://www.usriot.com/products/serial-ttl-to-ethernet-module.html), da ich von dieser Firma bereits einen gut funktionierenden RS485-Adapter an meiner Helios KWL im Einsatz habe, und will demnächst den [Elfin-EE10](http://www.hi-flying.com/elfin-ee10-elfin-ee11) ausprobieren); weiterhin habe ich auch erfolgreich einen [Standard-USB-FTDI-Adapter](https://www.amazon.de/gp/product/B01N9RZK6I) ausprobiert, wie er auch für das Flashen von ESP-Modulen verwendet wird.
 * Ein **altes LAN- oder RJ45-Telefonkabel mit 8 Pins** für die Verbindung des Adapters mit der seitliche Buchse am Gerät (=serielles Kabel Marke 'Eigenbau').
 * Wer sauber und schick arbeiten möchte, besorgt sich noch eine passende [**Buchsenleiste**](https://www.reichelt.de/Buchsenleisten/2/index.html?ACTION=2&LA=2&GROUPID=7435) (weiblich/female) für den Anschluß des Kabels an den Adapter, sowie etwas **Schrumpfschlauch** für die Isolierung der einzelnen Pins nach dem Löten.
-* Eine **virtuelle Software-Schnittstelle**, über die der Computer (z.B. Raspi, NAS oder PC) mit dem Regler kommuniziert.
+* Eine **virtuelle Software-Schnittstelle**, über die der Computer (z.B. Raspi, NAS oder PC) mit dem Regler kommuniziert. Diese kann entweder mit Bordmitteln oder als kostenloser Download realisiert werden.
 
 Als Werkzeug wird ein **Lötkoben mit dem üblichen Lötzubehör** benötigt (zum Anlöten des Kabels an die Buchsenleiste oder direkt an den TTL-Adapter).
 
-Wenn man irgendwo also noch ein altes Netzwerkkabel herumzuliegen hat, betragen die Kosten mit einem günstigen USB-Adapter nicht einmal **~10 Euro**; bei einem LAN-Adapter dann etwas mehr.
+Wenn man irgendwo also noch ein altes Netzwerkkabel herumzuliegen hat, liegen die Kosten mit einem günstigen USB-Adapter unter **10 Euro**; mit einem LAN-Adapter geringfügig mehr.
 
 # Kann ich das Plugin/Widget erweitern?
 
