@@ -10,9 +10,9 @@
 * [Spannungsversorgung](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-1:-Datenkabel-anfertigen#spannungsversorgung-des-ttl-apdaters)
 * [Anschluss](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-1:-Datenkabel-anfertigen#und-wo-geh%C3%B6rt-das-kabel-rein)
 
-## [Schritt 2 - Adapter](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Adapter-einrichten)
-* [USB-Adapter](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Adapter-einrichten#usb-adapter)
-* [LAN/WiFi-Adapter](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Adapter-einrichten#lanwifi-adapter)
+## [Schritt 2 - Adapter](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-2:-Adapter-einrichten)
+* [USB-Adapter](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-2:-Adapter-einrichten#usb-adapter)
+* [LAN/WiFi-Adapter](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-2:-Adapter-einrichten#lanwifi-adapter)
 
 ## [Schritt 3 - Schnittstelle](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-2:-Virtuelle-Schnittstelle-einrichten)
 * [Für USB-Adapter](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-2:-Virtuelle-Schnittstelle-einrichten#f%C3%BCr-usb-adapter)
