@@ -1,4 +1,4 @@
-# Wozu dieses Projekt? (Seite noch im Aufbau)
+# Wozu dieses Projekt?
 
 Ziel ist das Lesen und Visualisieren der Parameter und Betriebsdaten von Samson Trovis 557x Heizungsreglern über LAN und/oder USB.
 
