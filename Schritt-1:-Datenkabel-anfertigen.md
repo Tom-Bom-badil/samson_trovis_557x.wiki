@@ -36,7 +36,9 @@ Grundsätzlich ist der Adapter über Masse/GND mit der Masse am Regler zu verbin
 > RxD <------------ TxD (Pin 6)  
 > GND ------------- GND (Pin 7) 
 
-![IMG_4138](https://user-images.githubusercontent.com/20954551/62139364-7e717680-b2e9-11e9-9070-c4ba0aed6b4c.jpg)
+![62139364-7e717680-b2e9-11e9-9070-c4ba0aed6b4c](https://user-images.githubusercontent.com/20954551/62523147-7490cb80-b833-11e9-8d51-4e86006979ea.jpg)
+
+_Achtung: Bei USB-Adaptern ist der Anschluss von Vcc/+5V nicht erforderlich, da diese über die USB-Buchse des Rechners gespeist werden. Wer seinen LAN/WiFI-Adapter durch den regler versorgen will, sollte bitte erst die Hinweise unter 'Spannungsversorgung' weiter unten lesen._
 
 Wer auf Nummer sicher gehen will, verschließt noch die nicht benutzten Löcher an der Buchsenleiste und entfernt die nicht benötigten Kontakte am Adapter - dann ist das Kabel sogar verpolsicher und kann nur in eine Richtung aufgesteckt werden.
 
