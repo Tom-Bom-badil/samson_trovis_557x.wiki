@@ -27,7 +27,7 @@ Sollen Einstellungen wir Port, Baudrate oder Abfrageintervall geändert werden, 
 
 # Items hinzufügen oder entfernen
 
-Die Datei `/usr/local/smarthome/items/trovis.yaml` enthält alle Item-Definitionen und kann jederzeit erweitert oder gekürzt werden.
+Die Datei `/usr/local/smarthome/items/trovis.yaml` enthält alle Item-Definitionen und kann jederzeit erweitert oder gekürzt werden. In der Datei `plugin.yaml` im Plugin-Verzeichnis ist eine detaillierte Beschreibung aller Itemattribute zu finden.
 
 # Neustart
 
