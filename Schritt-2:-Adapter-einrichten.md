@@ -12,7 +12,7 @@ Eine typische Beispielkonfiguration mit einer Frizbox als Router könnte also la
 
 - Router (Fritz): IP 192.168.178.1
 - Raspi mit smartHomeNG: IP 192.168.178.2, Subnet 255.255.255.0, Gateway 192.168.178.1
-- LAN/Wifi-Adapter für die Trovis: IP 192.168.178.3, Subnet 255.255.255.0, Gateway 192.168.178.1
+- LAN/Wifi-Adapter für die Trovis: IP 192.168.178.8, Subnet 255.255.255.0, Gateway 192.168.178.1
 
 _Tip: Konfiguriere das WiFi Deines Smartphones kurzzeitig auf 'fixed IP' mit einer Adresse im Auslieferungs-Adreßbereich des LAN/WiFi-Adapters. Anschließend kann man von dort aus im Browser meist die Config-Seite des Adapters erreichen, indem man die werksseitig eingestellte IP des Adapters in die Adressleiste eintippt. Nun die IP-Adresse in den bereich des heimischen netzwerkes ändern, speichern und den Adapter neu starten - schon ist dieser im Netzwerk zu sehen._
 
@@ -36,4 +36,4 @@ Im Folgenden nun einige Screenshots, wie die Einrichtung beu USR / Waveshare-Ada
 6. Neustart durchführen (Achtung - Modul bootet dann mit der neuen IP-Adresse!)
 ![6_restart](https://user-images.githubusercontent.com/20954551/62520517-11506a80-b82e-11e9-9e1d-99b48500cb79.png)
 
-Diese Screenshots sind natürlich nur Beispiele - auf Adaptern anderer Hersteller können die Konfigurationsseiten natürlich anders aussehen.
+Diese Screenshots sind natürlich nur Beispiele - auf Adaptern anderer Hersteller können die Konfigurationsseiten natürlich anders aussehen, das Grundprinzip bleibt aber gleich.
