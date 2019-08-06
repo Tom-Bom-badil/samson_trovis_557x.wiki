@@ -46,7 +46,7 @@ Wenn man vor dem Anlöten die Pins etwas Schrumpfschlauch übergezogen hat und a
 
 ![IMG_4195](https://user-images.githubusercontent.com/20954551/62194082-66493800-b379-11e9-817c-37c865b30689.JPG)
 
-Zur Befestigung bietet sich die rechte Seite des Reglers an (das Kabel ist lang genug) - ein kleines Gehäuse mit etwas doppelseitigem Klebeband reicht völlig aus, um Kurzschlüsse durch freiliegende Pins zu verhindern.
+Zur Befestigung bietet sich die rechte Seite des Reglers an (das Kabel ist lang genug) - ein kleines Gehäuse, das mit doppelseitigem Klebeband befestigt wird, reicht völlig aus, um Kurzschlüsse durch freiliegende Pins zu verhindern.
 
 _Anmerkung für die Schnittstellenprofis: Es stehen offensichtlich auch Ready-to-Send (RTS) und Clear-to-Send (CTS) zur Flußsteuerung zur Verfügung. Diese müssen jedoch nicht zwingend beschaltet sein. Falls jemand ausprobiert hat, ob das Auslesen mit Flußsteuerung tatsächlich signifikant schneller ist (was ich bezweifle): Lass mich bitte das Ergebnis wissen!_
 
