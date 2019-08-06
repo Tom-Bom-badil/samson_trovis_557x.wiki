@@ -2,14 +2,27 @@
 
 Ein guter Test, ob Kabel und Adapter funktionieren, ist unter Windows das kostenlose [Trovis-View](https://www.samson.de/de/service-support/downloads/trovis-view/) des Reglerherstellers.
 
+Nach der Installation und dem ersten Aufruf von Trovis-View bitte den richtigen Regler und die korrekte Firmware-Version auswählen (notfalls 1x Regler stromlos machen (Sicherung raus und wieder rein - beim Hochfahren zeigt der Regler die Firmware-Version an, z.B. '2.21'):
 
+![3](https://user-images.githubusercontent.com/20954551/62521944-eddaef00-b830-11e9-95a4-02b26e574406.png)
 
-Nach der Installation und dem ersten Aufruf von Trovis-View bitte den richtigen Regler und die korrekte Firmware-Version auswählen (notfalls 1x Regler stromlos machen (Sicherung raus und wieder rein - beim Hochfahren zeigt der Regler die Firmware-Version an, z.B. '2.21'). Dann sollte unter Optionen --> Kommunikation --> Anschlusseinstellungen der richtige COM-Port (siehe oben) eingestellt werden.
+Dann sollte unter Optionen --> Kommunikation --> Anschlusseinstellungen der richtige COM-Port (siehe vorheriger Abschnitt) eingestellt werden:
 
-Über 'Regler auslesen' sollte Trovis-View jetzt Daten erhalten (dauert ca. 40s).
+![4](https://user-images.githubusercontent.com/20954551/62521980-0519dc80-b831-11e9-8bf6-da1854e24b49.png)
 
+Über 'Regler auslesen' sollte Trovis-View jetzt Daten erhalten - dies kann bis zu einer Minute dauern, also ist Geduld gefragt:
 
-# Linux mit Bordmitteln
+![5](https://user-images.githubusercontent.com/20954551/62522038-22e74180-b831-11e9-9eae-4839b4f4bfaa.png)
+
+Wurden alle daten ausgelesen (=es erschien keine Fehlermeldung), kann man jetzt alle Einstellungen des Reglers einsehen und ggf. auch ändern:
+
+![6](https://user-images.githubusercontent.com/20954551/62522141-5c1fb180-b831-11e9-9530-a9eca1be0abf.png)
+
+Wer an dieser Stelle angekommen ist, hat die Ersteinrichtung erfolgreich abgeschlossen und verfügt über die Möglichkeit, den Regler komfortabel einzustellen.
+
+# Unix / Linux mit Bordmitteln
+
+Unter *x erfolgt der Test wie in den meisten Fällen auf der Kommandozeile:
 
 Wenn Python und PIP noch nicht installiert sind:  
 `sudo apt-install python3 python-pip`
