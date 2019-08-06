@@ -52,4 +52,4 @@ _Aus meinem Helios-Projekt weiss ich, dass Devices unter /dev/tty* oft für Stan
 
 _Ein einmaliges `sudo chmod 777 /dev/ttyUSB0` (oder /dev/ttyAMA1, /dev/trovis oder welcher Port auch immer zugewiesen ist) wirkt hier oft Wunder. (Für die Sicherheitsfetischisten: Sinn oder Unsinn von 777 möchte ich hier nicht diskutieren. Wem das nicht gefällt, der darf für seinen Adapter gern eigene Methoden austüfteln, um ihn zum Laufen zu bringen.)_
 
-_Manchmal (wenn auch selten) ist auch die standardmäßig eingestellte Baudrate der verwendeten Device nicht korrekt. Dies läßt sich mit `stty -F /dev/ttyUSB0 19200 raw -echo` beheben (für /dev/ttyUSB0 natürlich die verwendete Device eintragen, wenn diese anders lautet)._
+_Manchmal (wenn auch selten) wird auch die standardmäßig eingestellte Baudrate der verwendeten Device nicht korrekt erkannt. Dies läßt sich mit `stty -F /dev/trovis 19200 raw -echo` beheben (für /dev/trovis natürlich die verwendete Device eintragen, wenn diese anders heißt, z.B. /dev/ttyUSB0)._
