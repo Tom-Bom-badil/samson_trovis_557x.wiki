@@ -34,3 +34,5 @@ Die Datei `/usr/local/smarthome/items/trovis.yaml` enthält alle Item-Definition
 Bitte am Ende den Neustart von shNG nicht vergessen: `sudo service smarthome restart`  
 
 Das Backend und das Admin-Interface sollten jetzt die Trovis-Items enthalten, welche alle 60s (Standard) mit Daten befüllt werden.
+
+![111](https://user-images.githubusercontent.com/20954551/62578535-ac365c80-b8a1-11e9-8445-83848b065107.png)
