@@ -16,7 +16,7 @@ Eine typische Beispielkonfiguration mit einer Frizbox als Router könnte also la
 
 _Tip: Konfiguriere das WiFi Deines Smartphones kurzzeitig auf 'fixed IP' mit einer Adresse im Auslieferungs-Adreßbereich des LAN/WiFi-Adapters. Anschließend kann man von dort aus im Browser meist die Config-Seite des Adapters erreichen, indem man die werksseitig eingestellte IP des Adapters in die Adressleiste eintippt. Nun die IP-Adresse in den bereich des heimischen netzwerkes ändern, speichern und den Adapter neu starten - schon ist dieser im Netzwerk zu sehen._
 
-Im Folgenden nun einige Screenshots, wie die Einrichtung beu USR / Waveshare-Adaptern erfolgt:
+Im Folgenden nun einige Screenshots, wie die Einrichtung bei USR / Waveshare-Adaptern erfolgt:
 
 1. Übersichtsseite
 ![1_uebersicht](https://user-images.githubusercontent.com/20954551/62520362-b7e83b80-b82d-11e9-9e99-c637ca0f23aa.png)
