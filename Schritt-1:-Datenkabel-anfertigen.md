@@ -42,9 +42,11 @@ _Achtung: Bei USB-Adaptern ist der Anschluss von Vcc/+5V nicht erforderlich, da 
 
 Wer auf Nummer sicher gehen will, verschließt noch die nicht benutzten Löcher an der Buchsenleiste und entfernt die nicht benötigten Kontakte am Adapter - dann ist das Kabel sogar verpolsicher und kann nur in eine Richtung aufgesteckt werden.
 
-Wenn man beim Zusammenlöten die einzelnen Pins mit etwas Schrumpfschlauch isoliert und am Ende das ganze mit etwas Elektrikerband umwicklet, könnte das fertige Kabel ungefähr so aussehen:
+Wenn man vor dem Anlöten die Pins etwas Schrumpfschlauch übergezogen hat und am Ende alles mit etwas Elektrikerband umwickelt, könnte das fertige Kabel ungefähr so aussehen:
 
 ![IMG_4195](https://user-images.githubusercontent.com/20954551/62194082-66493800-b379-11e9-817c-37c865b30689.JPG)
+
+Zur Befestigung bietet sich die rechte Seite des Reglers an (das Kabel ist lang genug) - ein kleines Gehäuse mit etwas doppelseitigem Klebeband reicht völlig aus, um Kurzschlüsse durch freiliegende Pins zu verhindern.
 
 _Anmerkung für die Schnittstellenprofis: Es stehen offensichtlich auch Ready-to-Send (RTS) und Clear-to-Send (CTS) zur Flußsteuerung zur Verfügung. Diese müssen jedoch nicht zwingend beschaltet sein. Falls jemand ausprobiert hat, ob das Auslesen mit Flußsteuerung tatsächlich signifikant schneller ist (was ich bezweifle): Lass mich bitte das Ergebnis wissen!_
 
