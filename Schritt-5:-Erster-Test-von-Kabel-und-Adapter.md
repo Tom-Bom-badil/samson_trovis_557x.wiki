@@ -14,7 +14,7 @@ Dann sollte unter Optionen --> Kommunikation --> Anschlusseinstellungen der rich
 
 ![5](https://user-images.githubusercontent.com/20954551/62522038-22e74180-b831-11e9-9eae-4839b4f4bfaa.png)
 
-Wurden alle daten ausgelesen (=es erschien keine Fehlermeldung), kann man jetzt alle Einstellungen des Reglers einsehen und ggf. auch ändern:
+Wurden alle Daten ausgelesen (=es erschien keine Fehlermeldung), kann man jetzt alle Einstellungen des Reglers einsehen und ggf. auch ändern:
 
 ![6](https://user-images.githubusercontent.com/20954551/62522141-5c1fb180-b831-11e9-9530-a9eca1be0abf.png)
 
