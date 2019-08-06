@@ -10,12 +10,17 @@ _Bitte beachten: Nach Angaben einiger Nutzer sollte kein zu hoher COM-Port für 
 
 # Für LAN-/Wifi-Adapter
 
-**Windows:** Für Windows liefern einige Adapterhersteller bereits Software mit, um eine virtuelle Schnittstellen zu erstellen (z.B. die Windows-Software [VCOM](https://www.usriot.com/e/search/result/?searchid=162#!Downloads) von USRIOT). Vereinfacht gesagt wird bei dieser Art von Software ein Treiber bzw. Geräteport installiert, der dann auf einen COM-Port gemapped wird. Das weitere Prozedere ist  dann identisch zu USB-Apaptern.  Auch hier bitte den Port notieren, da wir diesen im nächsten Schritt zum Testen von Kabel und Adapter per Trovis-View benötigen.
+**Windows:** Für Windows liefern einige Adapterhersteller bereits Software mit, um eine virtuelle Schnittstellen zu erstellen (z.B. die Windows-Software [VCOM](https://www.usriot.com/e/search/result/?searchid=162#!Downloads) von USRIOT). Vereinfacht gesagt wird bei dieser Art von Software ein Treiber bzw. Geräteport installiert, der dann auf einen COM-Port gemapped wird. Das weitere Prozedere ist  dann identisch zu USB-Apaptern.  Auch hier bitte den Port notieren, da wir diesen im nächsten Schritt zum Testen von Kabel und Adapter per Trovis-View benötigen:
+
+![1](https://user-images.githubusercontent.com/20954551/62521374-d51e0980-b82f-11e9-9d68-c54a58225f40.png)
+
+Das Praktische an dieser Art Treiber ist, dass man quasi einen kostenlosen 'Port sniffer' gleich mitgeliefert bekommt, mit dem man die Kommunikation über die Schnittstelle verfolgen kann. Dies hilft ungemein bei der Entwicklung für unbekannte Protokolle, wie es z.B. bei meiner Helios KWL der Fall war:
+
+![2](https://user-images.githubusercontent.com/20954551/62521484-0a2a5c00-b830-11e9-8433-1f4413dff2f2.png)
 
 **Unix / Linux:** Hier kann man sich mit Bordmitteln eine virtuelle Schittstelle schnell selbst erstellen:
 
 Unter /lib/systemd/system eine Datei `trovis.service`mit folgendem Inhalt erstellen (Achtung, root-Berechtigung erforderlich):
-
 
 > [Install]  
 > WantedBy=default.target  
@@ -33,13 +38,13 @@ Unter /lib/systemd/system eine Datei `trovis.service`mit folgendem Inhalt erstel
 > RestartSec=10  
 > Type=simple  
 
-Bitte beachten: Am Ende der Zeile `ExecStart` die richtige IP und den Port Deines Adapters einstellen.
+Bitte beachten: Am Ende der Zeile `ExecStart` die richtige IP und den Port Deines Adapters einstellen!
 
-Mit `sudo systemctl enable trovis.service` kann der Dienst bzw. die Schnittstelle jetzt dauerhaft aktiviert werden. Bei `sudo systemctl status trovis.service` sollte der Dienst jetzt 'grün' und als gestartet dargestellt weren.
+Mit `sudo systemctl enable trovis.service` kann der Dienst bzw. die Schnittstelle jetzt dauerhaft aktiviert werden. Bei `sudo systemctl status trovis.service` sollte der Dienst danach 'grün' und als gestartet dargestellt weren.
 
 Abschließend mit `sudo chmod 777 /dev/trovis` den Zugriff auf die Schnittstelle auch für nicht-root-User zulassen.
 
-Weitere Befehle zur Steuerung der Schnittstelle: `sudo service trovis [start | stop | restart]`. Insbesondere ein `restart` kann manchmal bei einigen Adaptern erforderlich sein. Es scheint so, als würden manche LAN-Adapter nach einem gewissen Zeitraum ohne Aktivität (z.B. >30 Minuten) die offene Verbindung kappen und in eine Art 'sleep mode' gehen; dann hilft ein einfaches `sudo service trovis restart`, und die Verbindung ist wieder da.
+Weitere Befehle zur Steuerung der Schnittstelle: `sudo service trovis [start | stop | restart]`. Insbesondere ein `restart` kann bei einigen Adaptern manchmal erforderlich sein. Es scheint so, als würden manche LAN-Adapter nach einem gewissen Zeitraum ohne Aktivität (z.B. >30 Minuten) die offene Verbindung kappen und in eine Art 'sleep mode' gehen; dann hilft ein einfaches `sudo service trovis restart`, und die Verbindung ist wieder da.
 
 # Grundsätzliche Hinweise zu Unix/Linux-Systemen
 
