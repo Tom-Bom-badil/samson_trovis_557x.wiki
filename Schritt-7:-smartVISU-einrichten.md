@@ -1,1 +1,1 @@
-<todo>
+<todo - smartVISU Widget muss noch erstellt werden>
