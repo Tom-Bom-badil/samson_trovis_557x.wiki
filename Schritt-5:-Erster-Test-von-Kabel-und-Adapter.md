@@ -8,7 +8,7 @@ Nach der Installation und dem ersten Aufruf von Trovis-View bitte den richtigen 
 
 Dann sollte unter Optionen --> Kommunikation --> Anschlusseinstellungen der richtige COM-Port (siehe vorheriger Abschnitt) eingestellt werden:
 
-![4](https://user-images.githubusercontent.com/20954551/62521980-0519dc80-b831-11e9-8bf6-da1854e24b49.png)
+![__4](https://user-images.githubusercontent.com/20954551/62522534-2cbd7480-b832-11e9-9684-78f47b13083d.png)
 
 Über 'Regler auslesen' sollte Trovis-View jetzt Daten erhalten - dies kann bis zu einer Minute dauern, also ist Geduld gefragt:
 
