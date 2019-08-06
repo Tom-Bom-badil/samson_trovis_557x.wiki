@@ -15,3 +15,25 @@ Eine typische Beispielkonfiguration mit einer Frizbox als Router könnte also la
 - LAN/Wifi-Adapter für die Trovis: IP 192.168.178.3, Subnet 255.255.255.0, Gateway 192.168.178.1
 
 _Tip: Konfiguriere das WiFi Deines Smartphones kurzzeitig auf 'fixed IP' mit einer Adresse im Auslieferungs-Adreßbereich des LAN/WiFi-Adapters. Anschließend kann man von dort aus im Browser meist die Config-Seite des Adapters erreichen, indem man die werksseitig eingestellte IP des Adapters in die Adressleiste eintippt. Nun die IP-Adresse in den bereich des heimischen netzwerkes ändern, speichern und den Adapter neu starten - schon ist dieser im Netzwerk zu sehen._
+
+Im Folgenden nun einige Screenshots, wie die Einrichtung beu USR / Waveshare-Adaptern erfolgt:
+
+1. Übersichtsseite
+![1_uebersicht](https://user-images.githubusercontent.com/20954551/62520362-b7e83b80-b82d-11e9-9e99-c637ca0f23aa.png)
+
+2. Netzwerkeinstellungen
+![2_netzwerk](https://user-images.githubusercontent.com/20954551/62520390-ca627500-b82d-11e9-8905-ecff3e9ecc23.png)
+
+3. Serielle Schnittstelle
+![3_schnittstelle](https://user-images.githubusercontent.com/20954551/62520422-da7a5480-b82d-11e9-92e7-ce2cb2c6b72e.png)
+
+4. Diverse Einstellungen (1)
+![4_diverses](https://user-images.githubusercontent.com/20954551/62520442-e403bc80-b82d-11e9-9130-23352a62f44c.png)
+
+5. Diverse Einstellungen (2)
+![5_diverses2](https://user-images.githubusercontent.com/20954551/62520478-f847b980-b82d-11e9-9ab1-6db7294ed44a.png)
+
+6. Neustart durchführen (Achtung - Modul bootet dann mit der neuen IP-Adresse!)
+![6_restart](https://user-images.githubusercontent.com/20954551/62520517-11506a80-b82e-11e9-9e1d-99b48500cb79.png)
+
+Diese Screenshots sind natürlich nur Beispiele - auf Adaptern anderer Hersteller können die Konfigurationsseiten natürlich anders aussehen.
