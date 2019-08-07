@@ -32,7 +32,7 @@ Unter /lib/systemd/system eine Datei `trovis.service`mit folgendem Inhalt erstel
 >   
 > [Service]  
 > PIDFile=/usr/local/smarthome/var/run/trovis.pid  
-> ExecStart=/usr/bin/socat -s -ly pty,link=/dev/trovis,setuid=root,raw tcp:192.168.178.8:8234  
+> ExecStart=/usr/bin/socat -s -ly pty,link=/dev/ttytrovis,setuid=root,raw tcp:192.168.178.8:8234  
 > User=root  
 > Restart=always  
 > RestartSec=10  
