@@ -10,9 +10,9 @@ Das Plugin wird für eine Trovis 5576-0003 entwickelt, sollte jedoch auch auf al
 
 Das Projekt besteht aus 3 Teilen:
 
-* Einem speziell gefertigten seriellen Kabel und dem richtigen Setup der Schnittstelle für die Kommunkation PC <--> Regler. Natürlich sollte auch das nicht ganz preiswerte Originalkabel von KT-Elektronik (USB-Converter 3) hier seinen Dienst tun; dann ist der Regler aber nicht über LAN erreichbar.
-* Einer Erweiterung für [smarthomeNG](https://github.com/smarthomeNG/smarthome/wiki) zum Lesen und Aufbereiten der Daten („Plugin“).
-* Einer Erweiterung für [smartVISU](https://github.com/Martin-Gleiss/smartvisu/wiki) zum Anzeigen der Daten („Widget“) --> in Arbeit, siehe Bild
+* Einem speziell gefertigten seriellen Kabel und dem richtigen Setup der Schnittstelle für die Kommunkation PC <--> Regler. Natürlich sollte auch das nicht ganz preiswerte Originalkabel von KT-Elektronik (USB-Converter 3) hier seinen Dienst tun; dann ist der Regler aber nicht über LAN erreichbar,
+* Einer Erweiterung für [smarthomeNG](https://github.com/smarthomeNG/smarthome/wiki) zum Lesen und Aufbereiten der Rohdaten („Plugin“),
+* Einer Erweiterung für [smartVISU](https://github.com/Martin-Gleiss/smartvisu/wiki) zum Anzeigen der Daten („Widget“) --> in Arbeit, siehe Bild.
 
 Grundsätzlich verfügen die Regler -je nach Modell- über verschiedene Schnittstellen:
 
