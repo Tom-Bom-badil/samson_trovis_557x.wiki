@@ -20,7 +20,7 @@ Grundsätzlich verfügen die Regler -je nach Modell- über verschiedene Schnitts
 * Einen Zählerbus für einen oder mehrere Wärmemengenzähler.
 * Einen seriellen Bus (RS232 mit Modbus RTU), z.B. zur Kommunikation mit Trovis View.
 
-In diesem Projekt wird der serielle Bus verwendet, um 16-bit Speicherplätze ("Register") und Einzelbits ("Coils") mit den Einstellungen und Betriebswerten in regelmäßigen Intervallen auszulesen.
+In diesem Projekt wird der serielle Bus verwendet, um sogenannte "Register" (16-bit Speicherplätze, engl. Parameters --> PA1..n) und Schalter (Einzelbits, engl. Coils --> CO1..n) mit den vorhandenen Einstellungen und Betriebswerten in regelmäßigen Intervallen auszulesen.
 
 Für nicht-5576-Modelle ist ggf. die Liste der verfügbaren Register und Coils anzupassen (eine Liste aller lesbaren Reister und Coils der Standard-Firmware ist im Projekt enthalten; allerdings machen nicht alle Register und Coils auf jedem Regler Sinn (je nach Ausstattung des Reglers)).
 
