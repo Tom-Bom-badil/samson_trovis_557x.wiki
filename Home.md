@@ -16,9 +16,9 @@ Das Projekt besteht aus 3 Teilen:
 
 Grundsätzlich verfügen die Regler -je nach Modell- über verschiedene Schnittstellen:
 
-* Ein Gerätebus (vermutlich SPI) zur Kommunikation mit einem Leitsystem.
-* Ein Zählerbus für einen oder mehrere Wärmemengenzähler.
-* Ein serieller Bus (RS232 mit Modbus RTU), z.B. zur Kommunikation mit Trovis View.
+* Einen Gerätebus (vermutlich SPI) zur Kommunikation mit einem Leitsystem.
+* Einen Zählerbus für einen oder mehrere Wärmemengenzähler.
+* Einen seriellen Bus (RS232 mit Modbus RTU), z.B. zur Kommunikation mit Trovis View.
 
 In diesem Projekt wird der serielle Bus verwendet, um 16-bit Speicherplätze ("Register") und Einzelbits ("Coils") mit den Einstellungen und Betriebswerten in regelmäßigen Intervallen auszulesen.
 
