@@ -40,9 +40,9 @@ Grundsätzlich ist der Adapter über Masse/GND mit der Masse am Regler zu verbin
 
 _Achtung: Bei USB-Adaptern ist der Anschluss von Vcc/+5V nicht erforderlich, da diese über die USB-Buchse des Rechners gespeist werden. Wer seinen LAN/WiFI-Adapter durch den regler versorgen will, sollte bitte erst die Hinweise unter 'Spannungsversorgung' weiter unten lesen._
 
-Wer auf Nummer sicher gehen will, verschließt noch die nicht benutzten Löcher an der Buchsenleiste und entfernt die nicht benötigten Kontakte am Adapter - dann ist das Kabel sogar verpolsicher und kann nur in eine Richtung aufgesteckt werden.
+Wer auf Nummer sicher gehen will, verschließt noch die nicht benutzten Löcher an der Buchsenleiste und entfernt die nicht benötigten Kontakte am Adapter (siehe Foto) - dann ist das Kabel sogar verpolsicher und kann nur in eine Richtung aufgesteckt werden.
 
-Wenn man vor dem Anlöten die Pins etwas Schrumpfschlauch übergezogen hat und am Ende alles mit etwas Elektrikerband umwickelt, könnte das fertige Kabel ungefähr so aussehen:
+Wenn man vor dem Anlöten der Pins etwas Schrumpfschlauch über das Kabel gezogen hat und am Ende alles mit etwas Elektrikerband umwickelt, könnte das fertige Kabel ungefähr so aussehen:
 
 ![IMG_4195](https://user-images.githubusercontent.com/20954551/62194082-66493800-b379-11e9-817c-37c865b30689.JPG)
 
