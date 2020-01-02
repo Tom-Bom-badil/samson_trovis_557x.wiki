@@ -6,9 +6,11 @@ _Tip: Wer es einfach haben möchte, nimmt das fertige [Raspi-Image von Onkelandi
 
 # Kopieren des Plugins
 
-_(Dieser Schritt ist nur solange notwendig, bis das Plugin in die offizielle shNG Plugin-Sammlung aufgenommen wurde. Es empfiehlt sich, für das Kopieren Samba auf dem shNG-System einzurichten, da dann einfaches Copy-Paste im Windows Explorer möglich ist - siehe [hier](https://www.smarthomeng.de/user/installation/komplettanleitung_samba.html))._
+~~(Dieser Schritt ist nur solange notwendig, bis das Plugin in die offizielle shNG Plugin-Sammlung aufgenommen wurde. Es empfiehlt sich, für das Kopieren Samba auf dem shNG-System einzurichten, da dann einfaches Copy-Paste im Windows Explorer möglich ist - siehe [hier](https://www.smarthomeng.de/user/installation/komplettanleitung_samba.html)).~~
 
-Dieses Git als .zip herunterladen und entpacken. Anschließend im Plugin-Pfad von shNG (üblicherweise /usr/local/smarthome/plugins) ein Verzeichnis 'Trovis557x' erstellen und alle Dateien des Gits dorthin kopieren.
+~~Dieses Git als .zip herunterladen und entpacken. Anschließend im Plugin-Pfad von shNG (üblicherweise /usr/local/smarthome/plugins) ein Verzeichnis 'Trovis557x' erstellen und alle Dateien des Gits dorthin kopieren.~~
+
+Das Plugin ist mittlerweile fester Bestandteil des shNG Plugin-Repos, wird also automatisch mit allen anderen shNG-Plugins installiert.
 
 Anschließend die Datei `shNG-items/trovis.yaml` in das Verzeichnis `/usr/local/smarthome/items` kopieren.
 
