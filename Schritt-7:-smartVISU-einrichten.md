@@ -5,6 +5,7 @@ Derzeit werden die Elemente noch einzeln und nicht als kombiniertes Widget in de
 Links:
 * umschaltbare svg's mit Hydraulikschema und farbiger Kennzeichnung des aktuellen Betriebszustands (Aus, Heizung, Warmwasser); darauf die aktuellen Messwerte aus dem Regler; klick=vergrößerte Ansicht mit zusätzlichen Beschriftungen
 * in 'Plain HTML/CSS' gezeichneter Regler mit svg's für die Bedienknöpfe; im Display als HTML-Tabelle die Betriebsdaten; Klick=Plot mit Wochenansicht der gemessenen Temperaturen
+
 Rechts:
 * verschiedene Plots mit historischen Betriebswerten (Standardansicht=jeweils 2 Tage, Klick=Popup mit 7-Tages-Ansicht)
 
