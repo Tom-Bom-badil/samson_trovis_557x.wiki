@@ -12,7 +12,7 @@ _Tip: Wer es einfach haben möchte, nimmt das fertige [Raspi-Image von Onkelandi
 
 Das Plugin ist mittlerweile fester Bestandteil des shNG Plugin-Repos, wird also automatisch mit allen anderen shNG-Plugins installiert.
 
-Anschließend die Datei `shNG-items/trovis.yaml` in das Verzeichnis `/usr/local/smarthome/items` kopieren.
+Die Datei `<plugin-Verzeichnis>/shNG-items/trovis.yaml` muss noch von Hand in das Verzeichnis `/usr/local/smarthome/items` kopiert werden.
 
 # Installation der benötigten Module
 
