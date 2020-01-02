@@ -12,6 +12,6 @@ Rechts:
 
 ![Beispiel1](https://user-images.githubusercontent.com/20954551/71661699-5336fb80-2d4f-11ea-9153-201dc349fa5d.png)
 
-![Beispiel2](https://user-images.githubusercontent.com/20954551/71663252-b7a88980-2d54-11ea-9e62-7e479eca4ead.png)
+![Beispiel2](https://user-images.githubusercontent.com/20954551/71663900-3d2d3900-2d57-11ea-8353-309e2d9fb924.png)
 
 ![Beispiel3](https://user-images.githubusercontent.com/20954551/71661880-e40dd700-2d4f-11ea-8eaf-649efa3ac873.png)
