@@ -4,7 +4,7 @@ Ziel ist das Lesen und Visualisieren der Parameter und Betriebsdaten von Samson 
 
 Das Programm wird für eine Trovis 5576-0003 entwickelt, sollte jedoch auch auf allen anderen Modellen mit Modbus-Schnittstelle lauffähig sein (z.B. 5571, 5573, 5578, 5579 - das wurde mangels Reglern aber nicht getestet).
 
-![visu](https://user-images.githubusercontent.com/20954551/70096203-d0733180-1626-11ea-8b0c-52edc6bcf0fa.png)
+![Beispiel](https://user-images.githubusercontent.com/20954551/71661699-5336fb80-2d4f-11ea-9153-201dc349fa5d.png)
 
 # Wie funktioniert das?
 
