@@ -1,4 +1,7 @@
-<todo - smartVISU Widget muss noch erstellt werden>
+_<todo - smartVISU Widget muss noch erstellt werden>_
 
-Der aktuelle Bearbeitungsstand ist wie folgt:
-![visu](https://user-images.githubusercontent.com/20954551/70096203-d0733180-1626-11ea-8b0c-52edc6bcf0fa.png)
+Derzeit werden die Elemente noch einzeln und nicht als kombiniertes Widget in den HTML-Code eingefügt. Der aktuelle Bearbeitungsstand ist wie folgt:
+
+![Beispiel1](https://user-images.githubusercontent.com/20954551/71661699-5336fb80-2d4f-11ea-9153-201dc349fa5d.png)
+
+![Beispiel2](https://user-images.githubusercontent.com/20954551/71661880-e40dd700-2d4f-11ea-8eaf-649efa3ac873.png)
