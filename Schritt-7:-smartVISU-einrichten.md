@@ -1,6 +1,12 @@
 _<todo - smartVISU Widget muss noch erstellt werden>_
 
-Derzeit werden die Elemente noch einzeln und nicht als kombiniertes Widget in den HTML-Code eingefügt. Der aktuelle Bearbeitungsstand ist wie folgt:
+Derzeit werden die Elemente noch einzeln und nicht als kombiniertes Widget in den HTML-Code eingefügt. In der Beispielseite hier wird z.B. folgendes angezeigt:
+
+Links:
+* umschaltbare svg's mit Hydraulikschema und farbiger Kennzeichnung des aktuellen Betriebszustands (Aus, Heizung, Warmwasser); darauf die aktuellen Messwerte aus dem Regler; klick=vergrößerte Ansicht mit zusätzlichen Beschriftungen
+* in 'Plain HTML/CSS' gezeichneter Regler mit svg's für die Bedienknöpfe; im Display als HTML-Tabelle die Betriebsdaten; Klick=Plot mit Wochenansicht der gemessenen Temperaturen
+Rechts:
+* verschiedene Plots mit historischen Betriebswerten (Standardansicht=jeweils 2 Tage, Klick=Popup mit 7-Tages-Ansicht)
 
 ![Beispiel1](https://user-images.githubusercontent.com/20954551/71661699-5336fb80-2d4f-11ea-9153-201dc349fa5d.png)
 
