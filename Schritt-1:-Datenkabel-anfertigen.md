@@ -36,6 +36,8 @@ Grundsätzlich ist der Adapter über Masse/GND mit der Masse am Regler zu verbin
 > RxD <------------ TxD (Pin 6)  
 > GND ------------- GND (Pin 7) 
 
+_Hinweis für die 5573:_ Gemäß User @theMPstig müssen bei der 5573 auf Reglerseite die beiden äußeren Pins 1+8 statt 3+6 für RxD/TxD verwendet werden. Auch muss dort die Modemfunktion an sich UND die automatische Modemkonfiguration abgeschaltet werden. Weiteres dazu [hier](https://knx-user-forum.de/forum/supportforen/smarthome-py/1390281-trovis-557x-heizungsregler-plugin?p=1684638#post1684638) und [hier](https://knx-user-forum.de/forum/supportforen/smarthome-py/1390281-trovis-557x-heizungsregler-plugin?p=1685113#post1685113).
+
 ![62139364-7e717680-b2e9-11e9-9070-c4ba0aed6b4c](https://user-images.githubusercontent.com/20954551/62523147-7490cb80-b833-11e9-8d51-4e86006979ea.jpg)
 
 _Achtung: Bei USB-Adaptern ist der Anschluss von Vcc/+5V nicht erforderlich, da diese über die USB-Buchse des Rechners gespeist werden. Wer seinen LAN/WiFI-Adapter durch den regler versorgen will, sollte bitte erst die Hinweise unter 'Spannungsversorgung' weiter unten lesen._
