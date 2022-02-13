@@ -29,6 +29,8 @@ In diesem Projekt wird der serielle Bus verwendet, um sogenannte "Register" (16-
 
 Für nicht-5576-Modelle ist ggf. die Liste der verfügbaren Register und Coils anzupassen (eine Liste aller lesbaren Reister und Coils der Standard-Firmware ist im Projekt enthalten; allerdings machen nicht alle Register und Coils auf jedem Regler Sinn (je nach Ausstattung des Reglers)).
 
+> Nachtrag Stand 01/2022: Meines Wissens wurde mein shNG-Plugin mittlerweile auch in Richtung FHEM und OpenHAB migriert - Schritt 1 mit dem Kabel bleibt dennoch derselbe. Viel Erfolg!
+
 # Was wird benötigt, und was kostet das?
 
 Um eine Kommunikation mit dem Regler aufzubauen, wird folgendes benötigt:
