@@ -6,7 +6,8 @@ Das Programm wird für eine Trovis 5576-0003 entwickelt, sollte jedoch auch auf 
 
 ![Beispiel](https://user-images.githubusercontent.com/20954551/71661699-5336fb80-2d4f-11ea-9153-201dc349fa5d.png)
 
-Aufgrund der vielen Rückfragen (siehe auch [hier](https://www.mikrocontroller.net/topic/346223)): Leider gibt es schlechte Nachrichten für alle Besitzer der weit verbreiteten 5575 bzw. des OEM Pewo PCR06 - dieses Modell hat _**keinen**_ Modbus und kann deshalb nicht 'angezapft' werden. Ein Umbau (wie bei mir) ist möglich, erfordert jedoch nicht nur einen Tausch des Reglers, sondern auch des darunter befindlichen Sockels. Die Reglereinstellungen nach dem Umbau sind dieselben, also vorher Werte notieren!
+> Aufgrund der vielen Rückfragen (siehe auch [hier](https://www.mikrocontroller.net/topic/346223)):
+> Leider gibt es schlechte Nachrichten für alle Besitzer der weit verbreiteten 5575 bzw. des OEM Pewo PCR06 - dieses Modell hat _**keinen**_ Modbus und kann deshalb nicht 'angezapft' werden. Ein Umbau (wie bei mir) ist möglich, erfordert jedoch nicht nur einen Tausch des Reglers, sondern auch des darunter befindlichen Sockels. Die Reglereinstellungen nach dem Umbau sind dieselben, also vorher Werte notieren!
 
 # Wie funktioniert das?
 
