@@ -22,7 +22,7 @@ Mittlerweile scheinen die hier hinterlegten Register- und Coil-Dateien recht gut
 - [FHEM]
 - [FHEM2]
 - [OpenHAB]
-- [ESP8266-Tasmota]
+- [ESP8266-Tasmota] https://tasmota.github.io/docs/Smart-Meter-Interface/#trovis-557x-modbus
 - [Loxone] https://benjaminhanke.de/baublog/technik/smarte-heizungssteuerung-mit-samson-trovis-5573-1-loxone/
 - [Diskussion auf microcontroller.net]https://www.mikrocontroller.net/topic/346223
 
