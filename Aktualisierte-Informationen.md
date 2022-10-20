@@ -21,9 +21,10 @@ Mittlerweile scheinen die hier hinterlegten Register- und Coil-Dateien recht gut
 
 - [FHEM]
 - [FHEM2]
+- [OpenHAB]
 - [ESP8266-Tasmota]
 - [Loxone] https://benjaminhanke.de/baublog/technik/smarte-heizungssteuerung-mit-samson-trovis-5573-1-loxone/
-- [Diskussion auf microcontroller.net]
+- [Diskussion auf microcontroller.net]https://www.mikrocontroller.net/topic/346223
 
 ... sowie einige weitere, persönliche Projekte.
 
