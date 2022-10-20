@@ -27,6 +27,6 @@ Mittlerweile scheinen die hier hinterlegten Register- und Coil-Dateien recht gut
 
 **[Update #3] [10-2022]**
 
-Der User Volker V. (@volki21) im Microcontroller-Forum hat schon vor einiger Zeit herausgefunden, wie sich die hier gepostete Hardwarelösung erweitern lässt, so dass man mittels Trovis View (PC), 55Viewer (Handy) oder beliebigen anderen Modbus-Clients (z.B. Eigenbau) per IP auf die Trovis zugreifen kann.
+Der User Volker V. (@volki21) im Microcontroller-Forum hat schon vor einiger Zeit herausgefunden, wie sich die hier gepostete Hardwarelösung erweitern lässt, so dass man mittels Trovis View (PC), 55Viewer (Handy) oder beliebigen anderen Modbus-Clients (z.B. Eigenbau) per IP über Netzwerk / WLAN auf die Trovis zugreifen kann. Der ABSOLUTE Hammer!
 
-Danke Volki21 - ich arbeite gerade eine 'allgemeintaugliche' Anleitung dafür aus, die /dev/trovis wie hier in der Anleitung beschrieben nutzt. Kommt in den nächsten Tagen genau hier ...
+Danke Volki21 - ich arbeite gerade eine 'allgemeintaugliche' Schritt-für-Schritt Anleitung dafür aus, die /dev/trovis wie hier in der Anleitung beschrieben nutzt. Kommt in den nächsten Tagen genau hier ...
