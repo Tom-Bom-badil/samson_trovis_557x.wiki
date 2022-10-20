@@ -42,3 +42,124 @@ In einer Windows7-VM wurde der Regler mittels VCom (COM1:, siehe Anleitung oben)
 Der User Volker V. (@volki21) im Microcontroller-Forum hat schon vor einiger Zeit herausgefunden, wie sich die hier gepostete Hardwarelösung erweitern lässt, so dass man mittels Trovis View (PC), 55Viewer (Handy) oder beliebigen anderen Modbus-Clients (z.B. Eigenbau) per IP über Netzwerk / WLAN auf die Trovis zugreifen kann. Der ABSOLUTE Hammer!
 
 **Danke Volki21** - ich arbeite gerade eine 'allgemeintaugliche' Schritt-für-Schritt Anleitung dafür aus, die die Schnittstelle /dev/trovis wie hier in der Anleitung beschrieben nutzt. Kommt in den nächsten Tagen genau hier ...
+
+
+
+==================> Alles ab hier bitte ignorieren <=========================
+
+
+
+# Vorbereitungen
+cd /usr/local
+mkdir mbusd
+chmod 755 mbusd
+cd mbusd
+
+# Holen
+git clone https://github.com/3cky/mbusd.git mbusd.git
+
+# Erstellen
+cmake -DCMAKE_INSTALL_PREFIX=/usr mbusd.git
+make
+sudo make install
+
+# Default-config kopieren
+cp /etc/mbusd/mbusd.conf.example /etc/mbusd/mbusd-trovis.conf
+
+
+
+
+Im Editor die Datei /etc/mbusd/trovis-mbusd.conf wie folgt modifizieren:
+
+#############################################
+#                                           #
+#    Sample configuration file for mbusd    #
+#                                           #
+#############################################
+
+########## Serial port settings #############
+
+# Serial port device name
+device = /dev/trovis
+
+# Serial port speed
+speed = 19200
+
+# Serial port mode
+mode = 8n1
+
+# RS-485 data direction control type (addc, rts, sysfs_0, sysfs_1)
+trx_control = addc
+
+# Sysfs file to use to control data direction
+# trx_sysfile =
+
+############# TCP port settings #############
+
+# TCP server address to bind
+address = 0.0.0.0
+
+# TCP server port number
+port = 502
+
+# Maximum number of simultaneous TCP connections
+maxconn = 32
+
+# Connection timeout value in seconds
+timeout = 60
+
+######### Request/response settings #########
+
+# Maximum number of request retries
+retries = 3
+
+# Pause between requests in milliseconds
+pause = 100
+
+# Response wait time in milliseconds
+wait = 500
+
+# Reply on Broadcast
+replyonbroadcast = no
+
+
+
+
+
+
+cd /etc/systemd/system
+mv multi-user.target.wants/mbusd@trovis.service default.target.wants/mbusd@trovis.service
+
+
+
+
+[Unit]
+Description=Modbus TCP to Modbus RTU (RS-232/485) gateway.
+Requires=network.target
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+ExecStart=/usr/local/mbusd/mbusd -d -v2 -L - -c /etc/mbusd/mbusd-trovis.conf -p /dev/trovis
+Restart=on-failure
+RestartSec=10
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target
+
+
+-----------------
+
+
+
+systemctl daemon-reload
+systemctl enable mbusd@trovis.service
+
+
+Test:
+
+systemctl start mbusd@trovis.service
+systemctl status mbusd@trovis.service 
+
