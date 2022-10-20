@@ -15,16 +15,7 @@ Ist in der aktuellen Version des shNG-Plugins gefixed.
 Bericht von 5573-Nutzern: Das shNG-Plugin für die 5576 greift teilweise auf Register zu, die es in der 5573 nicht gibt. Eine entsprechende Routine zur Fehlerbehandlung wurde eingefügt, so dass die Logfiles jetzt keine solchen Fehlermeldungen mehr aufweisen.
 
 
-**[Update #3] [10-2022]**
-
-Bei einem unregelmäßigen Besuch der Seite von Samson die große Überraschung: Sowohl die Firmware als auch das notwendige Update-Programm stehen jetzt zum Download zur Verfügung!
-
-Ganz großes Kino, Samson - vielen Dank dafür!
-
-In einer Windows7-VM wurde der Regler mittels VCom (COM1:, siehe Anleitung oben) problemlos auf die aktuellste Version 2.61 geflashed. Dauert gefühlt 10 Minuten mit dem üblichen Bauchgefühl bei Firmware-Updates - aber lief auf Anhieb. Nur ein Kaltstart (Sicherung raus, 10s warten, Sicherung rein) wurde nach dem Update von mir gemacht, obwohl nicht zwingend vorgeschrieben ...
-
-
-**[Update #4] [10-2022]**
+**[Update #3] [07-2022]**
 
 Mittlerweile scheinen die hier hinterlegten Register- und Coil-Dateien recht gut herumzukommen. Etliche neue Plugins und Modbus-Adaptionen basieren darauf. Daher hier eine Link-Sammlung auf erfolgreiche Projekte und Info-Sammlungen. Bitte gern anschreiben, falls ein Link fehlt:
 
@@ -35,6 +26,15 @@ Mittlerweile scheinen die hier hinterlegten Register- und Coil-Dateien recht gut
 - [Diskussion auf microcontroller.net]
 
 ... sowie einige weitere, persönliche Projekte.
+
+
+**[Update #4] [10-2022]**
+
+Bei einem unregelmäßigen Besuch der Seite von Samson die große Überraschung: Sowohl die Firmware als auch das notwendige Update-Programm stehen jetzt zum Download zur Verfügung!
+
+Ganz großes Kino, Samson - vielen Dank dafür!
+
+In einer Windows7-VM wurde der Regler mittels VCom (COM1:, siehe Anleitung oben) problemlos auf die aktuellste Version 2.61 geflashed. Dauert gefühlt 10 Minuten mit dem üblichen Bauchgefühl bei Firmware-Updates - aber lief auf Anhieb. Nur ein Kaltstart (Sicherung raus, 10s warten, Sicherung rein) wurde nach dem Update von mir gemacht, obwohl nicht zwingend vorgeschrieben ...
 
 
 **[Update #5] [10-2022]**
