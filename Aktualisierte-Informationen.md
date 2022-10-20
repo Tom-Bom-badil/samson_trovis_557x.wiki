@@ -45,7 +45,7 @@ Der User Volker V. (@volki21) im Microcontroller-Forum hat schon vor einiger Zei
 
 
 
-# ==================> Alles ab hier bitte ignorieren <=========================
+# ===> Alles ab hier bitte ignorieren <===
 
 
 
