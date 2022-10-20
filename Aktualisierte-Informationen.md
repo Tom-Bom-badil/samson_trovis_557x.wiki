@@ -1,0 +1,21 @@
+**[Update #1] [10-2022]**
+Bei einem unregelmäßigen Besuch der Seite von Samson die große Überraschung: Sowohl die Firmware als auch das notwendige Update-Programm stehen jetzt zum Download zur Verfügung!
+
+Ganz großes Kino, Samson - vielen Dank dafür!
+
+In einer Windows7-VM wurde der Regler mittels VCom (COM1:, siehe Anleitung oben) problemlos auf die aktuellste Version 2.61 geflashed. Dauert gefühlt 10 Minuten mit dem üblichen Bauchgefühl bei Firmware-Updates - aber lief auf Anhieb.
+
+**[Update #2] [10-2022]**
+Mittlerweile scheinen die hier hinterlegten Register- und Coil-Dateien recht gut herumzukommen. Etliche neue Plugins und Modbus-Adaptionen basieren darauf. Daher hier eine Link-Sammlung auf erfolgreiche Projekte und Info-Sammlungen. Bitte gern anschreiben, falls ein Link fehlt:
+
+- [FHEM]
+- [FHEM2]
+- [ESP8266-Tasmota]
+- [Loxone] https://benjaminhanke.de/baublog/technik/smarte-heizungssteuerung-mit-samson-trovis-5573-1-loxone/
+- [Diskussion auf microcontroller.net]
+
+... sowie einige weitere, persönliche Projekte.
+
+**[Update #3] [10-2022]**
+
+Der User Volker V. (@volki21) im Microcontroller-Forum hat herausgefunden, wie sich die hier gepostete Lösung erweitern lässt, so dass man mittels Trovis View (PC), 55Viewer (Handy) oder beliebigen anderen Modbus-Clients (z.B. Eigenbau) per IP auf die Trovis zugreifen kann. Danke Volki - ich arbeite gerade eine 'allgemeintaugliche' Anleitung dafür aus, kommt in den nächsten Tagen hier ...
