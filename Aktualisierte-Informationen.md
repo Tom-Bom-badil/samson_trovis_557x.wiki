@@ -6,7 +6,9 @@ Ganz großes Kino, Samson - vielen Dank dafür!
 
 In einer Windows7-VM wurde der Regler mittels VCom (COM1:, siehe Anleitung oben) problemlos auf die aktuellste Version 2.61 geflashed. Dauert gefühlt 10 Minuten mit dem üblichen Bauchgefühl bei Firmware-Updates - aber lief auf Anhieb.
 
+
 **[Update #2] [10-2022]**
+
 Mittlerweile scheinen die hier hinterlegten Register- und Coil-Dateien recht gut herumzukommen. Etliche neue Plugins und Modbus-Adaptionen basieren darauf. Daher hier eine Link-Sammlung auf erfolgreiche Projekte und Info-Sammlungen. Bitte gern anschreiben, falls ein Link fehlt:
 
 - [FHEM]
@@ -16,6 +18,7 @@ Mittlerweile scheinen die hier hinterlegten Register- und Coil-Dateien recht gut
 - [Diskussion auf microcontroller.net]
 
 ... sowie einige weitere, persönliche Projekte.
+
 
 **[Update #3] [10-2022]**
 
