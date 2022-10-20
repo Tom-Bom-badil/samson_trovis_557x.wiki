@@ -1,4 +1,5 @@
 **[Update #1] [10-2022]**
+
 Bei einem unregelmäßigen Besuch der Seite von Samson die große Überraschung: Sowohl die Firmware als auch das notwendige Update-Programm stehen jetzt zum Download zur Verfügung!
 
 Ganz großes Kino, Samson - vielen Dank dafür!
