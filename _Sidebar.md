@@ -35,3 +35,5 @@
 * [Neustart](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-6:-smartHomeNG-Plugin-einrichten#neustart)
 
 ## [Schritt 7 - Visu](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-7:-smartVISU-einrichten)
+
+##[Aktualisierungen](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/--Aktualisierte-Informationen)
