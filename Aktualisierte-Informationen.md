@@ -12,7 +12,7 @@ Ist in der aktuellen Version des shNG-Plugins gefixed.
 
 **[Update #2] [10-2021]**
 
-Berichte von 5573-Nutzern: Das für die 5576 entwickelte shNG-Plugin greift teilweise auf Register zu, die es in der 5573 nicht gibt. Eine entsprechende Routine zur Fehlerbehandlung wurde eingefügt, so dass die Logfiles jetzt keine solchen Fehlermeldungen mehr aufweisen und ein Bereich nicht mehr zum Abbruch der Ausleseschleife führt. Eine manuelle Anpassung der Register- und Coils-Listen ist damit nicht mehr notwendig.
+Berichte von 5573-Nutzern: Das für die 5576 entwickelte shNG-Plugin greift teilweise auf Register zu, die es in der 5573 nicht gibt. Eine entsprechende Routine zur Fehlerbehandlung wurde eingefügt, so dass die Logfiles jetzt keine solchen Fehlermeldungen mehr aufweisen und ungültige Bereichsangaben nicht mehr zum Abbruch der Ausleseschleife führt. Eine manuelle Anpassung der Register- und Coils-Listen ist damit nicht mehr notwendig.
 
 
 **[Update #3] [07-2022]**
