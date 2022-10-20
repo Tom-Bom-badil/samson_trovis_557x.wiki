@@ -9,7 +9,7 @@ Bei einem unregelmäßigen Besuch der Seite von Samson die große Überraschung:
 
 Ganz großes Kino, Samson - vielen Dank dafür!
 
-In einer Windows7-VM wurde der Regler mittels VCom (COM1:, siehe Anleitung oben) problemlos auf die aktuellste Version 2.61 geflashed. Dauert gefühlt 10 Minuten mit dem üblichen Bauchgefühl bei Firmware-Updates - aber lief auf Anhieb.
+In einer Windows7-VM wurde der Regler mittels VCom (COM1:, siehe Anleitung oben) problemlos auf die aktuellste Version 2.61 geflashed. Dauert gefühlt 10 Minuten mit dem üblichen Bauchgefühl bei Firmware-Updates - aber lief auf Anhieb. Nur ein Kaltstart (Sicherung raus, 10s warten, Sicherung rein) wurde nach dem Update von mir gemacht, obwohl nicht zwingend vorgeschrieben ...
 
 
 **[Update #2] [10-2022]**
