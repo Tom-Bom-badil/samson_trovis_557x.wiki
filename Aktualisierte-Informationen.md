@@ -1,6 +1,11 @@
 
 
 ==================> Seite zur Zeit in Bearbeitung <=========================
+**[Update #1] [08-2021]**
+
+Negative Temperaturen wurden aufgrund eines Programmierfehlers im Plugin als positive Temperaturen gelogged (technisch: unsigned INT war implementiert, aber signed INT war zu verwenden).
+
+Ist in der aktuellen Version des shNG-Plugins gefixed.
 
 
 **[Update #1] [10-2022]**
