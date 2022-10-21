@@ -74,14 +74,16 @@ cp /etc/mbusd/mbusd.conf.example /etc/mbusd/mbusd-trovis.conf
 $$\textcolor{red}{\text{Hello World}}$$
 Im Editor die Datei /etc/mbusd/trovis-mbusd.conf wie folgt modifizieren:
 
-<pre>
->#############################################`
-> #                                           #`
-> #    Sample configuration file for mbusd    #`
-> #                                           #`
-> #############################################`
+
+> \#############################################`
+> \#                                           #`
+> \#    Sample configuration file for mbusd    #`
+> \#                                           #`
+> \#############################################`
 >
-> ########## Serial port settings #############`
+> \########## Serial port settings #############`
+
+<pre>
 > 
 > # Serial port device name
 > device = <b>/dev/trovis</b>
