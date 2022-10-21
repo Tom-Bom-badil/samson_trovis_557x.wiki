@@ -155,7 +155,7 @@ Im Editor die Datei /etc/mbusd/trovis-mbusd.conf wie folgt modifizieren:
 cd /etc/systemd/system
 mv multi-user.target.wants/mbusd@trovis.service default.target.wants/mbusd@trovis.service
 
-
+--> requires trovis.service einarbeiten
 
 
 [Unit]
