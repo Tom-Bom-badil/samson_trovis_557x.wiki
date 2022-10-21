@@ -48,8 +48,7 @@ Der User Volker V. (@volki21) im Microcontroller-Forum hat schon vor einiger Zei
 
 # ===> Alles ab hier bitte ignorieren <===
 
-
-`
+<pre>
 `# Vorbereitungen`
 `cd /usr/local`
 > mkdir mbusd
@@ -67,7 +66,7 @@ Der User Volker V. (@volki21) im Microcontroller-Forum hat schon vor einiger Zei
 > # Default-config kopieren
 > cp /etc/mbusd/mbusd.conf.example /etc/mbusd/mbusd-trovis.conf
 `
-
+</pre>
 
 
 Im Editor die Datei /etc/mbusd/trovis-mbusd.conf wie folgt modifizieren:
