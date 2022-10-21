@@ -50,8 +50,8 @@ Der User Volker V. (@volki21) im Microcontroller-Forum hat schon vor einiger Zei
 
 
 `
-> # Vorbereitungen
-> cd /usr/local
+`# Vorbereitungen`
+`cd /usr/local`
 > mkdir mbusd
 > chmod 755 mbusd
 > cd mbusd
