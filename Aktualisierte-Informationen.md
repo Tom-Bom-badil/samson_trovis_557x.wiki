@@ -48,6 +48,19 @@ Der User Volker V. (@volki21) im Microcontroller-Forum hat schon vor einiger Zei
 
 # ===> Alles ab hier bitte ignorieren <===
 
+55Home (Nur Android)    https://play.google.com/store/apps/details?id=de.kt_elektronik.home
+55Pro (iOS, Android) https://apps.apple.com/de/app/55mobile/id943003351, https://play.google.com/store/apps/details?id=kt.ffMobile, 
+
+TrovisView für Trovis 5500-Regler (ganz unten auf der Seite) https://www.samsongroup.com/de/service-support/downloads/trovis-view/
+
+Übersicht der Regler mit Firmwares (https://www.samsongroup.com/de/produkte-anwendungen/produkte/automationssysteme)
+
+Bootmanager zum Afuspielen neuer Firmware (https://www.kt-elektronik.de/n1/software/Bootmanager_V1.62_Setup.zip)
+
+
+
+---
+
 mbusd ist nicht als 'fertiges' Programm verfügbar, sondern nur im Quellcode, der selbst übersetzt werden muss.
 
 Dies geschieht mit folgenden Befehlen:
