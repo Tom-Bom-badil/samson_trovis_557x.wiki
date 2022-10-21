@@ -48,24 +48,27 @@ Der User Volker V. (@volki21) im Microcontroller-Forum hat schon vor einiger Zei
 
 # ===> Alles ab hier bitte ignorieren <===
 
+mbusd ist nicht als 'fertiges' Programm verfügbar, sondern nur im Quellcode, der selbst übersetzt werden muss.
+
+Dies geschieht mit folgenden Befehlen:
+
 <pre>
-`# Vorbereitungen`
-`cd /usr/local`
-> mkdir mbusd
-> chmod 755 mbusd
-> cd mbusd
-> 
-> # Holen
-> git clone https://github.com/3cky/mbusd.git mbusd.git
-> 
-> # Erstellen
-> cmake -DCMAKE_INSTALL_PREFIX=/usr mbusd.git
-> make
-> sudo make install
-> 
-> # Default-config kopieren
-> cp /etc/mbusd/mbusd.conf.example /etc/mbusd/mbusd-trovis.conf
-`
+# Vorbereitungen
+cd /usr/local
+mkdir mbusd
+chmod 755 mbusd
+cd mbusd
+ 
+# Holen
+git clone https://github.com/3cky/mbusd.git mbusd.git
+ 
+# Erstellen
+cmake -DCMAKE_INSTALL_PREFIX=/usr mbusd.git
+make
+sudo make install
+ 
+# Default-config kopieren
+cp /etc/mbusd/mbusd.conf.example /etc/mbusd/mbusd-trovis.conf
 </pre>
 
 
@@ -77,12 +80,12 @@ Im Editor die Datei /etc/mbusd/trovis-mbusd.conf wie folgt modifizieren:
 #    Sample configuration file for mbusd    #`
 #                                           #`
 #############################################`
-> > > `> `
-> > > `> ########## Serial port settings #############`
-> > > `> `
-> > > `> # Serial port device name`
-> > > `> device = /dev/trovis`
-> > > `> `
+
+########## Serial port settings #############`
+
+# Serial port device name
+device = **/dev/trovis**
+
 > > > `> # Serial port speed`
 > > > `> speed = 19200`
 > > > `> `
