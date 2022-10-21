@@ -76,10 +76,15 @@ Im Editor die Datei /etc/mbusd/trovis-mbusd.conf wie folgt modifizieren:
 
 
 > \############################################# 
+
 > \#                                           # 
-> #    Sample configuration file for mbusd    # 
+
+> \#    Sample configuration file for mbusd    # 
+
 > \#                                           # 
+
 > \############################################# 
+>
 > 
 > \########## Serial port settings #############
 
