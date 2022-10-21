@@ -71,11 +71,11 @@ sudo make install
 cp /etc/mbusd/mbusd.conf.example /etc/mbusd/mbusd-trovis.conf
 </pre>
 
-$$\textcolor{yellow}{\text{Hello World}}$$
+$$\textcolor{red}{\text{Hello World}}$$
 Im Editor die Datei /etc/mbusd/trovis-mbusd.conf wie folgt modifizieren:
 
 <pre>
-> #############################################`
+>#############################################`
 > #                                           #`
 > #    Sample configuration file for mbusd    #`
 > #                                           #`
