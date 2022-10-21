@@ -84,7 +84,7 @@ Im Editor die Datei /etc/mbusd/trovis-mbusd.conf wie folgt modifizieren:
 > ########## Serial port settings #############`
 > 
 > # Serial port device name
-+ Green + device = <b><style="color:red">/dev/trovis</style></b>
+> device = <b>/dev/trovis</b>
 
 > > > `> # Serial port speed`
 > > > `> speed = 19200`
