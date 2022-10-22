@@ -3,7 +3,7 @@
 ==================> Seite zur Zeit in Bearbeitung <=========================
 
 
-**[Update #1] [08-2021]**
+**[Update #1] [11-2019]**
 
 Negative Temperaturen wurden aufgrund eines Programmierfehlers im Plugin als positive Temperaturen gelogged (technisch: unsigned INT war implementiert, aber signed INT war zu verwenden).
 
