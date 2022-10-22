@@ -77,7 +77,8 @@ cd mbusd
 git clone https://github.com/3cky/mbusd.git mbusd.git
  
 # Erstellen
-cmake -DCMAKE_INSTALL_PREFIX=/usr mbusd.git
+# alt cmake -DCMAKE_INSTALL_PREFIX=/usr mbusd.git
+cmake -DCMAKE_INSTALL_PREFIX=/usr/local mbusd.git
 make
 sudo make install
  
