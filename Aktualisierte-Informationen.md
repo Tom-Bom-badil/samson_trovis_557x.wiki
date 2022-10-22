@@ -168,13 +168,13 @@ mv multi-user.target.wants/mbusd@trovis.service default.target.wants/mbusd@trovi
 
 
 [Unit]
-Description=Modbus TCP to Modbus RTU (RS-232/485) gateway.
+Description=Modbus Master for Trovis network access.
 Requires=network.target
-After=network-online.target
+After=network-online.target mbusd-trovis.service
 Wants=network-online.target
 
 [Service]
-ExecStart=/usr/local/mbusd/mbusd -d -v2 -L - -c /etc/mbusd/mbusd-trovis.conf -p /dev/trovis
+ExecStart=/usr/local/mbusd/mbusd -d -v2 -L - -c /etc/mbusd/mbusd-trovis.conf -p /dev/mbusd-trovis
 Restart=on-failure
 RestartSec=10
 StandardOutput=journal
