@@ -62,6 +62,14 @@ Bootmanager zum Afuspielen neuer Firmware (https://www.kt-elektronik.de/n1/softw
 
 ---
 
+--> Problembehebung simultaner Zugriff über mehrere Devices einarbeiten
+
+
+---
+
+
+
+
 mbusd ist nicht als 'fertiges' Programm verfügbar, sondern nur im Quellcode, der selbst übersetzt werden muss.
 
 Dies geschieht mit folgenden Befehlen:
