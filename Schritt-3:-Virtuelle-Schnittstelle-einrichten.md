@@ -20,7 +20,7 @@ Das Praktische an dieser Art Treiber ist, dass man quasi einen kostenlosen 'Port
 
 **Unix / Linux:** Hier kann man sich mit Bordmitteln eine virtuelle Schittstelle schnell selbst erstellen:
 
-Unter /lib/systemd/system/default.target.wants eine Datei `trovis.service`mit folgendem Inhalt erstellen (Achtung, root-Berechtigung erforderlich):
+Unter `/lib/systemd/system/default.target.wants` eine Datei `trovis.service`mit folgendem Inhalt erstellen (Achtung, root-Berechtigung erforderlich):
 
 > [Install]  
 > WantedBy=default.target  
