@@ -74,6 +74,8 @@ Das shNG-Plugin liest den Regler schon seit Jahren stabil im Minutentakt aus. Be
 
 Sobald der mbusd-Dienst gestoppt wird, ist das Verhalten wieder normal.
 
+Ob es tatsächlich an mbusd liegt oder am verwendeten RS232-Adapter, kann ich momentan noch nicht sagen. Es könnte durchaus der Adapter sein, denn zwei verschiedene Modbus-Master greifen darauf mit gleicher Absender-IP und gleichem Port zu.
+
 --> Lösung #Beschreibung ToDo
 
 Zugriff über 
