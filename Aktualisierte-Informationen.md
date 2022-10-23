@@ -75,6 +75,7 @@ Das shNG-Plugin liest den Regler schon seit Jahren stabil im Minutentakt aus. Be
 Sobald der mbusd-Dienst gestoppt wird, ist das Verhalten wieder normal.
 
 --> Lösung #Beschreibung ToDo
+
 Zugriff über 
 - /dev #1 Netzwerk
 - /dev #2 Schnittstelle
