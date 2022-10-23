@@ -68,7 +68,7 @@ Einige Nutzer berichten über seltsames Verhalten, wenn sie per Handy-App und mb
 
 Sofern mbusd auf die Trovis über dieselbe Schnittstelle zugreifen soll, die bereits ein anderer Dienst verwendet (bei mir: Zugriff über /dev/trovis durch mein smarthomeNG-Plugin), scheint es zu Konflikten zu kommen. mbusd blockiert teilweise über Stunden die Schnittstelle, wie diese reproduzierbaren Plots einer Speicherladung zeigen:
 
-![fehler_mbusd](https://user-images.githubusercontent.com/20954551/197389852-f03fbd11-2649-45ec-808c-e796605af27d.png)
+![fehler_mbusd](https://user-images.githubusercontent.com/20954551/197390154-dc95f0cf-abfe-488f-ac41-2aa7623be0fa.png)
 
 Das shNG-Plugin liest den Regler schon seit Jahren stabil im Minutentakt aus. Beide Plots zeigen die nächtliche Erwärmungen des WW-Speichers von 49.9°C auf 60°C und müssten somit eigentlich gleich sein - im rechten Plot bekommt das Plugin aber offensichtlich über Stunden keine Daten, was zu langen Linien zwischen Datenpunkten führt. Im rechten Bild kann das Plugin offensichtlich zwischen 4:15 und 6:00 nur 4 mal den Regler auslesen (eigentlich müsste alle 60s Sekunden Daten kommen).
 
