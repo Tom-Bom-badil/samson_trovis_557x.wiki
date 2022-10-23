@@ -62,12 +62,27 @@ Bootmanager zum Afuspielen neuer Firmware (https://www.kt-elektronik.de/n1/softw
 
 ---
 
---> Problembehebung simultaner Zugriff über mehrere Devices einarbeiten
+--> Problembehebung simultaner Zugriff einarbeiten
+
+Einige Nutzer berichten über seltsames Verhalten, wenn sie per Handy-App und mbusd auf den Regler zugreifen. Dies kann ich mittlerweile im Netzwerk reproduzieren (USB-Zugriff kann ich mangels Adapter leider nicht mehr testen).
+
+Sofern mbusd auf die Trovis über dieselbe Schnittstelle zugreifen soll, die bereits ein anderer Dienst verwendet (bei mir: Zugriff über /dev/trovis durch mein smarthomeNG-Plugin), scheint es zu Konflikten zu kommen. mbusd blockiert teilweise über Stunden die Schnittstelle, wie diese reproduzierbaren Plots einer Speicherladung zeigen:
+
+![fehler_mbusd](https://user-images.githubusercontent.com/20954551/197389852-f03fbd11-2649-45ec-808c-e796605af27d.png)
+
+Das shNG-Plugin liest den Regler schon seit Jahren stabil im Minutentakt aus. Beide Plots zeigen die nächtliche Erwärmungen des WW-Speichers von 49.9°C auf 60°C und müssten somit eigentlich gleich sein - im rechten Plot bekommt das Plugin aber offensichtlich über Stunden keine Daten, was zu langen Linien zwischen Datenpunkten führt. Im rechten Bild kann das Plugin offensichtlich zwischen 4:15 und 6:00 nur 4 mal den Regler auslesen (eigentlich müsste alle 60s Sekunden Daten kommen).
+
+Sobald der mbusd-Dienst gestoppt wird, ist das Verhalten wieder normal.
+
+--> Lösung #Beschreibung ToDo
+Zugriff über 
+- /dev #1 Netzwerk
+- /dev #2 Schnittstelle
 
 
 ---
 
-**mbusd **
+**mbusd Installation**
 
 
 mbusd ist nicht als 'fertiges' Programm verfügbar, sondern nur im Quellcode, der selbst übersetzt werden muss.
