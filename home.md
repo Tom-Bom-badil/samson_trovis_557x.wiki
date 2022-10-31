@@ -1,5 +1,5 @@
 
-****[Wichtig - bei einer bereits laufenden Konfiguration bitte diesen Issue beachten - vielen Dank!](https://github.com/Tom-Bom-badil/samson_trovis_557x/issues/3)
+[Wichtig - bei einer bereits laufenden Konfiguration bitte diesen Issue beachten - vielen Dank!](https://github.com/Tom-Bom-badil/samson_trovis_557x/issues/3)
 
 # Wozu dieses Projekt?
 
