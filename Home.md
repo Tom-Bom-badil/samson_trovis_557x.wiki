@@ -1,3 +1,6 @@
+
+#![Wichtig - bitte diesen Issue beachten](https://github.com/Tom-Bom-badil/samson_trovis_557x/issues/3)
+
 # Wozu dieses Projekt?
 
 Ziel ist das Lesen und Visualisieren der Parameter und Betriebsdaten von Samson Trovis 557x Heizungsreglern über Netzwerk und/oder USB.
