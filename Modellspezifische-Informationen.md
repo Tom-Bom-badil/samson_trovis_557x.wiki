@@ -4,7 +4,7 @@ In einigen Projekten wurden Geräte anders angebunden, als es hier im Wiki besch
 Die Einstiegsseite für die 557x-Serie ist [hier](https://www.samsongroup.com/de/produkte-anwendungen/produkte/automationssysteme) zu finden. Eine tabellarische Übersicht der Regler findet sich in [diesem Dokument](https://www.samsongroup.com/document/t55000de.pdf) von Samson. 
 
 # Geräte-Updates
-Mittlerweile bietet Samson auch öffentlich Firmware-Updates an. Dazu auf die Seite des Regler-Modells gehen - unter 'Downloads' findet sich sowohl das Update-Tool als auch die aktuelle Firmware. Die Einstellungen im Update-Tool entsprechen denen von TrovisView.
+Mittlerweile bietet Samson auch öffentlich Firmware-Updates an. Dazu auf die Seite des [Reglers](https://www.samsongroup.com/de/produkte-anwendungen/produkte/automationssysteme) gehen - unter 'Downloads' findet sich sowohl das Update-Tool als auch die aktuelle Firmware. Die Einstellungen im Update-Tool entsprechen denen von TrovisView.
 
 # TrovisView
 Die Standardsoftware von Samson findet man [hier](https://www.samsongroup.com/de/service-support/downloads/trovis-view/). **Achtung** - nicht gleich den ersten Link anklicken, sondern nach unten zu "Regler und Automationssysteme" scrollen und den Tab "Trovis 5500" auswählen.
