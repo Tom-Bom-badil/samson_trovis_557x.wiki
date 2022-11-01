@@ -4,7 +4,7 @@
 
 # Einleitung
 
-Bei der Anbindung der Trovis ist es wichtig, die verschiedenen Begrifflichkeiten zu kennen, die immer 
+Bei der Anbindung der Trovis ist es wichtig, die verschiedenen Begrifflichkeiten zu kennen, mit denen hier hantiert wird. Im Folgenden daher die wichtigsten Begriffe kurz erklärt.
 
 # Schnittstelle I (an der Trovis - das, was in der Buchse 'drin' ist)
 
