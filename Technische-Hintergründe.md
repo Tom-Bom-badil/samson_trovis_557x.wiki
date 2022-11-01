@@ -63,3 +63,6 @@ https://www.fernhillsoftware.com/help/drivers/modbus/modbus-protocol.html<br/>
 
 _ToDo_
 
+# Zusätzliche Sensoren anschließen
+
+_ToDo_
