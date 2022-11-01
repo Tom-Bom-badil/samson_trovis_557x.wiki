@@ -36,9 +36,12 @@
 
 ## [Schritt 7 - Visu](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-7:-smartVISU-einrichten)
 
-\n
+<br/>
+<br/>
+<br/>
 (ab hier in Bearbeitung, Infos unvollständig!)
-\n
+<br/>
+<br/>
 
 ## [Weitere Anbindungen](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weitere-Anbindungen)
 * ESP (esplink, FHEM Template)
