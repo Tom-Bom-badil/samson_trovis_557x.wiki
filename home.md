@@ -16,23 +16,20 @@ Das Programm wird für eine Trovis 5576-0003 entwickelt, ist jedoch auch auf and
 
 # Wie funktioniert das?
 
-Das Projekt besteht aus 3 Teilen:
+Das Projekt besteht aus 2 Teilen:
 
-* Einem speziell gefertigten seriellen Kabel und dem richtigen Setup der Schnittstelle für die Kommunkation PC <--> Regler. Natürlich sollte auch das nicht ganz preiswerte Originalkabel von KT-Elektronik (USB-Converter 3) hier seinen Dienst tun; dann ist der Regler aber nicht über LAN erreichbar,
-* Einer Erweiterung für [smarthomeNG](https://github.com/smarthomeNG/smarthome/wiki) zum Lesen und Aufbereiten der Rohdaten („Plugin“),
-* Einer Erweiterung für [smartVISU](https://github.com/Martin-Gleiss/smartvisu/wiki) zum Anzeigen der Daten („Widget“) --> in Arbeit, siehe Bild.
+* Einem angefertigten seriellen Kabel und dem richtigen Setup der Schnittstelle für die Kommunikation PC <--> Regler. Dieser Schritt ist auch für die anderen hier verlinkten Projekte notwendig.
+* Einer Erweiterung für [smarthomeNG](https://github.com/smarthomeNG/smarthome/wiki) zum Lesen und Aufbereiten der Rohdaten („Plugin“), und einer Erweiterung für [smartVISU](https://github.com/Martin-Gleiss/smartvisu/wiki) zum Anzeigen der Daten („Widget“).
 
 Grundsätzlich verfügen die Regler -je nach Modell- über verschiedene Schnittstellen:
 
-* Einen Gerätebus (vermutlich HART®) zur Kommunikation mit einem Leitsystem.
-* Einen Zählerbus für einen oder mehrere Wärmemengenzähler.
-* Einen seriellen Bus (RS232 mit Modbus RTU), z.B. zur Kommunikation mit Trovis View.
+* Einen Gerätebus (vermutlich HART®) zur Kommunikation mit einem Leitsystem,
+* einen Zählerbus (m-Bus) für einen oder mehrere Wärmemengenzähler,
+* einen seriellen Bus (RS232-C mit Modbus RTU), z.B. zur Kommunikation mit TrovisView.
 
 In diesem Projekt wird der serielle Bus verwendet, um sogenannte "Register" (16-bit Speicherplätze, engl. Parameters --> PA1..n) und "Schalter" (Einzelbits, engl. Coils --> CO1..n) mit den vorhandenen Einstellungen und Betriebswerten in regelmäßigen Intervallen auszulesen.
 
 Für nicht-5576-Modelle ist ggf. die Liste der verfügbaren Register und Coils anzupassen (eine Liste aller lesbaren Reister und Coils der Standard-Firmware ist im Projekt enthalten; allerdings machen nicht alle Register und Coils auf jedem Regler Sinn (je nach Ausstattung des Reglers)).
-
-> Nachtrag Stand 01/2022: Meines Wissens wurde dieses Plugin mittlerweile auch in Richtung FHEM und OpenHAB migriert - Schritt 1 (Kabel) bleibt derselbe. Viel Erfolg!
 
 # Was wird benötigt, und was kostet das?
 
