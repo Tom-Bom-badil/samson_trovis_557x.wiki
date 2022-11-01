@@ -59,3 +59,7 @@ Viele Adapter bringen heute bereits auf ihrer Netzwerkseite einen Modbus-TCP-Ser
 Für Interessierte - gute und tiefergehende Infos zu Modbus hier:<br/>
 https://www.fernhillsoftware.com/help/drivers/modbus/modbus-protocol.html<br/>
 
+# socat, mbusd (Linux), VCom (Windows)
+
+_ToDo_
+
