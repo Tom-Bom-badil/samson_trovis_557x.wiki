@@ -68,11 +68,10 @@
     * ESP Wemos D1
 
 ## [Modellspezifische Informationen](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Modellspezifische-Informationen)
-* 5573
-* 5573-1
+* 5571
+* 5573 und 5573-1
 * 5576
-* 5578
-* 5578-E
+* 5578 und 5578-E
 * 5579
 
 ## [Technische Hintergründe](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Technische-Hintergr%C3%BCnde)
