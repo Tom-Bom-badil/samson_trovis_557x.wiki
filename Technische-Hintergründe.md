@@ -1,4 +1,5 @@
-**Hinweis für die Profis: Viele der folgenden Erklärungen sind für den interessierten Laien gedacht und basieren auf Fragen, die ich per PN und eMail von verschiedenen Leuten erhalten habe, die sich mit der Trovis-Anbindung beschäftigen. Ich bitte daher, die ganzen Vereinfachungen zu entschuldigen - sie dienen dem Gesamtverständnis. Sollte sich irgendwo trotzdem ein grober Schnitzer eingeschlichen haben, bitte kurz Bescheid geben - danke!**
+**Hinweis für die Profis: Viele der folgenden Erklärungen sind für den interessierten Laien gedacht und basieren auf Fragen, die ich per PN und eMail von verschiedenen Leuten erhalten habe, die sich mit der Trovis-Anbindung beschäftigt haben
+Ich bitte daher, die ganzen Vereinfachungen zu entschuldigen - sie dienen dem Gesamtverständnis. Sollte sich irgendwo trotzdem ein grober Schnitzer eingeschlichen haben, bitte kurz Bescheid geben - danke!**
 
 # Einleitung
 
