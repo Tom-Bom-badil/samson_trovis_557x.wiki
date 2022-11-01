@@ -53,7 +53,9 @@ Mit der Verbreitung der Computernetze wurde 2007 Modbus/TCP geschaffen, wo über
 also z.B.
 `0001|0000|20Zeichen|GerätNr1|AbfrageMitRestlichenZeichen`
 
-Man sieht, dass sich /RTU und /TCP stark unterscheiden. Die Trovis 'spricht' RTU - daher ist es wichtig, dass der verwendete USB-/LAN-Adapter nicht nur die richtige physikalische Schnittstelle hat und diese mit den richtigen Pins an der Trovis verbunden sind (siehe Schnittstellen I), sondern dass er auf der seriellen Seite auch 'RTU-fähig' ist.
+Man sieht sehr deutlich, dass sich /RTU und /TCP stark unterscheiden.
+
+Die Trovis 'spricht' RTU - daher ist es wichtig, dass der verwendete USB-/LAN-Adapter nicht nur die richtige physikalische Schnittstelle hat und diese mit den richtigen Pins an der Trovis verbunden sind (siehe Schnittstellen I), sondern dass er auf der seriellen Seite auch 'RTU-fähig' ist.
 
 Viele Adapter bringen heute bereits auf ihrer Netzwerkseite einen Modbus-TCP-Server mit, der auf der seriellen Seite trotzdem per RTU kommunizieren kann. Der Adapter spielt dann Übersetzer für TCP/RTU. Dies ist aber nicht bei allen Adaptern der Fall. Deshalb: Augen auf beim Adapterkauf.
 
