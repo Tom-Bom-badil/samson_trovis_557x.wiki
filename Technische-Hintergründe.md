@@ -39,19 +39,17 @@ Ein Protokoll ist sozusagen die gemeinsame 'Sprache', in der sich zwei Geräte u
 Die meisten der Trovis-557x-Modelle (bis auf die 5575/Pewo PCR06/...) sprechen Modbus, ein Protokoll, dass es bereits seit Ende der 1970er Jahre gibt. Modbus-Geräte verfügen über Speicherplätze, die abgefragt oder auch beschrieben werden können. Dabei wird zwischen "Coils" (einzelnen Bits - 0 oder 1, ja oder nein, an oder aus) und "Registern" (Wertespeicher) unterschieden.
 
 Ursprünglich wurden bei Modbus die Daten im Klartext übertragen (Modbus/ASCII):
-`Startzeichen|Zieladresse|Funktion(Abfragen/Schreiben)|Nutzdaten_Klartext|Prüfsumme|Endsequenz`
-
+`Startzeichen|Zieladresse|Funktion(Abfragen/Schreiben)|Nutzdaten_Klartext|Prüfsumme|Endsequenz`<br/>
 also z.B.
 `:|GerätNr1|Abfrage|Register123|0815|CrLf`
 
 Um die Geschwindigkeit zu erhöhen, wurde die Kommunikation später binär durchgeführt (Modbus/RTU):
-`Wartezeit|Zieladresse|Funktion(Abfragen/Schreiben)|Nutzdaten_binär|Prüfsumme|Wartezeit`
-
+`Wartezeit|Zieladresse|Funktion(Abfragen/Schreiben)|Nutzdaten_binär|Prüfsumme|Wartezeit`<br/>
 also z.B.
 `100msPause|GerätNr1|Abfrage|Register123|0815|100msPause`
 
-Mit der Verbreitung der Computernetze wurde 2007 der Modbus/TCP-Standard geschaffen, wo über den Standardport TCP 502 kommuniziert wird:
-Laufende_Nummer|0000|Paketlänge|Zieladresse|Nutzdaten_binär
+Mit der Verbreitung der Computernetze wurde 2007 der Modbus/TCP-Standard geschaffen, wo über TCP Port 502 kommuniziert wird:
+`Laufende_Nummer|0000|Paketlänge|Zieladresse|Nutzdaten_binär`<br/>
 
 Man sieht, dass sich Modbus/RTU und Modbus/TCP stark unterscheiden. Die Trovis 'spricht' RTU - daher ist es wichtig, dass der verwendete USB-/LAN-Adapter nicht nur die richtige Schnittstelle hat und diese mit den richtigen Pins an der Trovis verbunden sind, sondern dass er auf der seriellen Seite auch 'RTU-fähig' ist. Viele Adapter bringen heute bereits auf ihrer Netzwerkseite einen Modbus-TCP-Server mit, der auf der seriellen Seite trotzdem per RTU kommunizieren kann. Der Adapter spielt dann Übersetzer für TCP/RTU. Dies ist aber nicht bei allen Adaptern der Fall. Deshalb: Augen auf beim Adapterkauf.
 
