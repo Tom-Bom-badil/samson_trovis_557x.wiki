@@ -51,13 +51,13 @@
 * openHAB
 * KNX (Masifi Gateway)
 
-## Funktionierende Adapter
+## [Funktionierende Adapter](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Funktionierende-Adapter)
 
 * LAN/WLAN
-    * [USR-TCP232-T2](https://www.usriot.com/products/serial-ttl-to-ethernet-module.html)
-    * [USR-K7](https://www.pusr.com/products/ethernet-to-uart-modules-usr-k7.html)
-    * [USR-DR301 (Hutschiene)](https://www.pusr.com/products/din-rail-rs232-to-ethernet-converters-usr-dr301.html)
-    * [Elfin-EE10](http://www.hi-flying.com/elfin-ee10-elfin-ee11)
+    * USR-TCP232-T2
+    * USR-K7
+    * USR-DR301 (Hutschiene)
+    * Elfin-EE10
 
 * USB
     * AZDelivery FT232RL
