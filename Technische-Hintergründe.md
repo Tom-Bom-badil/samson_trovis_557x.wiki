@@ -34,9 +34,9 @@ Eine Ausnahme vom oben gesagten bilden ESP's (früher nannte man die Dinger schl
 
 # Protokoll (Modbus RTU vs. TCP)
 
-Ein Protokoll ist sozusagen die gemeinsame 'Sprache', in der sich zwei Geräte unterhalten. Wie bei der menschlichen Sprache sind dabei Wörter, Satzbau, Betonungen und Pausen festgelegt - sonst versteht man sich sehr wahrscheinlich nicht. Es gibt viele verschiedene Protokolle, die oft auch an bestimmte Schnittstellen / Verkabelungen gebunden sind - z.B. CAN-Bus (Autos), Profibus (Industrie-Automatisierung), KNX (Hausautomation), M-Bus (z.B. Wärmemengenzähler) usw usw.
+Ein Protokoll ist sozusagen die gemeinsame 'Sprache', in der sich zwei Geräte unterhalten. Wie bei der menschlichen Sprache sind dabei Wörter, Satzbau, Betonungen und Pausen festgelegt - sonst versteht man sich sehr wahrscheinlich nicht. Es gibt viele verschiedene Protokolle, die oft für bestimmte Schnittstellen/Verkabelungen optimiert sind - z.B. CAN-Bus (Autos), Profibus (Industrie-Automatisierung), KNX (Hausautomation), M-Bus (Wärmemengenzähler, auch auf der Trovis) usw usw.
 
-Die meisten der Trovis-557x-Modelle (bis auf die 5575/Pewo PCR06/...) sprechen Modbus, ein Protokoll, dass es bereits seit Ende der 1970er Jahre gibt. Modbus-Geräte verfügen über Speicherplätze, die abgefragt oder auch beschrieben werden können. Dabei wird zwischen "Coils" (einzelnen Bits - 0 oder 1, ja oder nein, an oder aus) und "Registern" (Wertespeicher) unterschieden.
+Die meisten der Trovis-557x-Modelle (bis auf die 5575/Pewo PCR06/...) sprechen Modbus, ein sehr schlankes Protokoll, das es bereits seit Ende der 1970er Jahre gibt. Modbus-Geräte verfügen über Speicherplätze, die abgefragt und auch teilweise beschrieben werden können. Dabei wird zwischen "Coils" (einzelnen Bits - 0 oder 1, ja oder nein, an oder aus) und "Registern" (Speicher für Werte) unterschieden.
 
 Ursprünglich wurden bei Modbus die Daten im Klartext übertragen (Modbus/ASCII):
 `Startzeichen|Zieladresse|Funktion(Abfragen/Schreiben)|Nutzdaten_Klartext|Prüfsumme|Endsequenz`<br/>
@@ -50,11 +50,13 @@ also z.B.
 
 Mit der Verbreitung der Computernetze wurde 2007 Modbus/TCP geschaffen, wo über Port 502 kommuniziert wird:
 `Laufende_Nummer|0000|Paketlänge|Zieladresse|Nutzdaten_binär`<br/>
+also z.B.
+`0001|0000|20Zeichen|GerätNr1|AbfrageMitRestlichenZeichen`
 
 Man sieht, dass sich /RTU und /TCP stark unterscheiden. Die Trovis 'spricht' RTU - daher ist es wichtig, dass der verwendete USB-/LAN-Adapter nicht nur die richtige physikalische Schnittstelle hat und diese mit den richtigen Pins an der Trovis verbunden sind (siehe Schnittstellen I), sondern dass er auf der seriellen Seite auch 'RTU-fähig' ist.
 
 Viele Adapter bringen heute bereits auf ihrer Netzwerkseite einen Modbus-TCP-Server mit, der auf der seriellen Seite trotzdem per RTU kommunizieren kann. Der Adapter spielt dann Übersetzer für TCP/RTU. Dies ist aber nicht bei allen Adaptern der Fall. Deshalb: Augen auf beim Adapterkauf.
 
-Für Interessierte - gute und weitere Infos zu Modbus hier:<br/>
+Für Interessierte - gute und tiefergehende Infos zu Modbus hier:<br/>
 https://www.fernhillsoftware.com/help/drivers/modbus/modbus-protocol.html<br/>
-https://de.wikipedia.org/wiki/Modbus
+
