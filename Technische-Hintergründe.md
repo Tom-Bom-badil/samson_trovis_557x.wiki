@@ -1,0 +1,52 @@
+**Hinweis für die Profis: Viele der folgenden Erklärungen sind für den interessierten Laien gedacht und basieren auf Fragen, die ich per PN und eMail von verschiedenen Leuten erhalten habe, die sich mit der Trovis-Anbindung beschäftigen. Ich bitte daher, die ganzen Vereinfachungen zu entschuldigen - sie dienen dem Gesamtverständnis. Sollte sich irgendwo trotzdem ein grober Schnitzer eingeschlichen haben, bitte kurz Bescheid geben - danke!**
+
+# Einleitung
+
+Bei der Anbindung der Trovis ist es wichtig, die verschiedenen Begrifflichkeiten zu kennen, die immer 
+
+# Schnittstelle I (an der Trovis - das, was in der Buchse 'drin' ist)
+
+Über die Jahre hat sich eine Vielzahl von Computerschnittstellen etabliert. Im Zusammenhang mit Trovis-Reglern fallen in diesem Zusammenhang meist folgende Namen: RS232 (=RS232-C), RS485, RS232-TTL (=UART).
+
+Schnittstellen unterscheiden sich hinsichtlich der verwendeten Kabel und Signale (z.B. Spannungspegel). Die folgende Übersicht soll das kurz verdeutlichen:
+
+    * RS232-C aus den 1960ern - bidirektional; mindestens 3, früher oft 9...25 Adern, Signalpegel bis zu +/- 15V und Kabellängen bis ~15m,
+    * RS422 aus den 1970ern - bidirektional; 4 Drähte mit +/- 6V und Kabellängen bis >1km,
+    * RS485 aus den 1990ern - unidirektional; 2 Drähte mit +/- 0,2V und Kabellängen bis >1km,
+    * RS232-TTL aus den 2000ern - bidirektional; 3 Drähte, 'Digital'pegel 0V/+5V und eine Kabellänge bis ~50m.
+
+Wichtig ist, dass man die Trovis mit einem Adapter ankabelt, der den erwarteten Signalpegel hat. Deshalb wird ein RS485-Adapter in der Regel auch nicht an an den RS232C-Pins der Trovis-Buchse funktionieren - obwohl moderne RS232-Schnittstellen mittlerweile Signalpegel bis hinunter zu 3V unterstützen - aber eben nicht 0,2V.
+
+Anmerkung: Zwischen den verschiedenen Schnittstellen gibt es natürlich auch entsprechende Umsetzer, z.B. [sowas hier](https://www.amazon.de/dp/B08XLT21S6/ref=sspa_dk_detail_2).
+
+# Schnittstelle II (Computerseitig)
+
+Um die Trovis abzufragen, benötigt man einen Computer (PC, Raspi, virtuelle Maschine auf einem NAS etc). Die darauf laufende Software erhält ihre Daten von der Trovis, indem sie über eine Schnittstelle des Computers kommuniziert.
+
+Als 'physikalische' Schnittstelle wird dabei entweder das Netzwerk des Computers oder ein USB-Port benutzt.
+
+_ToDo Erklärung virtuelle Schnittstelle _
+
+Eine Ausnahme vom oben gesagten bilden ESP's (früher nannte man die Dinger schlicht 'Ein-Chip-Mikrorechner'). Die Firmware dieser Geräte (z.B. Tasmota, ESPEasy, Eigenbau-Firmware) hat häufig einen eingebauten Webserver, so man Daten auch über einen normalen Webbrowser abfragen kann. Hinzu kommt, dass die Firmwares meist auch das direkte Senden von Daten aus dem ESP heraus unterstützen (z.B. über das verbreitete MQTT-Protokoll). ESP's verfügen über eine serielle TTL-Schnittstelle mit RxD und TxD, über die sie auch ihre Firmware erhalten. Daher können Sie direkt an die Trovis angeschlossen werden.
+
+
+# Protokoll (Modbus RTU vs. TCP)
+
+Ein Protokoll ist sozusagen die gemeinsame 'Sprache', in der sich zwei Geräte unterhalten. Wie bei der menschlichen Sprache sind dabei Wörter, Satzbau, Betonungen und Pausen festgelegt - sonst versteht man sich sehr wahrscheinlich nicht. Es gibt viele verschiedene Protokolle, die oft auch an bestimmte Schnittstellen / Verkabelungen gebunden sind - z.B. CAN-Bus (Autos), Profibus (Industrie-Automatisierung), KNX (Hausautomation), M-Bus (z.B. Wärmemengenzähler) usw usw.
+
+Die meisten der Trovis-557x-Modelle (bis auf die 5575/Pewo PCR06/...) sprechen Modbus, ein Protokoll, dass es bereits seit Ende der 1970er Jahre gibt. Modbus-Geräte verfügen über Speicherplätze, die abgefragt oder auch beschrieben werden können. Dabei wird zwischen "Coils" (einzelnen Bits - 0 oder 1, ja oder nein, an oder aus) und "Registern" (Wertespeicher) unterschieden.
+
+Ursprünglich wurden bei Modbus die Daten im Klartext übertragen (Modbus/ASCII):
+Startzeichen|Zieladresse|Funktion(Abfragen/Schreiben)|Nutzdaten_Klartext|Prüfsumme|Endsequenz, also z.B.  :|Zielgerät1|Abfrage|Register123|0815|CrLf
+
+Um die Geschwindigkeit zu erhöhen, wurde die Kommunikation später ohne Übersetzung, also binär, durchgeführt (Modbus/RTU):
+Wartezeit|Zieladresse|Funktion(Abfragen/Schreiben)|Nutzdaten_binär|Prüfsumme|Wartezeit, also z.B.   100msPause|Zielgerät1|Abfrage|Register123|0815|100msPause
+
+Mit der Verbreitung der Computernetze wurde 2007 der Modbus/TCP-Standard geschaffen, wo über den Standardport TCP 502 kommuniziert wird:
+Laufende_Nummer|0000|Paketlänge|Zieladresse|Nutzdaten_binär
+
+Man sieht, dass sich Modbus/RTU und Modbus/TCP stark unterscheiden. Die Trovis 'spricht' RTU - daher ist es wichtig, dass der verwendete USB-/LAN-Adapter nicht nur die richtige Schnittstelle hat und diese mit den richtigen Pins an der Trovis verbunden sind, sondern dass er auf der seriellen Seite auch 'RTU-fähig' ist. Viele Adapter bringen heute bereits auf ihrer Netzwerkseite einen Modbus-TCP-Server mit, der auf der seriellen Seite trotzdem per RTU kommunizieren kann. Der Adapter spielt dann Übersetzer für TCP/RTU. Dies ist aber nicht bei allen Adaptern der Fall. Deshalb: Augen auf beim Adapterkauf.
+
+Für Interessierte - weitere Infos zu Modbus hier:
+https://www.fernhillsoftware.com/help/drivers/modbus/modbus-protocol.html
+https://de.wikipedia.org/wiki/Modbus
