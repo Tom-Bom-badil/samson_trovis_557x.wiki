@@ -42,11 +42,3 @@ Um eine Kommunikation mit dem Regler aufzubauen, wird folgendes benötigt:
 Als Werkzeug wird ein **Lötkoben mit dem üblichen Lötzubehör** benötigt (zum Anlöten des Kabels an die Buchsenleiste oder direkt an den TTL-Adapter).
 
 Wenn man irgendwo also noch ein altes Netzwerkkabel herumzuliegen hat, liegen die Kosten mit einem günstigen USB-Adapter unter **10 Euro**; mit einem LAN-Adapter geringfügig mehr.
-
-# Kann ich das Plugin/Widget erweitern?
-
-Sofern Du bereits ein System für Dein 'Smarthome' einsetzt, kannst Du die Daten natürlich auch von smartHomeNG an Dein bestehendes System liefern lassen (z.B. KNX, MQTT) und mit dem bereits vorhandenen System visualisieren.
-
-smartHomeNG ist in der Programmiersprache Python geschrieben. Die smartVISU verwendet HTML, php (erweitert durch die Template-Engine TWIG) und jQuery.
-
-Auch Erweiterungen und Anpassungen sind natürlich jederzeit möglich - Kenntnis der genannten Programmiersprachen vorausgesetzt. In diesem Fall würde ich mich über eine Rückmeldung freuen - vielleicht sind die Änderungen ja auch für andere Nutzer interessant ...
