@@ -21,7 +21,7 @@ Wichtig ist, dass man die Trovis mit einem Adapter ankabelt, der den erwarteten 
 
 Anmerkung: Zwischen den verschiedenen Schnittstellen gibt es natürlich auch entsprechende Umsetzer, z.B. [sowas hier](https://www.amazon.de/dp/B08XLT21S6/ref=sspa_dk_detail_2).
 
-# Schnittstelle II (Computerseitig)
+# Schnittstelle II (im Computer)
 
 Um die Trovis abzufragen, benötigt man einen Computer (PC, Raspi, virtuelle Maschine auf einem NAS etc). Die darauf laufende Software erhält ihre Daten von der Trovis, indem sie über eine Schnittstelle des Computers kommuniziert.
 
