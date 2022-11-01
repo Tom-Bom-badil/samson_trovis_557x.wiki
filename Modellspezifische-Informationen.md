@@ -3,11 +3,10 @@ In einigen Projekten wurden Geräte anders angebunden, als es hier im Wiki besch
 # Übersicht
 Eine tabellarische Übersicht der Regler findet sich in [diesem Dokument](https://www.samsongroup.com/document/t55000de.pdf) von Samson.
 
-# Mindestanforderung für TrovisView
-Gemäß diesem Dokument kann TrovisView 3 ab Firmware 1.20 (5573: 1.80) und mit Patch bis Firmware Version 2.09 eingesetzt werden.
-Ab Firmware 2.00 kann das aktuelle TrovisView 4 benutzt werden; ab Firmware >2.09 _nur noch_ TrovisView 4.
+# TrovisView
+Die Mindestanforderungen für TrovisView und die unterstützten 'offiziellen' Adapter findet man [hier](https://www.samsongroup.com/document/t66610de.pdf). 
 
-
+KT Elektronik als Hersteller der ganzen Adapter verkauft nach eigener Aussage nicht an Privatpersonen - daher ist der Weg über die serielle Schnittstelle für 'Privatiers' der einzige, um über TrovisView und anderen Software den Regler auszulesen.
 
 # 5571
 Lorem ipsum ...
