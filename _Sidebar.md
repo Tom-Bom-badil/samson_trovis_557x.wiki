@@ -36,4 +36,9 @@
 
 ## [Schritt 7 - Visu](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-7:-smartVISU-einrichten)
 
+## Alternative Anbindungen
+* ESP (esplink, FHEM)
+* ESP (Tasmota, MQTT)
+* 
+
 ## [Aktualisierungen](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Aktualisierte-Informationen)
