@@ -12,10 +12,10 @@ Bei der Anbindung der Trovis ist es wichtig, die verschiedenen Begrifflichkeiten
 
 Schnittstellen unterscheiden sich hinsichtlich der verwendeten Kabel und Signale (z.B. Spannungspegel). Die folgende Übersicht soll das kurz verdeutlichen:
 
-    * RS232-C aus den 1960ern - bidirektional; mindestens 3, früher oft 9...25 Adern, Signalpegel bis zu +/- 15V und Kabellängen bis ~15m,
-    * RS422 aus den 1970ern - bidirektional; 4 Drähte mit +/- 6V und Kabellängen bis >1km,
-    * RS485 aus den 1990ern - unidirektional; 2 Drähte mit +/- 0,2V und Kabellängen bis >1km,
-    * RS232-TTL aus den 2000ern - bidirektional; 3 Drähte, 'Digital'pegel 0V/+5V und eine Kabellänge bis ~50m.
+* RS232-C aus den 1960ern - bidirektional; mindestens 3, früher 9..25 Adern, Signalpegel +/- 15V, Kabellänge bis 15m,
+* RS422 aus den 1970ern - bidirektional; 4 Drähte mit +/- 6V und Kabellängen bis >1km,
+* RS485 aus den 1990ern - unidirektional; 2 Drähte mit +/- 0,2V und Kabellängen bis >1km,
+* RS232-TTL aus den 2000ern - bidirektional; 3 Drähte, 'Digital'pegel 0V/+5V und eine Kabellänge bis 50m.
 
 Wichtig ist, dass man die Trovis mit einem Adapter ankabelt, der den erwarteten Signalpegel hat. Deshalb wird ein RS485-Adapter in der Regel auch nicht an an den RS232C-Pins der Trovis-Buchse funktionieren - obwohl moderne RS232-Schnittstellen mittlerweile Signalpegel bis hinunter zu 3V unterstützen - aber eben nicht 0,2V.
 
