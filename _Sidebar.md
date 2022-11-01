@@ -72,7 +72,7 @@
 * 5573-1
 * 5576
 * 5578
-* 5578-1
+* 5578-E
 * 5579
 
 ## [Technische Hintergründe](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Technische-Hintergr%C3%BCnde)
