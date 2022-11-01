@@ -11,7 +11,7 @@ Die Standardsoftware von Samson findet man [hier](https://www.samsongroup.com/de
 
 Die Mindestanforderungen für TrovisView sowie die unterstützten 'offiziellen' Adapter findet man [hier](https://www.samsongroup.com/document/t66610de.pdf). Der Hersteller der im Dokument genannten Adapter verkauft nach telefonischer Rückfrage nicht an Privatpersonen - daher ist der Weg über die serielle Schnittstelle für 'Privatiers' der einzige, um den Regler über TrovisView und andere Software auszulesen.
 
-Verwirrend ist ein wenig [diese](https://www.kt-elektronik.de/n1/pdf/KTUSB/EB_11995_USB-CO3_DE007.pdf#page=4) Information - offensichtlich ist es tatsächlich möglich, die 5575 mit Updates zu versehen und die gesamten Werte über TrovisView auszulesen. Nur eben nicht über Modbus - es scheint der Gerätebus hierfür verwendet zu werden.  __ToDo: hinterhergehen__
+Verwirrend ist ein wenig [diese](https://www.kt-elektronik.de/n1/pdf/KTUSB/EB_11995_USB-CO3_DE007.pdf#page=4) Information (Seite 4) - offensichtlich ist es tatsächlich möglich, die 5575 mit Updates zu versehen und die gesamten Werte über TrovisView auszulesen. Nur eben nicht über Modbus - es scheint der Gerätebus hierfür verwendet zu werden.  __ToDo: hinterhergehen__
 
 # 5571
 Lorem ipsum ...
