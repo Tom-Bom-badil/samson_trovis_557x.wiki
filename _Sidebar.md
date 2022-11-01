@@ -78,5 +78,6 @@
 * Schnittstellen
 * Modbus RTU vs TCP
 * socat, mbusd (Linux), VCom (Windows)
+* Zusätzliche Sensoren anschließen
 
 ## [Aktualisierungen](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Aktualisierte-Informationen)
