@@ -66,3 +66,5 @@ _ToDo_
 # Zusätzliche Sensoren anschließen
 
 _ToDo_
+
+![Bild](https://user-images.githubusercontent.com/20954551/199360572-21fec8e3-ea48-4c64-bf19-49b7fb195d6d.jpg)
