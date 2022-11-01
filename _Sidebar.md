@@ -69,9 +69,10 @@
 
 ## [Modellspezifische Informationen](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Modellspezifische-Informationen)
 * 5573
-* 5573-0001
+* 5573-1
 * 5576
 * 5578
+* 5578-1
 * 5579
 
 ## Technische Hintergründe
