@@ -75,7 +75,7 @@
 * 5578-1
 * 5579
 
-## Technische Hintergründe
+## [Technische Hintergründe](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Technische-Hintergr%C3%BCnde)
 * Schnittstellen
 * Modbus RTU vs TCP
 * socat, mbusd (Linux), VCom (Windows)
