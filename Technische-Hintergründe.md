@@ -39,9 +39,11 @@ Ein Protokoll ist sozusagen die gemeinsame 'Sprache', in der sich zwei Geräte u
 Die meisten der Trovis-557x-Modelle (bis auf die 5575/Pewo PCR06/...) sprechen Modbus, ein Protokoll, dass es bereits seit Ende der 1970er Jahre gibt. Modbus-Geräte verfügen über Speicherplätze, die abgefragt oder auch beschrieben werden können. Dabei wird zwischen "Coils" (einzelnen Bits - 0 oder 1, ja oder nein, an oder aus) und "Registern" (Wertespeicher) unterschieden.
 
 Ursprünglich wurden bei Modbus die Daten im Klartext übertragen (Modbus/ASCII):
-Startzeichen|Zieladresse|Funktion(Abfragen/Schreiben)|Nutzdaten_Klartext|Prüfsumme|Endsequenz, also z.B.  :|Zielgerät1|Abfrage|Register123|0815|CrLf
+`Startzeichen|Zieladresse|Funktion(Abfragen/Schreiben)|Nutzdaten_Klartext|Prüfsumme|Endsequenz`
+also z.B.
+`:|Zielgerät1|Abfrage|Register123|0815|CrLf`
 
-Um die Geschwindigkeit zu erhöhen, wurde die Kommunikation später ohne Übersetzung, also binär, durchgeführt (Modbus/RTU):
+Um die Geschwindigkeit zu erhöhen, wurde die Kommunikation später binär durchgeführt (Modbus/RTU):
 Wartezeit|Zieladresse|Funktion(Abfragen/Schreiben)|Nutzdaten_binär|Prüfsumme|Wartezeit, also z.B.   100msPause|Zielgerät1|Abfrage|Register123|0815|100msPause
 
 Mit der Verbreitung der Computernetze wurde 2007 der Modbus/TCP-Standard geschaffen, wo über den Standardport TCP 502 kommuniziert wird:
