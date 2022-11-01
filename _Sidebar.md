@@ -65,7 +65,7 @@
     * ESP-01
     * ESP Wemos D1
 
-## Trovis-Modelle
+## Modellspezifische Infos
 * 5573
 * 5573-0001
 * 5576
