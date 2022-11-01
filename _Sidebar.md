@@ -65,7 +65,7 @@
 
 * ESP's
     * ESP-01
-    * ESP Wemos D1
+    * Wemos D1
 
 ## [Modellspezifische Informationen](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Modellspezifische-Informationen)
 * 5571
