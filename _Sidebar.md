@@ -36,6 +36,10 @@
 
 ## [Schritt 7 - Visu](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-7:-smartVISU-einrichten)
 
+\n
+(ab hier in Bearbeitung, Infos unvollständig!)
+\n
+
 ## Weitere Anbindungen
 * ESP (esplink, FHEM Template)
 * ESP (Tasmota, MQTT)
@@ -43,8 +47,6 @@
 * Loxone
 * openHAB
 * KNX (Masifi Gateway)
-
-(ab hier in Bearbeitung, Infos unvollständig!)
 
 ## Funktionierende LAN-Adapter
 * [USR-TCP232-T2](https://www.usriot.com/products/serial-ttl-to-ethernet-module.html)
