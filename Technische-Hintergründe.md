@@ -17,7 +17,7 @@ Schnittstellen unterscheiden sich hinsichtlich der verwendeten Kabel und Signale
 * RS485 aus den 1990ern - unidirektional; 2 Drähte mit +/- 0,2V und Kabellängen bis >1km,
 * RS232-TTL aus den 2000ern - bidirektional; 3 Drähte, 'Digital'pegel 0V/+5V und eine Kabellänge bis 50m.
 
-Wichtig ist, dass man die Trovis mit einem Adapter ankabelt, der den erwarteten Signalpegel hat. Deshalb wird ein RS485-Adapter in der Regel auch nicht an an den RS232C-Pins der Trovis-Buchse funktionieren - obwohl moderne RS232-Schnittstellen mittlerweile Signalpegel bis hinunter zu 3V unterstützen - aber eben nicht 0,2V.
+Wichtig ist, dass man die Trovis an den richtigen Pins der Buchse mit einem Adapter ankabelt, der den erwarteten Signalpegel hat. Deshalb wird ein RS485-Adapter in der Regel auch nicht an an den RS232C-Pins der Trovis-Buchse funktionieren - obwohl moderne RS232-Schnittstellen mittlerweile Signalpegel bis hinunter zu 3V unterstützen - aber eben nicht 0,2V.
 
 Anmerkung: Zwischen den verschiedenen Schnittstellen gibt es natürlich auch entsprechende Umsetzer, z.B. [sowas hier](https://www.amazon.de/dp/B08XLT21S6/ref=sspa_dk_detail_2).
 
