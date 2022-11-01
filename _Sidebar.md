@@ -54,9 +54,9 @@
 ## Funktionierende Adapter
 
 * LAN/WLAN
-** [USR-TCP232-T2](https://www.usriot.com/products/serial-ttl-to-ethernet-module.html)
-** [USR-K7](https://www.pusr.com/products/ethernet-to-uart-modules-usr-k7.html)
-** [USR-DR301 (Hutschiene)](https://www.pusr.com/products/din-rail-rs232-to-ethernet-converters-usr-dr301.html)
+    * [USR-TCP232-T2](https://www.usriot.com/products/serial-ttl-to-ethernet-module.html)
+    * [USR-K7](https://www.pusr.com/products/ethernet-to-uart-modules-usr-k7.html)
+    * [USR-DR301 (Hutschiene)](https://www.pusr.com/products/din-rail-rs232-to-ethernet-converters-usr-dr301.html)
 
 ## Funktionierende USB-Adapter
 * Waveshare USB to RS232/485/TTL
