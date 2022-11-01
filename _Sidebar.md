@@ -40,7 +40,7 @@
 (ab hier in Bearbeitung, Infos unvollständig!)
 \n
 
-## Weitere Anbindungen
+## [Weitere Anbindungen](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weitere-Anbindungen)
 * ESP (esplink, FHEM Template)
 * ESP (Tasmota, MQTT)
 * FHEM (Modul)
