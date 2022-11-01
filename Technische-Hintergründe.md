@@ -48,7 +48,7 @@ Um die Geschwindigkeit zu erhöhen, wurde die Kommunikation später binär durch
 also z.B.
 `100msPause|GerätNr1|Abfrage|Register123|0815|100msPause`
 
-Mit der Verbreitung der Computernetze wurde 2007 der Modbus/TCP-Standard geschaffen, wo über TCP Port 502 kommuniziert wird:
+Mit der Verbreitung der Computernetze wurde 2007 Modbus/TCP geschaffen, wo über Port 502 kommuniziert wird:
 `Laufende_Nummer|0000|Paketlänge|Zieladresse|Nutzdaten_binär`<br/>
 
 Man sieht, dass sich Modbus/RTU und Modbus/TCP stark unterscheiden. Die Trovis 'spricht' RTU - daher ist es wichtig, dass der verwendete USB-/LAN-Adapter nicht nur die richtige Schnittstelle hat und diese mit den richtigen Pins an der Trovis verbunden sind, sondern dass er auf der seriellen Seite auch 'RTU-fähig' ist. Viele Adapter bringen heute bereits auf ihrer Netzwerkseite einen Modbus-TCP-Server mit, der auf der seriellen Seite trotzdem per RTU kommunizieren kann. Der Adapter spielt dann Übersetzer für TCP/RTU. Dies ist aber nicht bei allen Adaptern der Fall. Deshalb: Augen auf beim Adapterkauf.
