@@ -23,14 +23,11 @@ _Anmerkung: Zwischen den verschiedenen Schnittstellen gibt es natürlich auch en
 
 # Schnittstelle II (im Computer)
 
-Um die Trovis abzufragen, benötigt man einen Computer (PC, Raspi, virtuelle Maschine auf einem NAS etc). Die darauf laufende Software erhält ihre Daten von der Trovis, indem sie über eine Schnittstelle des Computers kommuniziert.
-
-Als 'physikalische' Schnittstelle wird dabei entweder das Netzwerk des Computers oder ein USB-Port benutzt.
+Um die Trovis abzufragen, benötigt man einen Computer (PC, Raspi, virtuelle Maschine auf einem NAS etc). Die darauf laufende Software erhält ihre Daten von der Trovis, indem sie über eine 'physikalische' Schnittstelle des Computers kommuniziert (USB, Netzwerk - das, wo der Stecker reinkommt).
 
 _ToDo Erklärung virtuelle Schnittstelle _
 
-Eine Ausnahme vom oben gesagten bilden ESP's (früher nannte man die Dinger schlicht 'Ein-Chip-Mikrorechner'). Die Firmware dieser Geräte (z.B. Tasmota, ESPEasy, Eigenbau-Firmware) hat häufig einen eingebauten Webserver, so man Daten auch über einen normalen Webbrowser abfragen kann. Hinzu kommt, dass die Firmwares meist auch das direkte Senden von Daten aus dem ESP heraus unterstützen (z.B. über das verbreitete MQTT-Protokoll). ESP's verfügen über eine serielle TTL-Schnittstelle mit RxD und TxD, über die sie auch ihre Firmware erhalten. Daher können Sie direkt an die Trovis angeschlossen werden.
-
+Eine Ausnahme vom oben gesagten bilden ESP's (früher nannte man die Dinger schlicht 'Ein-Chip-Mikrorechner'). Die Firmware dieser Geräte (z.B. Tasmota, ESPEasy, Eigenbau-Firmware) hat häufig einen eingebauten Webserver, so man Daten auch über einen normalen Webbrowser abfragen kann. Hinzu kommt, dass die Firmware meist auch das direkte Senden von Daten aus dem ESP heraus unterstützt (z.B. über das verbreitete MQTT-Protokoll). ESP's verfügen über eine serielle TTL-Schnittstelle mit RxD und TxD, über die sie auch anfangs ihre Firmware erhalten ('flashen'). Daher können Sie direkt an die Trovis angeschlossen werden. Auf der anderen Seite haben sie meist auch WLAN mit an Bord - so können sie sehr einfach in das Netzwerk eingebunden werden.
 
 # Protokoll (Modbus RTU vs. TCP)
 
