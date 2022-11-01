@@ -36,9 +36,33 @@
 
 ## [Schritt 7 - Visu](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-7:-smartVISU-einrichten)
 
-## Alternative Anbindungen
-* ESP (esplink, FHEM)
+## Weitere Anbindungen
+* ESP (esplink, FHEM Template)
 * ESP (Tasmota, MQTT)
-* 
+* FHEM (Modul)
+* Loxone
+* openHAB
+* KNX (Masifi Gateway)
+
+(ab hier in Bearbeitung, Infos unvollständig!)
+
+## Funktionierende LAN-Adapter
+* [USR-TCP232-T2](https://www.usriot.com/products/serial-ttl-to-ethernet-module.html)
+* [USR-K7](https://www.pusr.com/products/ethernet-to-uart-modules-usr-k7.html)
+* [USR-DR301 (Hutschiene)](https://www.pusr.com/products/din-rail-rs232-to-ethernet-converters-usr-dr301.html)
+
+## Funktionierende USB-Adapter
+* Waveshare USB to RS232/485/TTL
+
+## Funktionierende ESP's
+* ESP-01
+* ESP Wemos D1
+
+## Trovis-Modelle
+* 5573
+* 5573-0001
+* 5576
+* 5578
+* 5579
 
 ## [Aktualisierungen](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Aktualisierte-Informationen)
