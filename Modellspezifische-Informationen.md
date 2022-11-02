@@ -48,7 +48,7 @@ Bestätigte Anbindungen:
 # 5578
 3 Heizkreise Rk1-Rk3, 1 WW-Kreis Rk4, 17 Sensoren, 0-10V, Modbus, Gerätebus, Zählerbus (M-Bus)
 
-[Übersicht](https://www.samsongroup.com/document/t55780de.pdf) &nbsp;&nbsp;&nbsp;&nbsp; [Handbuch](https://www.samsongroup.com/document/e55780de.pdf) &nbsp;&nbsp;&nbsp;&nbsp; [Infos Samson](https://www.samsongroup.com/de/produkte-anwendungen/produkte/automationssysteme/details/automationssystemtype/details/automationssystemtype/5578/) &nbsp;&nbsp;&nbsp;&nbsp; [Beschaltung Buchse](https://www.samsongroup.com/document/t55760de.pdf#page=5)
+[Übersicht](https://www.samsongroup.com/document/t55780de.pdf) &nbsp;&nbsp;&nbsp;&nbsp; [Handbuch](https://www.samsongroup.com/document/e55780de.pdf) &nbsp;&nbsp;&nbsp;&nbsp; [Infos Samson](https://www.samsongroup.com/de/produkte-anwendungen/produkte/automationssysteme/details/automationssystemtype/details/automationssystemtype/5578/)
 
 
 Bestätigte Anbindungen:
@@ -58,11 +58,16 @@ Bestätigte Anbindungen:
 # 5578-E
 3 Heizkreise Rk1-Rk3, 1 WW-Kreis Rk4, 14 Sensoren, 0-10V, Modbus, Gerätebus, Zählerbus (M-Bus), Ethernet
 
+[Übersicht](https://www.samsongroup.com/document/t5578ede.pdf) &nbsp;&nbsp;&nbsp;&nbsp; [Handbuch](https://www.samsongroup.com/document/e5578ede.pdf) &nbsp;&nbsp;&nbsp;&nbsp; [Infos Samson](https://www.samsongroup.com/de/produkte-anwendungen/produkte/automationssysteme/5578-e/)
+
 Bestätigte Anbindungen:
 - bisher keine
 
 # 5579
 3 Heizkreise Rk1-Rk3, 1 WW-Kreis Rk4, 17 Sensoren, 0-10V, Modbus, Gerätebus, Zählerbus (M-Bus)
+
+[Übersicht](https://www.samsongroup.com/document/t55790de.pdf) &nbsp;&nbsp;&nbsp;&nbsp; [Handbuch](https://www.samsongroup.com/document/e55790de.pdf) &nbsp;&nbsp;&nbsp;&nbsp; [Infos Samson](https://www.samsongroup.com/de/produkte-anwendungen/produkte/automationssysteme/details/automationssystemtype/5579) &nbsp;&nbsp;&nbsp;&nbsp; [Beschaltung Buchse](https://www.samsongroup.com/document/t55790de.pdf#page=5)
+
 
 Bestätigte Anbindungen:
 - bisher keine
