@@ -43,15 +43,6 @@
 <br/>
 <br/>
 
-## [Weitere Anbindungen](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weitere-Anbindungen)
-* [ESP (esplink, FHEM Template)](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weitere-Anbindungen#esp-esplink-fhem-template)
-* ESP (Tasmota, MQTT)
-* FHEM (Modul)
-* Loxone
-* openHAB
-* KNX (Masifi Gateway)
-* SIMATIC S7
-
 ## [Funktionierende Adapter](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Funktionierende-Adapter)
 
 * LAN/WLAN
@@ -71,11 +62,24 @@
 * SPS
     * [S7 1200](https://www.mikrocontroller.net/topic/346223?page=1#4084755)
 
+
+## [Funktionierende Anbindungen](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weitere-Anbindungen)
+* [ESP (esplink, FHEM Template)](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weitere-Anbindungen#esp-esplink-fhem-template)
+* ESP (Tasmota, MQTT)
+* FHEM (Modul)
+* Loxone
+* openHAB
+* KNX (Masifi Gateway)
+* SIMATIC S7
+
+
 ## [Modellspezifische Informationen](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Modellspezifische-Informationen)
 * 5571
-* 5573 und 5573-1
+* 5573
+* 5573-1
 * 5576
-* 5578 und 5578-E
+* 5578
+* 5578-E
 * 5579
 
 ## [Weiterführende Informationen](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Technische-Hintergr%C3%BCnde)
