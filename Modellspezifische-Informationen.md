@@ -37,7 +37,7 @@ Im Handbuch ist leider kein Pinout der Buchse enthalten.
 # 5576
 2 Heizkreise Rk1-Rk2, 1 WW-Kreis Rk4, 15 Sensoren, 0-10V, Modbus, Gerätebus, Zählerbus (M-Bus)
 
-[Übersicht](https://www.samsongroup.com/document/t55760de.pdf) &nbsp;&nbsp;&nbsp;&nbsp; [Handbuch](https://www.samsongroup.com/de/produkte-anwendungen/produkte/automationssysteme/5576.pdf) &nbsp;&nbsp;&nbsp;&nbsp; [Infos Samson](https://www.samsongroup.com/document/e55760de.pdf) &nbsp;&nbsp;&nbsp;&nbsp; [Beschaltung Buchse](https://www.samsongroup.com/document/t55760de.pdf#page=5)
+[Übersicht](https://www.samsongroup.com/document/t55760de.pdf) &nbsp;&nbsp;&nbsp;&nbsp; [Handbuch](https://www.samsongroup.com/de/produkte-anwendungen/produkte/automationssysteme/5576.pdf) &nbsp;&nbsp;&nbsp;&nbsp; [Infos Samson](https://www.samsongroup.com/de/produkte-anwendungen/produkte/automationssysteme/details/automationssystemtype/details/automationssystemtype/5576) &nbsp;&nbsp;&nbsp;&nbsp; [Beschaltung Buchse](https://www.samsongroup.com/document/t55760de.pdf#page=5)
 
 
 Bestätigte Anbindungen:
@@ -47,6 +47,9 @@ Bestätigte Anbindungen:
 
 # 5578
 3 Heizkreise Rk1-Rk3, 1 WW-Kreis Rk4, 17 Sensoren, 0-10V, Modbus, Gerätebus, Zählerbus (M-Bus)
+
+[Übersicht](https://www.samsongroup.com/document/t55780de.pdf) &nbsp;&nbsp;&nbsp;&nbsp; [Handbuch](https://www.samsongroup.com/document/e55780de.pdf) &nbsp;&nbsp;&nbsp;&nbsp; [Infos Samson](https://www.samsongroup.com/de/produkte-anwendungen/produkte/automationssysteme/details/automationssystemtype/details/automationssystemtype/5578/) &nbsp;&nbsp;&nbsp;&nbsp; [Beschaltung Buchse](https://www.samsongroup.com/document/t55760de.pdf#page=5)
+
 
 Bestätigte Anbindungen:
 - [5578](https://github.com/Tom-Bom-badil/samson_trovis_557x/issues/3#issuecomment-1298406877) (LAN, [Aten SN3101](https://www.aten.com/de/de/products/datenkommunikation/secure-device-server/sn3101) + Digitus-Adapter, seitlich, 1->TxD, 2->RxD, 8->GND)
