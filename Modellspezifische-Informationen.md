@@ -29,8 +29,12 @@ Bestätigte Anbindungen:
 - [5573-0001](https://github.com/Tom-Bom-badil/samson_trovis_557x/issues/3#issuecomment-1298498195) (LAN, [USRIOT USR-TCP232-T2](https://www.pusr.com/products/serial-to-ethernet-converter-modules-usr-tcp232-t2.html), seitlich, 1->TxD, 8->RxD, 7->GND, 2->+5V)
 
 # 5573-1
-Lorem ipsum ...
+2 Heizkreise, 1 WW-Kreis, 8 Sensoren, 1x 0-10V, Modbus
 
+[Handbuch](https://www.samsongroup.com/document/e55731de.pdf) &nbsp;&nbsp;&nbsp;&nbsp; [Infos Samson](https://www.samsongroup.com/de/produkte-anwendungen/produkte/automationssysteme/5573-1/)
+
+Bestätigte Anbindungen:
+- bisher keine
 # 5576
 Lorem ipsum ...
 
