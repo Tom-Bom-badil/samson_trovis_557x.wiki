@@ -33,6 +33,9 @@ Bestätigte Anbindungen:
 # 5576
 2 Heizkreise Rk1-Rk2, 1 WW-Kreis Rk4, 15 Sensoren, 0-10V, Modbus, Gerätebus, Zählerbus (M-Bus)
 
+[Übersicht](https://www.samsongroup.com/document/t55760de.pdf) &nbsp;&nbsp;&nbsp;&nbsp; [Handbuch](https://www.samsongroup.com/de/produkte-anwendungen/produkte/automationssysteme/5576.pdf) &nbsp;&nbsp;&nbsp;&nbsp; [Infos Samson](https://www.samsongroup.com/document/e55760de.pdf) &nbsp;&nbsp;&nbsp;&nbsp; [Beschaltung Buchse](https://www.samsongroup.com/document/t55760de.pdf#page=5)
+
+
 Bestätigte Anbindungen:
 - [5576-0003](https://github.com/Tom-Bom-badil/samson_trovis_557x/issues/3#issuecomment-1297533387) (LAN, [USRIOT USR-TCP232-T2](https://www.pusr.com/products/serial-to-ethernet-converter-modules-usr-tcp232-t2.html), seitlich, 3->TxD, 6->RxD, 7->GND, 2->+5V
 - [5576](https://github.com/Tom-Bom-badil/samson_trovis_557x/issues/3#issuecomment-1298502301) (LAN, [USRIOT USR-TCP232-410S](https://www.pusr.com/products/modbus-serial-to-ethernet-converters-usr-tcp232-410s.html), seitlich
@@ -42,7 +45,7 @@ Bestätigte Anbindungen:
 3 Heizkreise Rk1-Rk3, 1 WW-Kreis Rk4, 17 Sensoren, 0-10V, Modbus, Gerätebus, Zählerbus (M-Bus)
 
 Bestätigte Anbindungen:
-- [5578](https://github.com/Tom-Bom-badil/samson_trovis_557x/issues/3#issuecomment-1298406877) (LAN [Aten SN3101](https://www.aten.com/de/de/products/datenkommunikation/secure-device-server/sn3101) + Digitus-Adapter, seitlich, 1->TxD, 2->RxD, 8->GND
+- [5578](https://github.com/Tom-Bom-badil/samson_trovis_557x/issues/3#issuecomment-1298406877) (LAN, [Aten SN3101](https://www.aten.com/de/de/products/datenkommunikation/secure-device-server/sn3101) + Digitus-Adapter, seitlich, 1->TxD, 2->RxD, 8->GND
 
 
 # 5578-E
