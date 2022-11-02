@@ -47,6 +47,7 @@
 
 * LAN/WLAN
   * USR-TCP232-T2
+  * USRIOT USR-TCP232-410S
   * USR-K7
   * USR-DR301 (Hutschiene)
   * Elfin-EE10
