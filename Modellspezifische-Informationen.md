@@ -4,7 +4,8 @@ Die Einstiegsseite für die 557x-Serie ist [hier](https://www.samsongroup.com/de
 # 5571
 * programmierbare SPS mit 17 Universaleingängen, 12 Relaisausgängen und Modbus
 * wird in der aktuellen Samson Reglerübersicht nicht mehr gelistet
-* bisher liegen keine Erfahrungsberichte vor<br/>
+* bisher liegen keine Erfahrungsberichte vor
+
 [Handbuch](https://www.samsongroup.com/document/e55710de.pdf) &nbsp;&nbsp;&nbsp;&nbsp; [Infos KT-Elektronik](https://www.kt-elektronik.de/akt/de-products-08.php)
 
 # 5573
