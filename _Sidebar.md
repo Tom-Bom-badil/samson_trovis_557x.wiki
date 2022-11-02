@@ -85,7 +85,7 @@
   * Schnittstelle II
   * Modbus RTU vs TCP
   * socat, mbusd (Linux), VCom (Windows)
-* Geräe-Updates
+* Geräte-Updates
 * TrovisView
 * Zusätzliche Sensoren anschließen
 
