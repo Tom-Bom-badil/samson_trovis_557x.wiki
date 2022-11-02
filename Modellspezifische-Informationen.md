@@ -19,7 +19,7 @@ Bestätigte Anbindungen:
 - [5573-0001](https://github.com/Tom-Bom-badil/samson_trovis_557x/issues/3#issuecomment-1298450003) (USB, [Waveshare USB TO RS232/485/TTL](https://www.waveshare.com/usb-to-rs232-485-ttl.htm), seitliche Buchse 1->RxD 7->GND 8->TxD)
 - [5573-0001](https://github.com/Tom-Bom-badil/samson_trovis_557x/issues/3#issuecomment-1298498195) (LAN, [USRIOT USR-TCP232-T2](https://www.pusr.com/products/serial-to-ethernet-converter-modules-usr-tcp232-t2.html), seitlich, 1->TxD, 8->RxD, 7->GND, 2->+5V)
 
-Achtung - die 2. und 3. Beschaltung weicht von der hier im Wiki unter 'Kabel' gezeigten ab!
+Achtung - die 2. und 3. Beschaltung weicht von der hier im Wiki unter 'Kabel' gezeigten ab!<br/>
 Im Handbuch ist leider kein Pinout der Buchse enthalten.
 
 
