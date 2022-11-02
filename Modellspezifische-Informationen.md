@@ -1,5 +1,5 @@
 # Übersicht
-Die Einstiegsseite für die 557x-Serie ist [hier](https://www.samsongroup.com/de/produkte-anwendungen/produkte/automationssysteme) zu finden. Eine tabellarische Übersicht der Regler findet sich in [diesem Dokument](https://www.samsongroup.com/document/t55000de.pdf).
+Die Einstiegsseite für die 557x-Serie ist [hier](https://www.samsongroup.com/de/produkte-anwendungen/produkte/automationssysteme) zu finden. Eine tabellarische Übersicht der Regler findet sich in [diesem Dokument](https://www.samsongroup.com/document/t55000de.pdf). Eine Übersicht der technischen Spezifikation des verwendeten Modbusprotokolls findet man [hier](https://www.samsongroup.com/document/t54090de.pdf#page=6).
 
 # 5571
 Programmierbare SPS mit 17 Universaleingängen, 12 Relaisausgängen und Modbus.
@@ -11,7 +11,7 @@ Programmierbare SPS mit 17 Universaleingängen, 12 Relaisausgängen und Modbus.
 # 5573
 2 Heizkreise Rk1-Rk2, 1 WW-Kreis Rk4, 8 Sensoren, 0-10V, Modbus, KEIN Gerätebus, Zählerbus (M-Bus)
 
-[Handbuch](https://www.samsongroup.com/document/e55730de.pdf) &nbsp;&nbsp;&nbsp;&nbsp; [Infos Samson](https://www.samsongroup.com/de/produkte-anwendungen/produkte/automationssysteme/details/automationssystemtype/5573/)
+[Übersicht](https://www.samsongroup.com/document/t55730de.pdf) &nbsp;&nbsp;&nbsp;&nbsp; [Handbuch](https://www.samsongroup.com/document/e55730de.pdf) &nbsp;&nbsp;&nbsp;&nbsp; [Infos Samson](https://www.samsongroup.com/de/produkte-anwendungen/produkte/automationssysteme/details/automationssystemtype/5573/)
 
 Bestätigte Anbindungen:
 
@@ -20,14 +20,18 @@ Bestätigte Anbindungen:
 - [5573-0001](https://github.com/Tom-Bom-badil/samson_trovis_557x/issues/3#issuecomment-1298498195) (LAN, [USRIOT USR-TCP232-T2](https://www.pusr.com/products/serial-to-ethernet-converter-modules-usr-tcp232-t2.html), seitlich, 1->TxD, 8->RxD, 7->GND, 2->+5V)
 
 Achtung - die 2. und 3. Beschaltung weicht von der hier im Wiki unter 'Kabel' gezeigten ab!
+Im Handbuch ist leider kein Pinout der Buchse enthalten.
+
 
 # 5573-1
 2 Heizkreise Rk1-Rk2, 1 WW-Kreis Rk4, 8 Sensoren, 0-10V, Modbus, KEIN Gerätebus, Zählerbus (M-Bus)
 
-[Handbuch](https://www.samsongroup.com/document/e55731de.pdf) &nbsp;&nbsp;&nbsp;&nbsp; [Infos Samson](https://www.samsongroup.com/de/produkte-anwendungen/produkte/automationssysteme/5573-1/)
+[Übersicht](https://www.samsongroup.com/document/t55730de.pdf) &nbsp;&nbsp;&nbsp;&nbsp; [Handbuch](https://www.samsongroup.com/document/e55731de.pdf) &nbsp;&nbsp;&nbsp;&nbsp; [Infos Samson](https://www.samsongroup.com/de/produkte-anwendungen/produkte/automationssysteme/5573-1/)
 
 Bestätigte Anbindungen:
 - bisher keine
+
+Im Handbuch ist leider kein Pinout der Buchse enthalten.
 
 
 # 5576
