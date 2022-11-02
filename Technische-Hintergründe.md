@@ -6,7 +6,7 @@
 
 Bei der Anbindung der Trovis ist es wichtig, die verschiedenen Begrifflichkeiten zu kennen, mit denen hier hantiert wird. Im Folgenden daher die wichtigsten Begriffe kurz erklärt.
 
-# Schnittstelle I (an der Trovis - das, was in der Buchse 'drin' ist)
+## Schnittstelle I (an der Trovis - das, was in der Buchse 'drin' ist)
 
 Über die Jahre hat sich eine Vielzahl von Computerschnittstellen etabliert. Im Zusammenhang mit Trovis-Reglern fallen in diesem Zusammenhang meist folgende Namen: RS232 (=RS232-C), RS485, RS232-TTL (=UART).
 
@@ -62,6 +62,16 @@ https://www.fernhillsoftware.com/help/drivers/modbus/modbus-protocol.html<br/>
 # socat, mbusd (Linux), VCom (Windows)
 
 _ToDo_
+
+# Geräte-Updates
+Mittlerweile bietet Samson auch öffentlich Firmware-Updates an. Dazu auf die Seite des [Reglers](https://www.samsongroup.com/de/produkte-anwendungen/produkte/automationssysteme) gehen - unter 'Downloads' findet sich sowohl das Update-Tool als auch die aktuelle Firmware. Die Einstellungen im Update-Tool entsprechen denen in TrovisView.
+
+# TrovisView
+Die Standardsoftware von Samson findet man [hier](https://www.samsongroup.com/de/service-support/downloads/trovis-view/). **Achtung** - nicht gleich den ersten Link anklicken, sondern nach unten zu "Regler und Automationssysteme" scrollen und den Tab "Trovis 5500" auswählen.
+
+Die Mindestanforderungen für TrovisView sowie die unterstützten Adapter stehen [hier](https://www.samsongroup.com/document/t66610de.pdf). Der Hersteller der Adapter verkauft nach telefonischer Auskunft nicht an Privatpersonen - daher ist der Weg über die serielle Schnittstelle für 'Privatiers' der einzige, um den Regler per TrovisView sowie mit anderer Software auszulesen.
+
+Verwirrend ist [diese Information](https://www.kt-elektronik.de/n1/pdf/KTUSB/EB_11995_USB-CO3_DE007.pdf#page=4) (Seite 4) - offensichtlich ist es doch möglich, die 5575 mit Updates zu versehen und die Werte des Reglers über TrovisView auszulesen. Nur eben nicht über Modbus - es scheint der Gerätebus hierfür verwendet zu werden.
 
 # Zusätzliche Sensoren anschließen
 
