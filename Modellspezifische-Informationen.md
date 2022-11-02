@@ -22,7 +22,7 @@ Verwirrend ist [diese Information](https://www.kt-elektronik.de/n1/pdf/KTUSB/EB_
 # 5573
 - 2 Heizkreise, 1 WW-Kreis, 8 Sensoren, 1x 0-10V, Modbus
 
-[Handbuch](https://www.samsongroup.com/document/e55730de.pdf)  [Infos Samson](https://www.samsongroup.com/de/produkte-anwendungen/produkte/automationssysteme/details/automationssystemtype/5573/)
+[Handbuch](https://www.samsongroup.com/document/e55730de.pdf) &nbsp;&nbsp;&nbsp;&nbsp; [Infos Samson](https://www.samsongroup.com/de/produkte-anwendungen/produkte/automationssysteme/details/automationssystemtype/5573/)
 
 
 Bestätigte Anbindungen:
