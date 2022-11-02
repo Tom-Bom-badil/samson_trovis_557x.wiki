@@ -63,9 +63,12 @@
     * AZDelivery FT232RL
     * Waveshare USB to RS232/485/TTL
 
-* ESP's
+* ESP
     * ESP-01
     * Wemos D1
+
+* SPS
+    * [S7 1200](https://www.mikrocontroller.net/topic/346223?page=1#4084755)
 
 ## [Modellspezifische Informationen](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Modellspezifische-Informationen)
 * 5571
