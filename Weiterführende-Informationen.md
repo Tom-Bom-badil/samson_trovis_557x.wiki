@@ -2,7 +2,7 @@
 
 **Ich bitte daher, die ganzen Vereinfachungen zu entschuldigen - sie dienen dem Gesamtverständnis. Sollte sich irgendwo trotzdem ein grober Schnitzer eingeschlichen haben, bitte kurz Bescheid geben - danke!**
 
-# Einleitung
+# Begriffe
 
 Bei der Anbindung der Trovis ist es wichtig, die verschiedenen Begrifflichkeiten zu kennen, mit denen hier hantiert wird. Im Folgenden daher die wichtigsten Begriffe kurz erklärt.
 
@@ -21,7 +21,7 @@ Wichtig ist, dass man die Trovis an den richtigen Pins der Buchse mit einem Adap
 
 _Anmerkung: Zwischen den verschiedenen Schnittstellen gibt es natürlich auch entsprechende Umsetzer, z.B. [sowas hier](https://www.amazon.de/dp/B08XLT21S6/ref=sspa_dk_detail_2)._
 
-# Schnittstelle II (im Computer)
+## Schnittstelle II (im Computer)
 
 Um die Trovis abzufragen, benötigt man einen Computer (PC, Raspi, virtuelle Maschine auf einem NAS etc). Die darauf laufende Software erhält ihre Daten von der Trovis, indem sie über eine 'physikalische' Schnittstelle des Computers kommuniziert (USB, Netzwerk - das, wo der Stecker reinkommt).
 
@@ -29,7 +29,7 @@ _ToDo Erklärung virtuelle Schnittstelle _
 
 Eine Ausnahme vom oben gesagten bilden ESP's (früher nannte man die Dinger schlicht 'Ein-Chip-Mikrorechner'). Die Firmware dieser Geräte (z.B. Tasmota, ESPEasy, Eigenbau-Firmware) hat häufig einen eingebauten Webserver, so man Daten auch über einen normalen Webbrowser abfragen kann. Hinzu kommt, dass die Firmware meist auch das direkte Senden von Daten aus dem ESP heraus unterstützt (z.B. über das verbreitete MQTT-Protokoll). ESP's verfügen über eine serielle TTL-Schnittstelle mit RxD und TxD, über die sie auch anfangs ihre Firmware erhalten ('flashen'). Daher können Sie direkt an die Trovis angeschlossen werden. Auf der anderen Seite haben sie meist auch WLAN mit an Bord - so können sie sehr einfach in das Netzwerk eingebunden werden.
 
-# Protokoll (Modbus RTU vs. TCP)
+## Protokoll (Modbus RTU vs. TCP)
 
 Ein Protokoll ist sozusagen die gemeinsame 'Sprache', in der sich zwei Geräte unterhalten. Wie bei der menschlichen Sprache sind dabei Wörter, Satzbau, Betonungen und Pausen festgelegt - sonst versteht man sich sehr wahrscheinlich nicht. Es gibt viele verschiedene Protokolle, die oft für bestimmte Schnittstellen/Verkabelungen optimiert sind - z.B. CAN-Bus (Autos), Profibus (Industrie-Automatisierung), KNX (Hausautomation), M-Bus (Wärmemengenzähler, auch auf der Trovis) usw usw.
 
@@ -59,7 +59,7 @@ Viele Adapter bringen heute bereits auf ihrer Netzwerkseite einen Modbus-TCP-Ser
 Für Interessierte - gute und tiefergehende Infos zu Modbus hier:<br/>
 https://www.fernhillsoftware.com/help/drivers/modbus/modbus-protocol.html<br/>
 
-# socat, mbusd (Linux), VCom (Windows)
+## socat, mbusd (Linux), VCom (Windows)
 
 _ToDo_
 
