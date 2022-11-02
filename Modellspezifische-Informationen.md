@@ -27,7 +27,7 @@ Verwirrend ist [diese Information](https://www.kt-elektronik.de/n1/pdf/KTUSB/EB_
 Bestätigte Anbindungen:
 - [5573-0001](https://github.com/Tom-Bom-badil/samson_trovis_557x/issues/3#issuecomment-1298450003) ([Waveshare USB TO RS232/485/TTL](https://www.waveshare.com/usb-to-rs232-485-ttl.htm), seitliche Buchse 1->RxD 7->GND 8->TxD)
 
-# 5573-0001
+# 5573-1
 Lorem ipsum ...
 
 # 5576
