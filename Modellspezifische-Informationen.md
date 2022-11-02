@@ -5,7 +5,7 @@ Die Einstiegsseite für die 557x-Serie ist [hier](https://www.samsongroup.com/de
 * programmierbare SPS mit 17 Universaleingängen, 12 Relaisausgängen und Modbus
 * wird in der aktuellen Samson Reglerübersicht nicht mehr gelistet
 * bisher liegen keine Erfahrungsberichte vor<br/>
-[Handbuch](https://www.samsongroup.com/document/e55710de.pdf) [Infos KT-Elektronik](https://www.kt-elektronik.de/akt/de-products-08.php)
+[Handbuch](https://www.samsongroup.com/document/e55710de.pdf) &nbsp;&nbsp;&nbsp;&nbsp; [Infos KT-Elektronik](https://www.kt-elektronik.de/akt/de-products-08.php)
 
 # 5573
 2 Heizkreise Rk1-Rk2, 1 WW-Kreis Rk4, 8 Sensoren, 0-10V, Modbus, KEIN Gerätebus, Zählerbus (M-Bus)
