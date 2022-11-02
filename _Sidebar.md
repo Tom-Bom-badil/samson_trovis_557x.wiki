@@ -50,6 +50,7 @@
 * Loxone
 * openHAB
 * KNX (Masifi Gateway)
+* SIMATIC S7
 
 ## [Funktionierende Adapter](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Funktionierende-Adapter)
 
