@@ -3,14 +3,11 @@
 
 # Wozu dieses Projekt?
 
-Ziel ist das Lesen und Visualisieren der Parameter und Betriebsdaten von Samson Trovis 557x Heizungsreglern über Netzwerk und USB. Die Software wird für eine Trovis 5576-0003 entwickelt, ist jedoch auch auf anderen Modellen mit Modbus-Schnittstelle lauffähig (z.B. 5571, 5573, 5578, 5579).
-
-> Nachtrag: Aufgrund vieler Rückfragen in verschiedenen Foren versuche ich nun auch, eine allgemeine Wissensbasis für die Regler aufzubauen.
+Ziel ist das Lesen und Visualisieren der Parameter und Betriebsdaten von Samson Trovis 557x Heizungsreglern über Netzwerk und USB. Die Software wird für eine Trovis 5576-0003 entwickelt, ist jedoch auch auf anderen Modellen mit Modbus-Schnittstelle lauffähig (z.B. 5571, 5573, 5578, 5579). Dieses Wiki soll weiterhin der Zusammenfassung von Informationen zu den verschiedenen Reglermodellen sowie ihrer Anbindungsmöglichkeiten dienen.
 
 ![Beispiel](https://user-images.githubusercontent.com/20954551/196255234-71de8463-4bf9-4b84-9c23-816d685632e4.png)
 
-
-> Aufgrund der vielen Rückfragen (siehe auch [hier](https://www.mikrocontroller.net/topic/346223)):
+> Aufgrund vieler Rückfragen:
 > Leider gibt es schlechte Nachrichten für alle Besitzer der weit verbreiteten 5575 bzw. des OEM Pewo PCR06 - dieses Modell hat _**keinen**_ Modbus und kann deshalb nicht 'angezapft' werden. Ein Umbau auf ein anderes Modell (wie bei mir) ist natürlich möglich, erfordert jedoch nicht nur einen Tausch des Reglers selbst, sondern auch des darunter befindlichen Sockels. Die Reglereinstellungen nach dem Umbau sind dieselben, also vorher Werte notieren!
 
 
