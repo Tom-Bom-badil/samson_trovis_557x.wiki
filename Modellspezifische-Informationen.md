@@ -13,11 +13,13 @@ Programmierbare SPS mit 17 Universaleingängen, 12 Relaisausgängen und Modbus.
 
 [Handbuch](https://www.samsongroup.com/document/e55730de.pdf) &nbsp;&nbsp;&nbsp;&nbsp; [Infos Samson](https://www.samsongroup.com/de/produkte-anwendungen/produkte/automationssysteme/details/automationssystemtype/5573/)
 
-Achtung - Beschaltung weicht von der hier im Wiki unter 'Kabel' gezeigten ab!
-
 Bestätigte Anbindungen:
+
+- [5573-0001](https://github.com/Tom-Bom-badil/samson_trovis_557x/issues/3#issuecomment-1298158510) (ESP, [Wemos D1 Mini](https://www.wemos.cc/en/latest/d1/d1_mini.html), seitlich, 3->TxD, 6->RxD, 7->GND, 2->+5V)
 - [5573-0001](https://github.com/Tom-Bom-badil/samson_trovis_557x/issues/3#issuecomment-1298450003) (USB, [Waveshare USB TO RS232/485/TTL](https://www.waveshare.com/usb-to-rs232-485-ttl.htm), seitliche Buchse 1->RxD 7->GND 8->TxD)
 - [5573-0001](https://github.com/Tom-Bom-badil/samson_trovis_557x/issues/3#issuecomment-1298498195) (LAN, [USRIOT USR-TCP232-T2](https://www.pusr.com/products/serial-to-ethernet-converter-modules-usr-tcp232-t2.html), seitlich, 1->TxD, 8->RxD, 7->GND, 2->+5V)
+
+Achtung - die 2. und 3. Beschaltung weicht von der hier im Wiki unter 'Kabel' gezeigten ab!
 
 # 5573-1
 2 Heizkreise Rk1-Rk2, 1 WW-Kreis Rk4, 8 Sensoren, 0-10V, Modbus, KEIN Gerätebus, Zählerbus (M-Bus)
