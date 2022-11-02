@@ -65,6 +65,15 @@ _ToDo_
 
 # Zusätzliche Sensoren anschließen
 
-_ToDo_
+Unbenutzte Sensoreingänge können mit zusätzlichen Sensoren bestückt werden. Versuche haben gezeigt, dass die Trovis auch die Messwerte der nicht aktivierten Sensoren vorhält.
+
+* Zuerst im Handbuch bei der eingestellten Hydraulik ("Anlage") prüfen, welche Fühler benutzt werden und demzufolge aktiviert sind (die Tabelle unter der Hydraulik weist auf die zugehörigen Parameter hin). Meist sind dies zumindest VF1 (Vorlauffühler), RüF1 (Rücklauffühler) und SF1 (Speicherfühler), ggf. aber auch mehr. [Hier](https://www.samsongroup.com/document/e55731de.pdf#page=98) ein Beispiel für Anlage 2.1 auf einer 5573-1 - in der Zeile AE sind die _möglichen_ Sensoreingänge aufgeführt; die Tabelle darunter listet die zugehörigen Einstellungen auf.
+* Anschließend unter CO5-F01...02 prüfen, welcher Sensortyp verbaut ist (Einstellungen mit dem Hanbuch vergleichen; meist PT100 (100Ω bei 0°C) oder PT1000 (1.000Ω bei 0°C). Es ist wichtig, dass die zusätzlich bestellten Sensoren exakt vom gleichen Typ sind.
+* Im Handbuch findet man auch einen Schaltplan der Trovis, der die Draufsicht auf den Sockel darstellt - [hier](https://www.samsongroup.com/document/e55731de.pdf#page=28) wieder ein Beispiel für die 5573-1. Auf der linken Seite finden sich die Sensoren, je nach Modell in 1 oder 2 Reihen. Auf der rechten Seite befinden sich die Schaltausgänge (Achtung, 230V!). Dazwischen befindet sich ein Trennsteg, um die Kabel für Klein- und Netzspannung zu trennen.
+* Um an den Sockel zu kommen, die Frontschrauben der Trovis lösen und diese nach vorn aus dem Sockel ziehen (der Regler ist nur gesteckt).
+* Der Anschluß eines Sensors erfolgt zwischen dem zugehörigen Pin links (siehe Schaltplan) und dem Massesteg in der Mitte.
+* Am Ende den Regler wieder aufstecken und befestigen; die Sensoren stehen sofort zur Verfügung, eine Umkonfiguration ist nicht notwendig.
+
+* **Notwendiger Sicherheitshinweis:** Der Einbau der Sensoren sollte durch eine Elektrofachkraft erfolgen. Vor den Arbeiten: Sicherung raus!
 
 ![Bild](https://user-images.githubusercontent.com/20954551/199360572-21fec8e3-ea48-4c64-bf19-49b7fb195d6d.jpg)
