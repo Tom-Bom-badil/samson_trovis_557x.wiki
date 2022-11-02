@@ -80,7 +80,7 @@
 * 5579
 
 ## [Weiterführende Informationen](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weiterf%C3%BChrende-Informationen)
-* Bgriffe
+* Begriffe
   * Schnittstelle I
   * Schnittstelle II
   * Modbus RTU vs TCP
