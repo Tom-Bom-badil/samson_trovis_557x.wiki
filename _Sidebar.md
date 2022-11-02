@@ -46,19 +46,16 @@
 ## [Funktionierende Adapter](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Funktionierende-Adapter)
 
 * LAN/WLAN
-    * USR-TCP232-T2
+  * USR-TCP232-T2
     * USR-K7
     * USR-DR301 (Hutschiene)
     * Elfin-EE10
-
 * USB
     * AZDelivery FT232RL
     * Waveshare USB to RS232/485/TTL
-
 * ESP
     * ESP-01
     * Wemos D1
-
 * SPS
     * [S7 1200](https://www.mikrocontroller.net/topic/346223?page=1#4084755)
 
