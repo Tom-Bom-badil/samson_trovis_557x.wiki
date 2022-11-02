@@ -16,15 +16,15 @@ Verwirrend ist [diese Information](https://www.kt-elektronik.de/n1/pdf/KTUSB/EB_
 # 5571
 * programmierbare SPS mit 17 Universaleingängen, 12 Relaisausgängen und Modbus
 * wird in der aktuellen Samson Reglerübersicht nicht mehr gelistet
-* bisher liegen keine Erfahrungsberichte vor
+* bisher liegen keine Erfahrungsberichte vor<br/>
 [Handbuch](https://www.samsongroup.com/document/e55710de.pdf) [Infos KT-Elektronik](https://www.kt-elektronik.de/akt/de-products-08.php)
 
 # 5573
-- 2 Heizkreise, 1 WW-Kreis, 8 Sensoren, 1x 0-10V, Modbus
+- 2 Heizkreise, 1 WW-Kreis, 8 Sensoren, 1x 0-10V, Modbus<br/>
 [Handbuch](https://www.samsongroup.com/document/e55730de.pdf)  [Infos Samson](https://www.samsongroup.com/de/produkte-anwendungen/produkte/automationssysteme/details/automationssystemtype/5573/)
-
+<br/>
 Bestätigte Anbindungen:
-[5573-0001](https://github.com/Tom-Bom-badil/samson_trovis_557x/issues/3#issuecomment-1298450003) (FW 2.61, über USB / [Waveshare USB TO RS232/485/TTL](https://www.waveshare.com/usb-to-rs232-485-ttl.htm), seitliche Buchse 1->RxD 7->GND 8->TxD)
+- [5573-0001](https://github.com/Tom-Bom-badil/samson_trovis_557x/issues/3#issuecomment-1298450003) ([Waveshare USB TO RS232/485/TTL](https://www.waveshare.com/usb-to-rs232-485-ttl.htm), seitliche Buchse 1->RxD 7->GND 8->TxD)
 
 # 5573-0001
 Lorem ipsum ...
