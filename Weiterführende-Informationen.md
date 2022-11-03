@@ -38,16 +38,20 @@ Die Schnittstelle wird über einen Gerätetreiber in das Betriebssystem eingebun
 
 ## Schnittstelle III (virtuelle Schnittstelle)
 
-Nicht immer kann oder soll direkt über eine echte physikalische Schnittstelle kommuniziert werden. Heutige Computer verfügen z.B. nur noch selten über eine echte serielle Schnittstelle COM1: oder COM2:.
+Nicht immer kann oder soll direkt über eine echte 'physikalische Schnittstelle' kommuniziert werden. Heutige Computer verfügen z.B. nur noch selten über eine echte serielle Schnittstelle COM1: oder COM2:.
 
-Es gibt aber Software, die das typische Verhalten einer solchen Schnittstelle gegenüber dem Betriebssystem simuliert - also Anfragen dafür entgegennimmt, um dann die Kommunikation an eine andere Stelle umzuleiten (z.B. in das Netzwerk auf eine bestimmte IP).
+Es gibt aber Software, die das typische Verhalten einer solchen Schnittstelle gegenüber dem Betriebssystem simuliert - also Anfragen dafür entgegennimmt, um dann die Kommunikation an eine andere Stelle umzuleiten (z.B. in das Netzwerk auf eine bestimmte IP). Somit muss man Software, die explizit seriell kommunizieren muss, nicht extra umschreiben. Das Ergebnis nennt man dann eine 'virtuelle Schnittstelle'.
 
 Im Zusammenhang mit den verlinkten Trovis-Projekten kommt dabei folgende Software zur Anwendung:
 
 ### socat (Linux)
-todo
+socat ist eine komplexere Implementierung des 1995 erschienenen netcat-Befehls. Es verbindet zwei Endpunkte mit Datenströmen und kann die Kommunikation sogar zusätzlich abzweigen (z.B. um sie parallel zu beobachten - so ähnlich, wie auch Netzwerk-Sniffer wie Wireshark arbeiten). Obwohl socat eigentlich für die Kommandozeile gedacht ist, lässt es sich als Dienst im Hintergrund permanent machen ('daemon').
+
+Im [smarthomeNG-Projekt](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-3:-Virtuelle-Schnittstelle-einrichten#f%C3%BCr-lan-wifi-adapter) wird gezeigt, wie man mit socat eine virtuelle Schnittstelle /dev/trovis erstellt, über die ein Modbus-Server oder -Client dann kommunizieren kann. /dev/trovis ist dabei aus Sicht der Anwendung eine serielle Schnittstelle - in Wirklichkeit wird ber jegliche Kommunikation darüber an eine Netzwerk-IP weitergeleitet.
 
 ### mbusd (Linux)
+
+
 todo
 [Installation](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/mbusd-Installation)
 
