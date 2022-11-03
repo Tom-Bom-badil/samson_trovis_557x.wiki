@@ -4,6 +4,8 @@ Für USB-Adapter sind keine gesonderten Einstellungen notwendig; diese sollten '
 
 # LAN/WiFi-Adapter
 
+> Hinweis: Eine Liste der bereits getesteten Adapter findet sich [hier](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Funktionierende-Adapter). Die Screenshots verstehen sich als Beispiel von einem Adapter der Forma USRIOT (USR TCP-232-T2) - auf Adaptern anderer Hersteller können die Konfigurationsseiten natürlich anders aussehen, das Grundprinzip bleibt aber gleich.
+
 Damit der Adapter im Netzwerk ansprechbar ist, muss sich seine IP-Adresse im gleichen Bereich wie alle anderen Geräte befinden. Leider scheinen die meisten Hersteller ihre Adapter auf etwas 'exotische' feste IP-Adressen einzustellen, und die Option 'DHCP' scheint meist deaktiviert zu sein.
 
 Dies bedeutet, dass man sich einmalig mit dem Adapter verbinden muss, um ihn in den richtigen Adreßbereich zu schieben bzw. DHCP zu aktivieren. Ich empfehle grundsätzlich die Vergabe einer passenden festen IP, da der Einsatz von DHCP mit wechselnden IP-Adressen jedes Mal auch eine Anpassung der Schnittstelle mit sich bringt (siehe nächster Schritt).
@@ -35,5 +37,3 @@ Im Folgenden nun einige Screenshots, wie die Einrichtung bei USR / Waveshare-Ada
 
 6. Neustart durchführen (Achtung - Modul bootet dann mit der neuen IP-Adresse!)
 ![6_restart](https://user-images.githubusercontent.com/20954551/62520517-11506a80-b82e-11e9-9e1d-99b48500cb79.png)
-
-Diese Screenshots sind natürlich nur Beispiele - auf Adaptern anderer Hersteller können die Konfigurationsseiten natürlich anders aussehen, das Grundprinzip bleibt aber gleich.
