@@ -80,7 +80,7 @@ VCom sucht nach verfügbaren USRIOT Apdatern im Netzwerk und erstellt für diese
 
 Das Verfahren samt Downloadlink ist bereits [weiter vorn](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-3:-Virtuelle-Schnittstelle-einrichten#f%C3%BCr-lan-wifi-adapter) hier im Wiki beschrieben.
 
-In diesem Beispielbild werden meine beiden Adapter für die Trovis (RS323TTL) und meine Helios KWL (RS485 - anderes Projekt) gezeigt:
+In diesem Screenshot werden die beiden Adapter für die Trovis und meine Helios KWL (anderes Projekt) im Netzwerk gefunden:
 
 ![](https://user-images.githubusercontent.com/20954551/62521374-d51e0980-b82f-11e9-9d68-c54a58225f40.png)
 
