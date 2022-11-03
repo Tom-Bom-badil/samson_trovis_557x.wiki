@@ -58,7 +58,8 @@ mbusd verbindet sich auf der einen Seite permanent mit dem Modbus RTU-Gerät. Au
 
 Der Clou: Man kann mbusd an einen bestimmten Netzwerkport binden. Beliebige Geräte können dann aus dem Netzwerk (also auch aus dem WLAN) über diesen Port auf mbusd and somit auf per RTU verbundene Trovis zugreifen. Dies ist daher der Weg, den man nutzt, um per Handy-App (55-Mobile, 55Pro - beide sprechen nur Modbus-TCP) auf die Trovis zuzugreifen.
 
-Es wird dann sozusagen 'über Bande' an die Trovis gespielt:
+Es wird dann sozusagen 'über Bande' an die Trovis gespielt: 
+
 Handy-App mit Modbus/TCP --> WLAN --> IP:Port Rechner mit mbusd --> mbusd wandelt in RTU um --> LAN --> RS232-Adapter --> Trovis
 Trovis (RTU) --> RS232 Adapter --> IP:Port, mbusd wandelt in Modbus TCP um --> WLAN --> Handy-App
 
