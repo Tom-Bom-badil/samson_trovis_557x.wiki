@@ -22,7 +22,7 @@ Wichtig ist, dass man die Trovis an den richtigen Pins der Buchse mit einem Adap
 
 In den meisten hier aufgeführten Projekten wird ein UART (RS232-TTL) Adapter für die Anbindung der Trovis verwendet, der mit den RS232-Pins an der seitlichen Buchse verbunden wird. Obwohl es sich auf manchen Reglern um 232-C zu handeln scheint, reichen offensichtlich auch TTL-Spannungen für die Kommunikation. Viele Dokumente von Samson und KT-Elektronik machen hierzu widersprüchliche Angaben, z.B. [hier auf S. 8](https://www.kt-elektronik.de/n1/pdf/DataMod11/EB_11991_DataMod11_DE004.pdf#page=8) oder [hier im Bild](https://www.kt-elektronik.de/n1/pdf/ModBus-TCP-Gateway/TB_11993_Modbus-TCP-Gateway_DE013.pdf) (zwei Dokumente von vielen, die ich für das Projekt gewälzt habe). Die Praxis zeigt jedenfalls, dass diese Konstellation funktioniert.
 
-Bei seriellen Schnittstellen wie RS232 kommt hinzu, dass sie in verschiedenen Betriebsmodi gefahren werden können. Diese müssen auf beiden Seiten übereinstimmen - z.B. 19.600 8N1 (19600 bit/s, 8 bit, keine Parität, 1 Stopbit). Daher bei der Konfiguration des Adapters auf diese Werte achten - die Trovis macht immer 8N1, wahlweise mit 9.600 oder 19.200 baud (einstellbar am Regler unter PA6).
+> Bei seriellen Schnittstellen wie RS232 kommt hinzu, dass sie in verschiedenen Betriebsmodi gefahren werden können. Diese müssen auf beiden Seiten übereinstimmen - z.B. 19.600 8N1 (19600 bit/s, 8 bit, keine Parität, 1 Stopbit). Daher bei der Konfiguration des Adapters auf diese Werte achten - die Trovis macht immer 8N1, wahlweise mit 9.600 oder 19.200 baud (einstellbar am Regler unter PA6).
 
 _Anmerkung 1: Zwischen den verschiedenen Schnittstellen gibt es natürlich auch entsprechende Umsetzer, z.B. [sowas hier](https://www.amazon.de/dp/B08XLT21S6/ref=sspa_dk_detail_2)._
 _Anmerkung 2: [Hier](https://ipc2u.de/artikel/wissenswertes/die-hauptunterschiede-zwischen-rs-232-rs-422-und-rs-485/) weiterführende Erklärungen, falls gewünscht. Gleichzeitig Bildquelle für oben._
@@ -37,10 +37,10 @@ Die Schnittstelle wird über einen Gerätetreiber in das Betriebssystem eingebun
 
 Schnittstellen haben üblicherweise einen eindeutigen Namen (COM1 oder COM2 unter Windows, /dev/ttyUSB1 oder /dev/ttyserial1 unter Linux etc). Über diesen Namen werden sie von den Anwendungsprogrammen wie z.B. der Heimautomation angesprochen.
 
-Bei seriellen Schnittstellen wie RS232 kommt noch hinzu, dass sie in verschiedenen Betriebsmodi gefahren werden können. Diese müssen auf beiden Seiten übereinstimmen - z.B. 19.600 8N1 (19600 bit/s, 8 bit, keine Parität, 1 Stopbit). Daher bei der Konfiguration der Software auf diese Werte achten - die Trovis kann 9.600 und 19.200 baud mit 8N1.
-
-
+---
+(verschieben)
 Eine Ausnahme vom oben gesagten bilden ESP's (früher nannte man die Dinger schlicht 'Ein-Chip-Mikrorechner'). Die Firmware dieser Geräte (z.B. Tasmota, ESPEasy, Eigenbau-Firmware) hat häufig einen eingebauten Webserver, so man Daten auch über einen normalen Webbrowser abfragen kann. Hinzu kommt, dass die Firmware meist auch das direkte Senden von Daten aus dem ESP heraus unterstützt (z.B. über das verbreitete MQTT-Protokoll). ESP's verfügen über eine serielle TTL-Schnittstelle mit RxD und TxD, über die sie auch anfangs ihre Firmware erhalten ('flashen'). Daher können Sie direkt an die Trovis angeschlossen werden. Auf der anderen Seite haben sie meist auch WLAN mit an Bord - so können sie sehr einfach in das Netzwerk eingebunden werden.
+---
 
 ## Protokoll (Modbus RTU vs. TCP)
 
