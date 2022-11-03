@@ -235,7 +235,7 @@ Unbenutzte Sensoreingänge können mit zusätzlichen Sensoren bestückt werden. 
 ### Liste der Register/Coils
 Eine Liste der bekannten Register und Coils ist im [Templates-Verzeichnis](https://github.com/Tom-Bom-badil/samson_trovis_557x/tree/master/templates) zu finden (Basis: 5576-0003). Diese Liste wird von Zeit zu Zeit ergänzt und erweitert. Der Benutzer @ClearEyetemAA55 hat weiterhin eine Excel-Tabelle für die Einstellungen der Trovis zur Verfügung gestellt (im [Tools-Verzeichnis](https://github.com/Tom-Bom-badil/samson_trovis_557x/tree/master/tools) zu finden - danke!!!).
 
-> Hinweis: Je nach Anbindung und verwendeter Bibliothek sind die in der Liste genannten Registernummern gültig, oder es gilt: Nummer +40.001. Die Gerätekennung ist also entweder unter Nummer '0' oder '40.001' verfügbar, die Anlage unter '1' oder '40.002 usw. Ich beabsichtige, in der nächsten Revision des Dokuments beide Registernummern in der Liste zu nennen.
+> Hinweis: Je nach Anbindung und verwendeter Bibliothek sind die in der Liste genannten Registernummern gültig, oder es gilt: Nummer +40.001. Die Gerätekennung ist also entweder unter Nummer '0' _oder_ '40.001' verfügbar, die Anlage unter '1' _oder_ '40.002' usw. Ich beabsichtige, in der nächsten Revision des Dokuments beide Registernummern in der Liste zu nennen.
 
 ### Register-/Coil Sniffer
 Ganz am Anfang des Projektes, als noch unklar war, wo die Reise hingeht, habe ich zwei kleine Programme geschrieben, die per "Try&Error" alle Speicherplätze des Trovis ausprobieren (sogenannte 'Sniffer'). Die ansprechbaren Register und Coils werden am Ende ausgegeben.
