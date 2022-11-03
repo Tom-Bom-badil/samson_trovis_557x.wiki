@@ -239,9 +239,9 @@ Ganz am Anfang des Projektes, als noch unklar war, wo die Reise hingeht, habe ic
 
 Diese in Python geschriebenen Programme sind [hier](https://github.com/Tom-Bom-badil/samson_trovis_557x/tree/master/tools) im Projekt zu finden und können verwendet werden, um die in einem bestimmten Modell adressierbaren Speicherplätze herauszufinden.
 
-Achtung - manche Speicherplätze liefern nur dann sinnvolle Werte zurück, wenn das System auch aktiv ist. So liefert z.B. VL Soll für HK1 den Wert 32767 (=3.267,7°C), wenn die Trovis im Sommermodus ist. Andere Speicherplätze scheinen bei abgeschalteten Funktionen gar nicht zur Verfügung zu stehen.
+Achtung - manche Speicherplätze liefern nur dann sinnvolle Werte zurück, wenn das System auch aktiv ist. So liefert z.B. VL Soll für HK1 den Wert 32767 (=3.267,7°C), wenn die Trovis im Sommermodus ist. Andere Speicherplätze scheinen bei abgeschalteten Funktionen gar nicht mehr zur Verfügung zu stehen und liefern beim Auslesen einen Fehler.
 
---> ToDo: Weiter beobachten
+--> ToDo: Weiter beobachten/beschreiben
 
 ### Schreiben von Registern/Coils
 
