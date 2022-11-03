@@ -25,13 +25,13 @@
 * [Linux / Bordmittel](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-5:-Erster-Test-von-Kabel-und-Adapter#linux-mit-bordmitteln)
 
 ## [Schritt 6 - Smarthome](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-6:-Smarthome-Anbindung)
-* [smarthomeNG](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-6:-Smarthome-Anbindung#smarthomeng)<br/>
-  **[Grundeinrichtung](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-6:-Smarthome-Anbindung#kopieren-des-plugins)<br/>
-  ** [Plugin kopieren](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-6:-Smarthome-Anbindung#kopieren-des-plugins)<br/>
-  ** [Python-Module](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-6:-Smarthome-Anbindung#installation-von-notwendigen-python-modulen)<br/>
-  ** [Konfiguration](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-6:-Smarthome-Anbindung#konfiguration-des-plugins)<br/>
-  ** [Zusätzliche Items](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-6:-Smarthome-Anbindung#items-register-coils-hinzuf%C3%BCgen-oder-entfernen)<br/>
-  ** [Neustart](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-6:-Smarthome-Anbindung#neustart)
+  * [smarthomeNG](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-6:-Smarthome-Anbindung#smarthomeng)<br/>
+    **[Grundeinrichtung](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-6:-Smarthome-Anbindung#kopieren-des-plugins)<br/>
+    ** [Plugin kopieren](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-6:-Smarthome-Anbindung#kopieren-des-plugins)<br/>
+    ** [Python-Module](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-6:-Smarthome-Anbindung#installation-von-notwendigen-python-modulen)<br/>
+    ** [Konfiguration](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-6:-Smarthome-Anbindung#konfiguration-des-plugins)<br/>
+    ** [Zusätzliche Items](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-6:-Smarthome-Anbindung#items-register-coils-hinzuf%C3%BCgen-oder-entfernen)<br/>
+    ** [Neustart](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-6:-Smarthome-Anbindung#neustart)
 * smartVISU
 
 
