@@ -36,6 +36,19 @@ Die Schnittstelle wird über einen Gerätetreiber in das Betriebssystem eingebun
 
 > Wichtig: Schnittstellen haben üblicherweise einen eindeutigen Namen (COM1 oder COM2 unter Windows, /dev/ttyUSB1 oder /dev/ttyserial1 unter Linux etc). Über diesen Namen werden sie von den Anwendungsprogrammen wie z.B. der Heimautomation angesprochen. Deshalb ist es wichtig, bei Verwendung von USB oder direkter serieller Kommunikation die Software auf die richtige Schnittstelle einzustellen.
 
+## Schnittstelle III (virtuelle Schnittstelle)
+
+_ToDo Erklärung virtuelle Schnittstelle _
+
+### socat (Linux)
+
+### mbusd (Linux)
+[Installation](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/mbusd-Installation)
+
+
+### VCom (Windows)
+ToDo
+
 ## Protokoll (Modbus RTU vs. TCP)
 
 Ein Protokoll ist sozusagen die gemeinsame 'Sprache', in der sich zwei Geräte unterhalten. Wie bei der menschlichen Sprache sind dabei Wörter, Satzbau, Betonungen und Pausen festgelegt - sonst versteht man sich sehr wahrscheinlich nicht. Es gibt viele verschiedene Protokolle, die oft für bestimmte Schnittstellen/Verkabelungen optimiert sind - z.B. CAN-Bus (Autos), Profibus (Industrie-Automatisierung), KNX (Hausautomation), M-Bus (Wärmemengenzähler, auch auf der Trovis) usw usw.
@@ -65,20 +78,7 @@ Viele Adapter bringen heute bereits auf ihrer Netzwerkseite einen Modbus-TCP-Ser
 
 > Wichtig: Modbus-Geräte werden über eindeutige Adressen angesprochen - z.B. bekommt die Abfragesoftware auf dem PC die Adresse 1, während die Trovis die Adresse 3 hat.<br/><br/>Die höchste verwendbare Adresse an der Trovis ist theoretisch die 255. Diese hat sie auch erstmal nach einem Neustart, bis die tatsächliche Adresse eingestellt wird. In der Praxis funktionieren keine Adressen >247 im Dauerbetrieb (so wird z.B. 255 als sogenannte 'Broadcast'-Adresse verwendet, auf die alle Geräte hören). Deshalb läuft meine Trovis mit der Stationsadresse 247, einstellbar über PA6.
 
-_Für Interessierte - gute und tiefergehende Infos zu Modbus [hier](https://www.fernhillsoftware.com/help/drivers/modbus/modbus-protocol.html)_
-
-## Virtuelle Schnittstellen
-
-_ToDo Erklärung virtuelle Schnittstelle _
-
-### socat (Linux)
-
-### mbusd (Linux)
-[Installation](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/mbusd-Installation)
-
-
-### VCom (Windows)
-ToDo
+_Für Interessierte - gute und tiefergehende Infos zu Modbus [hier](https://www.fernhillsoftware.com/help/drivers/modbus/modbus-protocol.html)._
 
 # Software
 
