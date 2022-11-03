@@ -76,8 +76,9 @@ Mittlerweile bietet Samson auch öffentlich Firmware-Updates an. Dazu auf die Se
 
 
 # Apps
-
-
+_--> ToDo_
+55Home (Nur Android)    https://play.google.com/store/apps/details?id=de.kt_elektronik.home
+55Pro (iOS, Android) https://apps.apple.com/de/app/55mobile/id943003351, https://play.google.com/store/apps/details?id=kt.ffMobile, 
 
 # Zusätzliche Sensoren anschließen
 
