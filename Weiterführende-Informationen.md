@@ -246,7 +246,7 @@ Achtung - manche Speicherplätze liefern nur dann sinnvolle Werte zurück, wenn 
 
 ### Schreiben von Registern/Coils
 
-Um die Trovis nicht nur auslesen, sondern auch beschreiben zu können, ist vorher die Schlüsselzahl (letzte Handbuchseite; meist 1732) in das Register 144 zu schreiben (Modem-Schreibfreigabe).
+Um die Trovis nicht nur auslesen, sondern auch beschreiben zu können, ist vorher die Schlüsselzahl (letzte Handbuchseite; meist 1732) in das Register 144 zu schreiben (Modem-Schreibfreigabe). Dadurch wird der Regler in den Zustand "GLT" (GebäudeLeitTechnik) versetzt.
 
 # Troubleshooting
 
