@@ -11,7 +11,6 @@ Bei der Anbindung der Trovis ist es wichtig, die verschiedenen Begrifflichkeiten
 Über die Jahre hat sich eine Vielzahl von Computerschnittstellen etabliert. Im Zusammenhang mit Trovis-Reglern fallen in diesem Zusammenhang meist folgende Namen: RS232 (=RS232-C), RS485, RS232-TTL (=UART).
 
 ![](https://ipc2u.de/upload/medialibrary/bcc/bcc0cb687682ffa1a56e43a9fb695367.jpg)
-
 Schnittstellen unterscheiden sich hinsichtlich der verwendeten Kabel und Signale (z.B. Spannungspegel). Die folgende Übersicht soll das kurz verdeutlichen:
 
 * RS232-C aus den 1960ern - bidirektional; mindestens 3, früher 9..25 Adern, Signalpegel +/- 15V, Kabellänge bis 15m,
