@@ -49,7 +49,7 @@ socat ist eine komplexere Implementierung des 1995 erschienenen netcat-Befehls u
 
 Im [smarthomeNG-Projekt](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-3:-Virtuelle-Schnittstelle-einrichten#f%C3%BCr-lan-wifi-adapter) wird gezeigt, wie man mit socat eine virtuelle Schnittstelle /dev/trovis erstellt, über die ein Modbus-Server oder -Client dann kommunizieren kann. /dev/trovis ist dabei aus Sicht der Anwendung eine serielle Schnittstelle - in Wirklichkeit wird aber jegliche Kommunikation darüber an eine Netzwerk-IP weitergeleitet, und jegliche von dort eingehende Kommunikation geht über die simulierte 'serielle Schnittstelle' zurück an die Anwendung.
 
-Was dort konkret kommuniziert wird (z.B. Daten gemäß Modbus-Protokoll, siehe unten) ist socat aber egal - es kennt nur seine Endpunkte und die Datenströme dazwischen. Möchte man also Modbus-Geräte darüber anbinden, muss man das Protokoll selbst bzw. mit Hilfe einer Bibliothek (z.B. pymodbus) selbst implementieren.
+Was dort konkret kommuniziert wird (z.B. Daten gemäß Modbus-Protokoll, siehe unten) ist socat aber egal - es kennt nur seine Endpunkte und stellt die Datenströme dazwischen sicher. Möchte man also Modbus-Geräte darüber anbinden, muss man das Protokoll selbst bzw. mit Hilfe einer Bibliothek (z.B. pymodbus) selbst implementieren.
 
 ### mbusd (Linux)
 Im Gegensatz zu socat ist mbusd ein echter 
