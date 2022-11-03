@@ -54,7 +54,7 @@ Was dort konkret kommuniziert wird (z.B. Daten gemäß Modbus-Protokoll, siehe u
 ### mbusd (Linux)
 Im Gegensatz zu socat ist mbusd ein echtes 'Modbus Gateway TCP/RTU' (siehe unten). Es ist ein Projekt von Victor Antonovich (3cky) und [auf Github im Quellcode verfügbar](https://github.com/3cky/mbusd).
 
-mbusd verbindet sich auf der einen Seite permanent mit dem Modbus RTU-Gerät. Auf der anderen Seite kann es dann beliebig über Modbus-TCP angesprochen werden und übernimmt die Übersetzung TCP/RTU. Hierfür kann im System eine dauerhafte virtuelle Schnittstelle (z.B. /dev/trovis-mbus) dauerhaft hinterlegt werden.
+mbusd verbindet sich auf der einen Seite permanent mit dem Modbus RTU-Gerät. Auf der anderen Seite kann es dann beliebig über Modbus-TCP angesprochen werden und übernimmt die Übersetzung TCP/RTU. Hierfür kann im System eine dauerhafte virtuelle Schnittstelle (z.B. /dev/trovis-mbusd) dauerhaft hinterlegt werden.
 
 Der Clou: Man kann mbusd an einen bestimmten Netzwerkport binden. Beliebige Geräte können dann aus dem Netzwerk (also auch aus dem WLAN) über diesen Port auf mbusd and somit auf per RTU verbundene Trovis zugreifen. Dies ist daher der Weg, den man nutzt, um per Handy-App (55-Mobile, 55Pro - beide sprechen nur Modbus-TCP) auf die Trovis zuzugreifen.
 
