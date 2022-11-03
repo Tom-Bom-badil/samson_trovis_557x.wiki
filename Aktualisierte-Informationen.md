@@ -62,27 +62,6 @@ Bootmanager zum Afuspielen neuer Firmware (https://www.kt-elektronik.de/n1/softw
 
 ---
 
---> Problembehebung simultaner Zugriff einarbeiten   #ToDo
-
-Einige Nutzer berichten über seltsames Verhalten, wenn sie per Handy-App und mbusd auf den Regler zugreifen. Dies kann ich mittlerweile im Netzwerk reproduzieren (USB-Zugriff kann ich mangels Adapter leider nicht mehr testen).
-
-Sofern mbusd auf die Trovis über dieselbe Schnittstelle zugreifen soll, die bereits ein anderer Dienst verwendet (bei mir: Zugriff über `/dev/trovis` durch mein smarthomeNG-Plugin), scheint es zu Problemen zu kommen. Die Kommunikation wird teilweise über Stunden blockiert, wie diese reproduzierbaren Plots zeigen:
-
-![fehler_mbusd](https://user-images.githubusercontent.com/20954551/197390154-dc95f0cf-abfe-488f-ac41-2aa7623be0fa.png)
-
-Beide Plots zeigen die Erwärmungen des WW-Speichers und müssten eigentlich vom Verlauf her gleich sein. Im rechten Plot bekommt das Plugin aber zwischen 4:15 und 6:00 statt alle 60s insgesamt nur 4x (!) Daten, was zu langen Linien zwischen Datenpunkten führt.
-
-Das Plugin liest den Regler schon seit Jahren stabil und zuverlässig im Minutentakt über `/dev/trovis` aus. Sobald zusätzlich der mbusd-Dienst gestartet wird und ebenfalls `/dev/trovis` verwendet, gehen die Probleme los. Sobald der mbusd-Dienst gestoppt wird, kann das Plugin wieder alle 60s Daten lesen.
-
-Ob es tatsächlich an mbusd liegt oder am verwendeten RS232-Adapter, kann ich momentan noch nicht sagen. Es könnte durchaus der Adapter sein, denn zwei völlig verschiedene Modbus-Master greifen darauf mit gleicher Absender-IP und gleichem Port zu, und der Adapter kann diese eventuell nicht auseinander halten.
-
---> Lösung #Beschreibung    #ToDo
-
-- /dev #1 zusätzliche IP
-- /dev #2 zusätzliche socat-Schnittstelle
-
-
----
 
 **mbusd Installation**
 
