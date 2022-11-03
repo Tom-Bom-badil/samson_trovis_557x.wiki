@@ -45,7 +45,7 @@ Es gibt aber Software, die das typische Verhalten einer solchen Schnittstelle ge
 Im Zusammenhang mit den verlinkten Trovis-Projekten kommt dabei folgende Software zur Anwendung:
 
 ### socat (Linux)
-<small>(danke an [@sancho679](https://knx-user-forum.de/forum/supportforen/smarthome-py/1390281-trovis-557x-heizungsregler-plugin?p=1653152#post1653152))</small>
+(danke an [@sancho679](https://knx-user-forum.de/forum/supportforen/smarthome-py/1390281-trovis-557x-heizungsregler-plugin?p=1653152#post1653152))
 
 socat ist eine komplexere Implementierung des 1995 erschienenen netcat-Befehls und gehört bei vielen UNIX-/Linux-Systemen quasi zur 'Grundausstattung'. Es verbindet zwei Endpunkte mit Datenströmen und kann die Kommunikation sogar zusätzlich abzweigen (z.B. um sie parallel zu beobachten - so ähnlich, wie auch Netzwerk-Sniffer wie Wireshark arbeiten). Obwohl socat eigentlich für die Kommandozeile gedacht ist, lässt es sich als Dienst im Hintergrund permanent machen ('daemon').
 
