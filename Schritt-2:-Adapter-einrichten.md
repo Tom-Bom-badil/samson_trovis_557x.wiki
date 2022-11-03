@@ -20,20 +20,20 @@ _Tip: Konfiguriere das WiFi Deines Smartphones kurzzeitig auf 'fixed IP' mit ein
 
 Im Folgenden nun einige Screenshots, wie die Einrichtung bei USR / Waveshare-Adaptern erfolgt:
 
-1. Übersichtsseite
+1. Übersichtsseite<br/>
 ![1_uebersicht](https://user-images.githubusercontent.com/20954551/62520362-b7e83b80-b82d-11e9-9e99-c637ca0f23aa.png)
 
-2. Netzwerkeinstellungen
+2. Netzwerkeinstellungen<br/>
 ![2_netzwerk](https://user-images.githubusercontent.com/20954551/62520390-ca627500-b82d-11e9-8905-ecff3e9ecc23.png)
 
-3. Serielle Schnittstelle
+3. Serielle Schnittstelle<br/>
 ![3_schnittstelle](https://user-images.githubusercontent.com/20954551/62520422-da7a5480-b82d-11e9-92e7-ce2cb2c6b72e.png)
 
-4. Diverse Einstellungen (1)
+4. Diverse Einstellungen (1)<br/>
 ![4_diverses](https://user-images.githubusercontent.com/20954551/62520442-e403bc80-b82d-11e9-9130-23352a62f44c.png)
 
-5. Diverse Einstellungen (2)
+5. Diverse Einstellungen (2)<br/>
 ![5_diverses2](https://user-images.githubusercontent.com/20954551/62520478-f847b980-b82d-11e9-9ab1-6db7294ed44a.png)
 
-6. Neustart durchführen (Achtung - Modul bootet dann mit der neuen IP-Adresse!)
+6. Neustart durchführen (Achtung - Modul bootet dann mit der neuen IP-Adresse!)<br/>
 ![6_restart](https://user-images.githubusercontent.com/20954551/62520517-11506a80-b82e-11e9-9e1d-99b48500cb79.png)
