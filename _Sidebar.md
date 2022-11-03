@@ -25,12 +25,13 @@
 * [Linux / Bordmittel](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-5:-Erster-Test-von-Kabel-und-Adapter#linux-mit-bordmitteln)
 
 ## [Schritt 6 - Smarthome-Anbindung](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-6:-Smarthome-Anbindung)
-* [Grundeinrichtung](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-6:-smartHomeNG-Plugin-einrichten#grundeinrichtung-von-smarthomeng)
-* [Plugin kopieren](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-6:-smartHomeNG-Plugin-einrichten#kopieren-des-plugins)
-* [Module installieren](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-6:-smartHomeNG-Plugin-einrichten#installation-der-ben%C3%B6tigten-module)
-* [Konfiguration](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-6:-smartHomeNG-Plugin-einrichten#konfiguration-des-plugins)
-* [Items definieren](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-6:-smartHomeNG-Plugin-einrichten#items-hinzuf%C3%BCgen-oder-entfernen)
-* [Neustart](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-6:-smartHomeNG-Plugin-einrichten#neustart)
+* [smarthomeNG)
+** [Grundeinrichtung](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-6:-Smarthome-Anbindung#kopieren-des-plugins)
+** [Plugin kopieren](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-6:-Smarthome-Anbindung#kopieren-des-plugins)
+** [Python-Module](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-6:-Smarthome-Anbindung#installation-von-notwendigen-python-modulen)
+** [Konfiguration](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-6:-Smarthome-Anbindung#konfiguration-des-plugins)
+** [Zusätzliche Items](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-6:-Smarthome-Anbindung#items-register-coils-hinzuf%C3%BCgen-oder-entfernen)
+** [Neustart](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-6:-Smarthome-Anbindung#neustart)
 
 <br/>
 <br/>
