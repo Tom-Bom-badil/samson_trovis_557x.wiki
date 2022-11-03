@@ -234,6 +234,8 @@ Unbenutzte Sensoreingänge können mit zusätzlichen Sensoren bestückt werden. 
 
 ### Liste der Register/Coils
 
+### Register-/Coil Sniffer
+
 ### Schreiben von Registern/Coils
 
 # Troubleshooting
