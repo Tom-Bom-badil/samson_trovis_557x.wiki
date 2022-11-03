@@ -63,15 +63,21 @@ https://www.fernhillsoftware.com/help/drivers/modbus/modbus-protocol.html<br/>
 
 _ToDo_
 
-# Geräte-Updates
-Mittlerweile bietet Samson auch öffentlich Firmware-Updates an. Dazu auf die Seite des [Reglers](https://www.samsongroup.com/de/produkte-anwendungen/produkte/automationssysteme) gehen - unter 'Downloads' findet sich sowohl das Update-Tool als auch die aktuelle Firmware. Die Einstellungen im Update-Tool entsprechen denen in TrovisView.
-
 # TrovisView
 Die Standardsoftware von Samson findet man [hier](https://www.samsongroup.com/de/service-support/downloads/trovis-view/). **Achtung** - nicht gleich den ersten Link anklicken, sondern nach unten zu "Regler und Automationssysteme" scrollen und den Tab "Trovis 5500" auswählen.
 
 Die Mindestanforderungen für TrovisView sowie die unterstützten Adapter stehen [hier](https://www.samsongroup.com/document/t66610de.pdf). Der Hersteller der Adapter verkauft nach telefonischer Auskunft nicht an Privatpersonen - daher ist der Weg über die serielle Schnittstelle für 'Privatiers' der einzige, um den Regler per TrovisView sowie mit anderer Software auszulesen.
 
 Verwirrend ist [diese Information](https://www.kt-elektronik.de/n1/pdf/KTUSB/EB_11995_USB-CO3_DE007.pdf#page=4) (Seite 4) - offensichtlich ist es doch möglich, die 5575 mit Updates zu versehen und die Werte des Reglers über TrovisView auszulesen. Nur eben nicht über Modbus - es scheint der Gerätebus hierfür verwendet zu werden.
+
+# Geräte-Updates
+Mittlerweile bietet Samson auch öffentlich Firmware-Updates an. Dazu auf die Seite des [Reglers](https://www.samsongroup.com/de/produkte-anwendungen/produkte/automationssysteme) gehen - unter 'Downloads' findet sich sowohl das Update-Tool als auch die aktuelle Firmware. Die Einstellungen im Update-Tool entsprechen denen in TrovisView.
+
+
+
+# Apps
+
+
 
 # Zusätzliche Sensoren anschließen
 
@@ -87,3 +93,27 @@ Unbenutzte Sensoreingänge können mit zusätzlichen Sensoren bestückt werden. 
 * Am Ende den Regler wieder aufstecken und befestigen; die Sensoren stehen sofort zur Verfügung, eine Umkonfiguration ist nicht notwendig.
 
 ![Bild](https://user-images.githubusercontent.com/20954551/199360572-21fec8e3-ea48-4c64-bf19-49b7fb195d6d.jpg)
+
+# Hinweise zur Programmierung
+
+# Troubleshooting
+
+## Probleme bei simultanem Zugriff
+--> #ToDo
+
+Einige Nutzer berichten über seltsames Verhalten, wenn sie per Handy-App und mbusd auf den Regler zugreifen. Dies kann ich mittlerweile im Netzwerk reproduzieren (USB-Zugriff kann ich mangels Adapter leider nicht mehr testen).
+
+Sofern mbusd auf die Trovis über dieselbe Schnittstelle zugreifen soll, die bereits ein anderer Dienst verwendet (bei mir: Zugriff über `/dev/trovis` durch mein smarthomeNG-Plugin), scheint es zu Problemen zu kommen. Die Kommunikation wird teilweise über Stunden blockiert, wie diese reproduzierbaren Plots zeigen:
+
+![fehler_mbusd](https://user-images.githubusercontent.com/20954551/197390154-dc95f0cf-abfe-488f-ac41-2aa7623be0fa.png)
+
+Beide Plots zeigen die Erwärmungen des WW-Speichers und müssten eigentlich vom Verlauf her gleich sein. Im rechten Plot bekommt das Plugin aber zwischen 4:15 und 6:00 statt alle 60s insgesamt nur 4x (!) Daten, was zu langen Linien zwischen Datenpunkten führt.
+
+Das Plugin liest den Regler schon seit Jahren stabil und zuverlässig im Minutentakt über `/dev/trovis` aus. Sobald zusätzlich der mbusd-Dienst gestartet wird und ebenfalls `/dev/trovis` verwendet, gehen die Probleme los. Sobald der mbusd-Dienst gestoppt wird, kann das Plugin wieder alle 60s Daten lesen.
+
+Ob es tatsächlich an mbusd liegt oder am verwendeten RS232-Adapter, kann ich momentan noch nicht sagen. Es könnte durchaus der Adapter sein, denn zwei völlig verschiedene Modbus-Master greifen darauf mit gleicher Absender-IP und gleichem Port zu, und der Adapter kann diese eventuell nicht auseinander halten.
+
+--> Lösung #Beschreibung    #ToDo
+- /dev #1 zusätzliche IP
+- /dev #2 zusätzliche socat-Schnittstelle
+
