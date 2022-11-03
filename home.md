@@ -22,9 +22,9 @@ Grundsätzlich verfügen die Regler -je nach Modell- über verschiedene Schnitts
 
 * Einen Gerätebus (vermutlich HART®) zur Kommunikation mit einem Leitsystem,
 * einen Zählerbus (m-Bus) für einen oder mehrere Wärmemengenzähler,
-* einen seriellen Bus (RS232-C mit Modbus RTU), z.B. zur Kommunikation mit TrovisView.
+* einen Systembus (RS232-C mit Modbus RTU), z.B. zur Kommunikation mit TrovisView.
 
-In diesem Projekt wird der serielle Bus verwendet, um sogenannte "Register" (16-bit Speicherplätze, engl. Parameters --> PA1..n) und "Schalter" (Einzelbits, engl. Coils --> CO1..n) mit den vorhandenen Einstellungen und Betriebswerten in regelmäßigen Intervallen auszulesen.
+In diesem Projekt wird der Systembus verwendet, um sogenannte "Register" (16-bit Speicherplätze, engl. Parameters --> PA1..n) und "Schalter" (Einzelbits, engl. Coils --> CO1..n) mit den vorhandenen Einstellungen und Betriebswerten in regelmäßigen Intervallen auszulesen.
 
 # Was wird benötigt, und was kostet das?
 
