@@ -89,7 +89,6 @@
 * Geräte-Updates
 * Apps
 * Zusätzliche Sensoren anschließen
-* mbusd
 * Hinweise zur Programmierung
 * Troubleshooting
   * Gleichzeitiger Zugriff
