@@ -233,9 +233,11 @@ Unbenutzte Sensoreingänge können mit zusätzlichen Sensoren bestückt werden. 
 ## Hinweise zur Programmierung
 
 ### Liste der Register/Coils
-Eine Liste der bekannten Register und Coils ist im [Templates-Verzeichnis](https://github.com/Tom-Bom-badil/samson_trovis_557x/tree/master/templates) zu finden (Basis: 5576-0003). Diese Liste wird von Zeit zu Zeit ergänzt und erweitert. Der Benutzer @ClearEyetemAA55 hat weiterhin eine Excel-Tabelle für die Einstellungen der Trovis zur Verfügung gestellt (im [Tools-Verzeichnis](https://github.com/Tom-Bom-badil/samson_trovis_557x/tree/master/tools) zu finden - danke!!!).
+Eine Liste der bekannten Register und Coils ist im [Templates-Verzeichnis](https://github.com/Tom-Bom-badil/samson_trovis_557x/tree/master/templates) zu finden (Basis: 5576-0003). Die Liste hat dabei das Format eines 'Nested Dictionary' (nested dict - Dicts in einem Dict, also einer Liste von unsortierten Elementen). Dieses Format ist z.B. in Python direkt einlesbar. Die Liste wird von Zeit zu Zeit von mir ergänzt und erweitert.
 
-> Hinweis: Je nach Anbindung und verwendeter Bibliothek sind die in der Liste genannten Registernummern gültig, oder es gilt: Nummer +40.001. Die Gerätekennung ist also entweder unter Nummer '0' _oder_ '40.001' verfügbar, die Anlage unter '1' _oder_ '40.002' usw. Ich beabsichtige, in der nächsten Revision des Dokuments beide Registernummern in der Liste zu nennen.
+Der Benutzer @ClearEyetemAA55 hat weiterhin eine Excel-Tabelle für die Einstellungen der Trovis zur Verfügung gestellt (im [Tools-Verzeichnis](https://github.com/Tom-Bom-badil/samson_trovis_557x/tree/master/tools) zu finden - danke!!!).
+
+> Hinweis: Je nach Anbindung und verwendeter Programmierbibliothek bzw. Anbindung sind die in der Liste genannten Registernummern gültig, oder es gilt: Nummer +40.001. Die Gerätekennung ist also entweder unter Nummer '0' _oder_ '40.001' verfügbar, die Anlage unter '1' _oder_ '40.002' usw. Ich beabsichtige, in der nächsten Revision des Dokuments beide Registernummern zu nennen.
 
 ### Register-/Coil Sniffer
 Ganz am Anfang des Projektes, als noch unklar war, wo die Reise hingeht, habe ich zwei kleine Programme geschrieben, die per "Try&Error" alle Speicherplätze des Trovis ausprobieren (sogenannte 'Sniffer'). Die ansprechbaren Register und Coils werden am Ende ausgegeben.
