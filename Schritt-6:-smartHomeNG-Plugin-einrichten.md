@@ -18,8 +18,7 @@ Nur die Datei `<plugin-Verzeichnis>/shNG-items/trovis.yaml` muss noch von Hand i
 
 ## Installation der benötigten Module
 
-Als Module werden serial und modbus benötigt:  
-`sudo pip3 install pyserial pymodbus` 
+Als Module werden serial und modbus benötigt:  `sudo pip3 install pyserial pymodbus`.
 
 ## Konfiguration des Plugins
 
