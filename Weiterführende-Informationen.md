@@ -22,7 +22,7 @@ Schnittstellen unterscheiden sich hinsichtlich der verwendeten Kabel und Signale
 Wichtig ist, dass man die Trovis an den richtigen Pins der Buchse mit einem Adapter ankabelt, der den erwarteten Signalpegel und das erwartete Signalverhalten hat. Deshalb wird ein RS485-Adapter in der Regel auch nicht an an den RS232C-Pins der Trovis-Buchse funktionieren.
 
 _Anmerkung 1: Zwischen den verschiedenen Schnittstellen gibt es natürlich auch entsprechende Umsetzer, z.B. [sowas hier](https://www.amazon.de/dp/B08XLT21S6/ref=sspa_dk_detail_2)._
-_Anmerkung 2: [Hier](https://ipc2u.de/artikel/wissenswertes/die-hauptunterschiede-zwischen-rs-232-rs-422-und-rs-485/) weiterführende Erklärungen, falls gewünscht._
+_Anmerkung 2: [Hier](https://ipc2u.de/artikel/wissenswertes/die-hauptunterschiede-zwischen-rs-232-rs-422-und-rs-485/) weiterführende Erklärungen, falls gewünscht. Gleichzeitig Bildquelle für oben._
 
 ## Schnittstelle II (im Computer)
 
