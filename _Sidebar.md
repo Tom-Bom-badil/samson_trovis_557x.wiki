@@ -32,8 +32,6 @@
 * [Items definieren](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-6:-smartHomeNG-Plugin-einrichten#items-hinzuf%C3%BCgen-oder-entfernen)
 * [Neustart](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-6:-smartHomeNG-Plugin-einrichten#neustart)
 
-## [Schritt 7 - Visu](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-7:-smartVISU-einrichten)
-
 <br/>
 <br/>
 <br/>
