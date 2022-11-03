@@ -51,12 +51,11 @@ Derzeit werden die Elemente der Browserseite noch einzeln und nicht als ein komb
 Auf den folgenden Beispielseiten wird z.B. folgendes angezeigt (alle Bildschirmelemente sind interaktiv):
 
 **Links:**
-* Umschaltbare svg's mit Hydraulikschema und farbiger Kennzeichnung des aktuellen Betriebszustands (Aus, Heizung, Warmwasser); darauf die aktuellen Messwerte aus dem Regler; klick=vergrößerte Ansicht mit zusätzlichen Beschriftungen.
-* In 'Plain HTML/CSS' gezeichneter Regler mit svg's für die Bedienknöpfe; im Display als HTML-Tabelle die Betriebsdaten; Klick=Plot mit Wochenansicht der gemessenen Temperaturen.
-* Unter dem Display ist auf der freien Fläche noch ein Plot mit der aktuell eingestellten Heizkurve inkl. möglicher Begrenzungswerte geplant (VLmin, VLmax).
+* Umschaltbare svg's mit Hydraulikschema und farbiger Kennzeichnung des aktuellen Betriebszustands (Aus, Heizung, Warmwasser); darauf die aktuellen Messwerte aus dem Regler; klick=Popup mit vergrößerter Ansicht und zusätzlichen Beschriftungen.
+* In 'Plain HTML/CSS' gezeichneter Regler mit svg's für die Bedienknöpfe; im Display Anzeige von Betriebsdaten aus der Datenbank; Klick auf Display = Popup mit zoombarem Plot mit einer Wochenansicht aller gemessenen Temperaturen.
 
 **Rechts:**
-* Verschiedene Plots mit historischen Betriebswerten (Standardansicht=jeweils 2 Tage, Klick=Popup mit 7-Tages-Ansicht). Alle historischen Daten kommen aus einer MariaDB (MySQL) Datenbank, die von shNG beschrieben wird.
+* Verschiedene Plots mit historischen Betriebswerten (Standardansicht=jeweils 2 Tage, Klick=Popup mit zoombarerem Wochenrückblick). Alle historischen Daten kommen aus einer MariaDB (MySQL) Datenbank, die von shNG beschrieben wird.
 
 Die Anfänge, gezeigt wird Umschaltung Heiz- und WW-Betrieb:
 
