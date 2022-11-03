@@ -1,4 +1,4 @@
-Exemplarisch für andere Systeme soll hier die Anbindung an smarthomeNG und smartVISU gezeigt werden. Hierfür wurde dieses Git ursprünglich erstellt.
+> Exemplarisch für andere Systeme soll hier die Anbindung an smarthomeNG und smartVISU gezeigt werden. Hierfür wurde dieses Git ursprünglich erstellt.
 
 # smarthomeNG
 
