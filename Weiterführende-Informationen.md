@@ -18,7 +18,9 @@ Schnittstellen unterscheiden sich hinsichtlich der verwendeten Kabel und Signale
 * RS485 aus den 1990ern - unidirektional; 2 Drähte mit -7/+12V und Kabellängen bis >1km,
 * RS232-TTL aus den 2000ern - bidirektional; 3 Drähte, Digitalpegel 0V/5V oder 0v/3.3V und eine Kabellänge bis 50m.
 
-Wichtig ist, dass man die Trovis an den richtigen Pins der Buchse mit einem Adapter ankabelt, der den erwarteten Signalpegel und das erwartete Signalverhalten hat. Deshalb wird ein RS485-Adapter in der Regel auch nicht an an den RS232C-Pins der Trovis-Buchse funktionieren.
+Wichtig ist, dass man die Trovis an den richtigen Pins der Buchse mit einem Adapter ankabelt, der den erwarteten Signalpegel und das erwartete Signalverhalten hat. Deshalb wird ein RS485-Adapter in der Regel auch nicht an an den RS232-Pins der Trovis-Buchse funktionieren.
+
+In den meisten hier aufgeführten Projekten wird ein UART (RS232-TTL) Adapter für die Anbindung der Trovis verwendet, der mit den RS232-Pins an der seitlichen Buchse verbunden wird. Obwohl es sich um einen 232-C zu handeln scheint, reichen an den gängigen Reglern auch TTL-Spannungen für die Kommunikation. Viele Dokumente von Samson und KT-Elektronik machen hierzu widersprüchliche Angaben, z.B. [hier auf S. 8](https://www.kt-elektronik.de/n1/pdf/DataMod11/EB_11991_DataMod11_DE004.pdf#page=8) oder [hier im Bild](https://www.kt-elektronik.de/n1/pdf/ModBus-TCP-Gateway/TB_11993_Modbus-TCP-Gateway_DE013.pdf).
 
 _Anmerkung 1: Zwischen den verschiedenen Schnittstellen gibt es natürlich auch entsprechende Umsetzer, z.B. [sowas hier](https://www.amazon.de/dp/B08XLT21S6/ref=sspa_dk_detail_2)._
 _Anmerkung 2: [Hier](https://ipc2u.de/artikel/wissenswertes/die-hauptunterschiede-zwischen-rs-232-rs-422-und-rs-485/) weiterführende Erklärungen, falls gewünscht. Gleichzeitig Bildquelle für oben._
