@@ -8,6 +8,9 @@ Vielen Dank an @BOFHELL - Beschreibung des Setup's siehe [hier](https://github.c
 ## ESP (Tasmota, MQTT)
 Lorem ipsum ...
 
+## NodeRed
+https://www.mikrocontroller.net/topic/346223?page=1#6056058
+
 ## FHEM (Modul)
 Lorem ipsum ...
 
