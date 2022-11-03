@@ -1,4 +1,6 @@
-Ich habe mich in die Trovis-Thematik eingearbeitet, um den Regler in mein bestehendes Smarthome-System einzubinden (smarthomeNG und smartVISU) einzubinden. Mittlerweile sind auch viele andere Anbindungen erfolgt - sollte in dieser Liste etwas fehlen, bitte kurz Kontakt mit mir aufnehmen (=hier im Projekt ein Issue erstellen).
+Ich habe mich in die Trovis-Thematik eingearbeitet, um den Regler in mein bestehendes Smarthome-System einzubinden (smarthomeNG und smartVISU). Mittlerweile sind auch viele andere Anbindungen an andere Systeme erfolgt, der Versuch einer Liste hier.
+
+> Sollte in dieser Liste etwas fehlen, bitte kurz Kontakt mit mir aufnehmen (=hier im Projekt ein Issue erstellen).
 
 ## ESP (esplink, FHEM Template)
 Vielen Dank an @BOFHELL - Beschreibung des Setup's siehe [hier](https://github.com/Tom-Bom-badil/samson_trovis_557x/issues/3#issuecomment-1298158510).
