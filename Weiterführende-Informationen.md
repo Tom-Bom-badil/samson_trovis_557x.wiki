@@ -246,7 +246,10 @@ Achtung - manche Speicherplätze liefern nur dann sinnvolle Werte zurück, wenn 
 
 ### Schreiben von Registern/Coils
 
-Um die Trovis nicht nur auslesen, sondern auch beschreiben zu können, ist vorher die Schlüsselzahl (letzte Handbuchseite; meist 1732) in das Register 144 zu schreiben (Modem-Schreibfreigabe). Dadurch wird der Regler in den Zustand "GLT" (GebäudeLeitTechnik) versetzt.
+Um die Trovis nicht nur auslesen, sondern auch beschreiben zu können, ist vorher die Schlüsselzahl (letzte Handbuchseite; meist 1732) in das Register 144 zu schreiben (Modem-Schreibfreigabe). Dadurch wird der Regler in den Zustand "GLT" (GebäudeLeitTechnik) versetzt. Nach 30 Minuten ohne Modbus-Anfragen geht der Regler automatisch wieder auf 'autark' (manuel: Gem. Handbuch durch Setzen des Coils ???, CO6-F07=1). --> ToDo
+
+> Hinweis: In einem der letzten Firmwareupdates kam die Funktion CO6-F20=1 hinzu: "diverse Modbusvorgaben wirken nicht auf die Sammelebene/GLT-Anzeige".
+_--> ToDo: Was bedeutet das, was macht das, wie wirkt sich das aus?_
 
 # Troubleshooting
 
