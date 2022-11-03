@@ -56,12 +56,14 @@ Auf den folgenden Beispielseiten wird z.B. folgendes angezeigt (alle Bildschirme
 * Unter dem Display ist auf der freien Fläche noch ein Plot mit der aktuell eingestellten Heizkurve inkl. möglicher Begrenzungswerte geplant (VLmin, VLmax).
 
 **Rechts:**
-* Verschiedene Plots mit historischen Betriebswerten (Standardansicht=jeweils 2 Tage, Klick=Popup mit 7-Tages-Ansicht). Alle histirischen Daten kommen aus einer MariaDB (MySQL) Datenbank, die von shNG beschrieben wird.
+* Verschiedene Plots mit historischen Betriebswerten (Standardansicht=jeweils 2 Tage, Klick=Popup mit 7-Tages-Ansicht). Alle historischen Daten kommen aus einer MariaDB (MySQL) Datenbank, die von shNG beschrieben wird.
+
+Die Anfänge, gezeigt wird Umschaltung Heiz- und WW-Betrieb:
 
 ![Beispiel1](https://user-images.githubusercontent.com/20954551/71661699-5336fb80-2d4f-11ea-9153-201dc349fa5d.png)
 
 ![Beispiel2](https://user-images.githubusercontent.com/20954551/71663900-3d2d3900-2d57-11ea-8353-309e2d9fb924.png)
 
-Weiterentwickelte Form, ca. 1 Jahr später:
+Weiterentwickelte Form, Stand heute:
 
 ![Beispiel3](https://user-images.githubusercontent.com/20954551/196255234-71de8463-4bf9-4b84-9c23-816d685632e4.png)
