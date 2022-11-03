@@ -40,7 +40,7 @@ Die Schnittstelle wird über einen Gerätetreiber in das Betriebssystem eingebun
 
 Nicht immer kann oder soll direkt über eine echte physikalische Schnittstelle kommuniziert werden. Heutige Computer verfügen z.B. nur noch selten über eine echte serielle Schnittstelle COM1: oder COM2:.
 
-Es gibt aber Software, die das typische Verhalten einer solchen Schnittstelle gegenüber dem Betriebssystem simuliert (also Anfragen dafür entgegennimmt), um dann die Kommunikation an eine andere Stelle umzuleiten (z.B. in das Netzwerk auf eine bestimmte IP).
+Es gibt aber Software, die das typische Verhalten einer solchen Schnittstelle gegenüber dem Betriebssystem simuliert - also Anfragen dafür entgegennimmt, um dann die Kommunikation an eine andere Stelle umzuleiten (z.B. in das Netzwerk auf eine bestimmte IP).
 
 Im Zusammenhang mit den verlinkten Trovis-Projekten kommt dabei folgende Software zur Anwendung:
 
