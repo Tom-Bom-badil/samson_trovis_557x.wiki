@@ -80,7 +80,7 @@ VCom sucht nach verfügbaren USRIOT Apdatern im Netzwerk und erstellt für diese
 
 ![](https://user-images.githubusercontent.com/20954551/62521374-d51e0980-b82f-11e9-9d68-c54a58225f40.png)
 
-Der einzige Nachteil: Man weiß nie, was da eigentlich nach 'draußen' kommuniziert wird. Deshalb läuft VCom bei mir auf einer VM, die von/nach draußen durch die Firewall komplett geblockt wird.
+Der einzige Nachteil: Man weiß nie, was da eigentlich auch nach 'draußen' kommuniziert wird. Deshalb läuft VCom bei mir auf einer VM, die von/nach draußen durch die Firewall komplett geblockt wird - dasselbe gilt übrigens für die Adapter.
 
 ## Protokoll (Modbus RTU vs. TCP)
 
