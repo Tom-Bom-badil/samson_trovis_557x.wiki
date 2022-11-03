@@ -33,6 +33,8 @@
   ** [Zusätzliche Items](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-6:-Smarthome-Anbindung#items-register-coils-hinzuf%C3%BCgen-oder-entfernen)
   ** [Neustart](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-6:-Smarthome-Anbindung#neustart)
 
+
+
 <br/>
 <br/>
 <br/>
