@@ -46,16 +46,16 @@ Das Backend und das Admin-Interface sollten jetzt einen Abschnitt "heizung" mit 
 
 # smartVISU
 
-_<todo - smartVISU Widget muss noch erstellt werden>_
+Derzeit werden die Elemente der Browserseite noch einzeln und nicht als ein kombiniertes Widget in den HTML-Code eingefügt. Die verwendeten Bilder sind ein einem separaten Repo hier zu finden (abfotografiert und selbst nachgezeichnet, können daher gern weiterverwendet werden).
 
-Derzeit werden die Elemente noch einzeln und nicht als ein kombiniertes Widget in den HTML-Code eingefügt. In der Beispielseite hier wird z.B. folgendes angezeigt:
+Auf den folgenden Beispielseiten wird z.B. folgendes angezeigt (alle Bildschirmelemente sind interaktiv):
 
-Links:
+**Links:**
 * Umschaltbare svg's mit Hydraulikschema und farbiger Kennzeichnung des aktuellen Betriebszustands (Aus, Heizung, Warmwasser); darauf die aktuellen Messwerte aus dem Regler; klick=vergrößerte Ansicht mit zusätzlichen Beschriftungen.
 * In 'Plain HTML/CSS' gezeichneter Regler mit svg's für die Bedienknöpfe; im Display als HTML-Tabelle die Betriebsdaten; Klick=Plot mit Wochenansicht der gemessenen Temperaturen.
 * Unter dem Display ist auf der freien Fläche noch ein Plot mit der aktuell eingestellten Heizkurve inkl. möglicher Begrenzungswerte geplant (VLmin, VLmax).
 
-Rechts:
+**Rechts:**
 * Verschiedene Plots mit historischen Betriebswerten (Standardansicht=jeweils 2 Tage, Klick=Popup mit 7-Tages-Ansicht). Alle histirischen Daten kommen aus einer MariaDB (MySQL) Datenbank, die von shNG beschrieben wird.
 
 ![Beispiel1](https://user-images.githubusercontent.com/20954551/71661699-5336fb80-2d4f-11ea-9153-201dc349fa5d.png)
