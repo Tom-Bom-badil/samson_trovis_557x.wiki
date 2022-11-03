@@ -22,11 +22,9 @@ Das Plugin verwendet serial und modbus. Installation in der Kommandozeile:  `sud
 
 ## Konfiguration des Plugins
 
-Plugin-Verzeichnis (Standard): `/usr/local/smarthome/plugins/trovis_557x`.
-
-Die Informationen aus folgenden beiden Dateien kopieren:
-- `<plugin-Verzeichnis>/shNG-etc/plugin.yaml`: Diese Einträge MÜSSEN zu `/usr/local/smarthome/etc/plugin.yaml` hinzugefügt werden, sonst kann shNG das Plugin nicht ordnungsgemäß laden.
-- `<plugin-Verzeichnis>/shNG-etc/logging.yaml`: Diese Einträge KÖNNEN zu `/usr/local/smarthome/etc/logging.yaml` hinzugefügt werden, wenn debug-Logging gewünscht ist. Achtung - es können dann große Logfiles unter /usr/local/smarthome/var/log entstehen!
+Die Inhalte der beiden folgenden Dateien aus dem Plugin-Verzeichnis (Standard: `/usr/local/smarthome/plugins/trovis_557x`) wie folgt kopieren:
+- `<plugin-Verzeichnis>/shNG-etc/plugin.yaml`: Diese Einträge **MÜSSEN** zu `/usr/local/smarthome/etc/plugin.yaml` hinzugefügt werden, sonst kann shNG das Plugin nicht ordnungsgemäß laden, weil wichtige Angaben fehlen.
+- `<plugin-Verzeichnis>/shNG-etc/logging.yaml`: Diese Einträge **KÖNNEN** zu `/usr/local/smarthome/etc/logging.yaml` hinzugefügt werden, wenn erweitertes Debug-Logging gewünscht ist. Achtung - es können dann große Logfiles unter /usr/local/smarthome/var/log entstehen!
 
 Sollen Einstellungen wir Port, Baudrate oder Abfrageintervall geändert werden, so erfolgt dies im Abschnitt `Parameters` in der `plugin.yaml` im Plugin-Verzeichnis.
 
