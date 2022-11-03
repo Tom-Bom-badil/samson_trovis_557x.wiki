@@ -85,11 +85,11 @@
   * [Schnittstelle II](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weiterf%C3%BChrende-Informationen#schnittstelle-ii-im-computer)
   * [Protokoll, Modbus RTU vs TCP](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weiterf%C3%BChrende-Informationen#protokoll-modbus-rtu-vs-tcp)
   * [socat, mbusd (Linux), VCom (Windows)](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weiterf%C3%BChrende-Informationen#socat-mbusd-linux-vcom-windows)
-* TrovisView
-* Geräte-Updates
-* Apps
-* Zusätzliche Sensoren anschließen
-* Hinweise zur Programmierung
-* Troubleshooting
-  * Gleichzeitiger Zugriff
+* [TrovisView](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weiterf%C3%BChrende-Informationen#trovisview)
+* [Firmware-Updates](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weiterf%C3%BChrende-Informationen#ger%C3%A4te-updates)
+* [Apps](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weiterf%C3%BChrende-Informationen#apps)
+* [Zusätzliche Sensoren anschließen](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weiterf%C3%BChrende-Informationen#zus%C3%A4tzliche-sensoren-anschlie%C3%9Fen)
+* [Hinweise zur Programmierung](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weiterf%C3%BChrende-Informationen#hinweise-zur-programmierung)
+* [Troubleshooting](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weiterf%C3%BChrende-Informationen#troubleshooting)
+  * [Mehrfachzugriff](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weiterf%C3%BChrende-Informationen#probleme-bei-simultanem-zugriff)
 ## [Aktualisierungen](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Aktualisierte-Informationen)
