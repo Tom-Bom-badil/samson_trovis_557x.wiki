@@ -16,7 +16,7 @@ Eine typische Beispielkonfiguration mit einer Frizbox als Router könnte also la
 - Raspi mit smartHomeNG: IP 192.168.178.2, Subnet 255.255.255.0, Gateway 192.168.178.1
 - LAN/Wifi-Adapter für die Trovis: IP 192.168.178.8, Subnet 255.255.255.0, Gateway 192.168.178.1
 
-_Tip: Konfiguriere das WiFi Deines Smartphones kurzzeitig auf 'fixed IP' mit einer Adresse im Auslieferungs-Adreßbereich des LAN/WiFi-Adapters. Anschließend kann man von dort aus im Browser meist die Config-Seite des Adapters erreichen, indem man die werksseitig eingestellte IP des Adapters in die Adressleiste eintippt. Nun die IP-Adresse in den bereich des heimischen netzwerkes ändern, speichern und den Adapter neu starten - schon ist dieser im Netzwerk zu sehen._
+> Tip: Konfiguriere das WiFi Deines Smartphones kurzzeitig auf 'fixed IP' mit einer Adresse im Auslieferungs-Adreßbereich des LAN/WiFi-Adapters. Anschließend kann man von dort aus im Browser meist die Config-Seite des Adapters erreichen, indem man die werksseitig eingestellte IP des Adapters in die Adressleiste eintippt. Nun die IP-Adresse in den bereich des heimischen netzwerkes ändern, speichern und den Adapter neu starten - schon ist dieser im Netzwerk zu sehen.
 
 Im Folgenden nun einige Screenshots, wie die Einrichtung bei USR / Waveshare-Adaptern erfolgt:
 
