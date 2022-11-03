@@ -43,10 +43,6 @@ Ein Protokoll ist sozusagen die gemeinsame 'Sprache', in der sich zwei Geräte u
 
 Die meisten der Trovis-557x-Modelle (bis auf die 5575/Pewo PCR06/...) sprechen Modbus, ein sehr schlankes Protokoll, das es bereits seit Ende der 1970er Jahre gibt. Modbus-Geräte verfügen über Speicherplätze, die abgefragt und auch teilweise beschrieben werden können. Dabei wird zwischen "Coils" (einzelnen Bits - 0 oder 1, ja oder nein, an oder aus) und "Registern" (Speicher für Werte) unterschieden.
 
-Modbus-Geräte werden über eindeutige Adressen angesprochen - z.B. bekommt die Abfragesoftware die Adresse 1, während die Trovis die Adresse 3 hat.
-
-> Wichtig: Die höchste verwendbare Adresse an der Trovis ist theoretisch die 255. Diese hat sie auch erstmal nach einem Neustart, bis die tatsächliche Adresse eingestellt wird. In der Praxis funktionieren keine Adressen >247 im Dauerbetrieb. Deshalb läuft meine Trovis mit der Stationsadresse 247, einstellbar über PA6.
-
 Ursprünglich wurden bei Modbus die Daten im Klartext übertragen (Modbus/ASCII):
 `Startzeichen|Zieladresse|Funktion(Abfragen/Schreiben)|Nutzdaten_Klartext|Prüfsumme|Endsequenz`<br/>
 also z.B.
@@ -67,6 +63,8 @@ Man sieht sehr deutlich, dass sich /RTU und /TCP stark unterscheiden.
 Die Trovis 'spricht' RTU - daher ist es wichtig, dass der verwendete USB-/LAN-Adapter nicht nur die richtige physikalische Schnittstelle hat und diese mit den richtigen Pins an der Trovis verbunden sind (siehe Schnittstellen I), sondern dass er auf der seriellen Seite auch 'RTU-fähig' ist.
 
 Viele Adapter bringen heute bereits auf ihrer Netzwerkseite einen Modbus-TCP-Server mit, der auf der seriellen Seite trotzdem per RTU kommunizieren kann. Der Adapter spielt dann Übersetzer für TCP/RTU. Dies ist aber nicht bei allen Adaptern der Fall. Deshalb: Augen auf beim Adapterkauf.
+
+> Wichtig: Modbus-Geräte werden über eindeutige Adressen angesprochen - z.B. bekommt die Abfragesoftware auf dem PC die Adresse 1, während die Trovis die Adresse 3 hat.<br/><br/>Die höchste verwendbare Adresse an der Trovis ist theoretisch die 255. Diese hat sie auch erstmal nach einem Neustart, bis die tatsächliche Adresse eingestellt wird. In der Praxis funktionieren keine Adressen >247 im Dauerbetrieb. Deshalb läuft meine Trovis mit der Stationsadresse 247, einstellbar über PA6.
 
 Für Interessierte - gute und tiefergehende Infos zu Modbus hier:<br/>
 https://www.fernhillsoftware.com/help/drivers/modbus/modbus-protocol.html<br/>
