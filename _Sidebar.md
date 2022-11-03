@@ -80,11 +80,11 @@
 * 5579
 
 ## [Weiterführende Informationen](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weiterf%C3%BChrende-Informationen)
-* Begriffe
-  * Schnittstelle I
-  * Schnittstelle II
-  * Modbus RTU vs TCP
-  * socat, mbusd (Linux), VCom (Windows)
+* [Begriffe](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weiterf%C3%BChrende-Informationen#begriffe)
+  * [Schnittstelle I](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weiterf%C3%BChrende-Informationen#schnittstelle-i-an-der-trovis---das-was-in-der-buchse-drin-ist)
+  * [Schnittstelle II](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weiterf%C3%BChrende-Informationen#schnittstelle-ii-im-computer)
+  * [Protokoll, Modbus RTU vs TCP](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weiterf%C3%BChrende-Informationen#protokoll-modbus-rtu-vs-tcp)
+  * [socat, mbusd (Linux), VCom (Windows)](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weiterf%C3%BChrende-Informationen#socat-mbusd-linux-vcom-windows)
 * TrovisView
 * Geräte-Updates
 * Apps
