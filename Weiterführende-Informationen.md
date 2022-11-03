@@ -35,12 +35,7 @@ Der mit der Trovis verbundene Computer (PC, Raspi, virtuelle Maschine auf einem 
 
 Die Schnittstelle wird über einen Gerätetreiber in das Betriebssystem eingebunden (Linux, Windows, Raspian) - der Treiber ist also quasi die 'Bedienungsanleitung' für das Betriebssystem, welches dann standardisierte Softwareschnittstellen für Anwendungsprogramme zur Verfügung stellen kann. Wäre das nicht so, müsste für die Hardware der ganzen verschiedenen Hersteller jeweils Individualprogrammierung betrieben werden.
 
-Schnittstellen haben üblicherweise einen eindeutigen Namen (COM1 oder COM2 unter Windows, /dev/ttyUSB1 oder /dev/ttyserial1 unter Linux etc). Über diesen Namen werden sie von den Anwendungsprogrammen wie z.B. der Heimautomation angesprochen.
-
----
-(verschieben)
-Eine Ausnahme vom oben gesagten bilden ESP's (früher nannte man die Dinger schlicht 'Ein-Chip-Mikrorechner'). Die Firmware dieser Geräte (z.B. Tasmota, ESPEasy, Eigenbau-Firmware) hat häufig einen eingebauten Webserver, so man Daten auch über einen normalen Webbrowser abfragen kann. Hinzu kommt, dass die Firmware meist auch das direkte Senden von Daten aus dem ESP heraus unterstützt (z.B. über das verbreitete MQTT-Protokoll). ESP's verfügen über eine serielle TTL-Schnittstelle mit RxD und TxD, über die sie auch anfangs ihre Firmware erhalten ('flashen'). Daher können Sie direkt an die Trovis angeschlossen werden. Auf der anderen Seite haben sie meist auch WLAN mit an Bord - so können sie sehr einfach in das Netzwerk eingebunden werden.
----
+Schnittstellen haben üblicherweise einen eindeutigen Namen (COM1 oder COM2 unter Windows, /dev/ttyUSB1 oder /dev/ttyserial1 unter Linux etc). Über diesen Namen werden sie von den Anwendungsprogrammen wie z.B. der Heimautomation angesprochen. Deshalb ist es wichtig, die Software auf die richtige Schnittstelle einzustellen.
 
 ## Protokoll (Modbus RTU vs. TCP)
 
@@ -169,3 +164,8 @@ Ob es tatsächlich an mbusd liegt oder am verwendeten RS232-Adapter, kann ich mo
 - /dev #1 zusätzliche IP
 - /dev #2 zusätzliche socat-Schnittstelle
 
+
+
+---
+(ignorieren)
+Eine Ausnahme vom oben gesagten bilden ESP's (früher nannte man die Dinger schlicht 'Ein-Chip-Mikrorechner'). Die Firmware dieser Geräte (z.B. Tasmota, ESPEasy, Eigenbau-Firmware) hat häufig einen eingebauten Webserver, so man Daten auch über einen normalen Webbrowser abfragen kann. Hinzu kommt, dass die Firmware meist auch das direkte Senden von Daten aus dem ESP heraus unterstützt (z.B. über das verbreitete MQTT-Protokoll). ESP's verfügen über eine serielle TTL-Schnittstelle mit RxD und TxD, über die sie auch anfangs ihre Firmware erhalten ('flashen'). Daher können Sie direkt an die Trovis angeschlossen werden. Auf der anderen Seite haben sie meist auch WLAN mit an Bord - so können sie sehr einfach in das Netzwerk eingebunden werden.
