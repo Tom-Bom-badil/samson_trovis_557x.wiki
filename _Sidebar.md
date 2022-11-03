@@ -68,7 +68,9 @@
 ## [Funktionierende Anbindungen](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weitere-Anbindungen)
 * [ESP (esplink, FHEM Template)](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weitere-Anbindungen#esp-esplink-fhem-template)
 * ESP (Tasmota, MQTT)
+* NodeRed
 * FHEM (Modul)
+* FHEM (Template)
 * Loxone
 * openHAB
 * KNX (Masifi Gateway)
