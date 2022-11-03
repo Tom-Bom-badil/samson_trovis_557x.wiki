@@ -85,9 +85,12 @@
   * Schnittstelle II
   * Modbus RTU vs TCP
   * socat, mbusd (Linux), VCom (Windows)
-* Geräte-Updates
 * TrovisView
+* Geräte-Updates
+* Apps
 * Zusätzliche Sensoren anschließen
+* mbusd
+* Hinweise zur Programmierung
 * Troubleshooting
-
+  * Gleichzeitiger Zugriff
 ## [Aktualisierungen](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Aktualisierte-Informationen)
