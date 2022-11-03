@@ -64,7 +64,7 @@ Handy-App mit Modbus/TCP --> WLAN --> IP:Port Rechner mit mbusd --> mbusd wandel
 
 Trovis (RTU) --> RS232 Adapter --> mbusd wandelt in Modbus TCP um, IP:Port --> LAN --> WLAN --> Handy-App
 
-Allerdings funktioniert das ganze natürlich nur, wenn auch der Rechner mit mbusd läuft - ist aber eine super Lösung, die Samson App's ins Spiel zu bringen.
+Das ganze funktioniert natürlich nur, wenn auch der Rechner mit mbusd läuft - ist aber eine super Lösung, die Samson App's ins Spiel zu bringen. Und quasi so ganz nebenbei stellt mbusd auch noch (wie socat) eine virtuelle serielle Schnittstelle für auf dem Rechner installierte Software zur Verfügung.
 
 [Installation](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/mbusd-Installation)
 
