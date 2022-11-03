@@ -16,9 +16,9 @@ Das Plugin ist mittlerweile fester Bestandteil des shNG Plugin-Repos, wird also 
 
 Nur die Datei `<plugin-Verzeichnis>/shNG-items/trovis.yaml` muss noch von Hand in das Verzeichnis `/usr/local/smarthome/items` kopiert werden. Plugin-Verzeichnis (Standard): `/usr/local/smarthome/plugins/trovis_557x`.
 
-## Installation von Python-Modulen
+## Installation von notwendigen Python-Modulen
 
-Als Module verwendet das Plugin serial und modbus. Installation in der Kommandozeile:  `sudo pip3 install pyserial pymodbus`.
+Das Plugin verwendet serial und modbus. Installation in der Kommandozeile:  `sudo pip3 install pyserial pymodbus`.
 
 ## Konfiguration des Plugins
 
