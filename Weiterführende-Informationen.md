@@ -24,8 +24,7 @@ In den meisten hier aufgeführten Projekten wird ein UART (RS232-TTL) Adapter f�
 
 > Bei seriellen Schnittstellen wie RS232 kommt hinzu, dass sie in verschiedenen Betriebsmodi gefahren werden können. Diese müssen auf beiden Seiten übereinstimmen - z.B. 19.600 8N1 (19600 bit/s, 8 bit, keine Parität, 1 Stopbit). Daher bei der Konfiguration des Adapters auf diese Werte achten - die Trovis macht immer 8N1, wahlweise mit 9.600 oder 19.200 baud (einstellbar am Regler unter PA6).
 
-_Anmerkung 1: Zwischen den verschiedenen Schnittstellen gibt es natürlich auch entsprechende Umsetzer, z.B. [sowas hier](https://www.amazon.de/dp/B08XLT21S6/ref=sspa_dk_detail_2)._
-_Anmerkung 2: [Hier](https://ipc2u.de/artikel/wissenswertes/die-hauptunterschiede-zwischen-rs-232-rs-422-und-rs-485/) weiterführende Erklärungen, falls gewünscht. Gleichzeitig Bildquelle für oben._
+_Für Interessierte - weiterführende Infos z.B. [hier](https://ipc2u.de/artikel/wissenswertes/die-hauptunterschiede-zwischen-rs-232-rs-422-und-rs-485/) - gleichzeitig Bildquelle für oben._
 
 ## Schnittstelle II (im Computer)
 
