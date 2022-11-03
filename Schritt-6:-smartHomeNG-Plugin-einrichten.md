@@ -1,3 +1,5 @@
+Exemplarisch für andere Systeme soll hier die Anbindung an smarthomeNG und smartVISU gezeigt werden. Hierfür wurde dieses Git ursprünglich erstellt.
+
 # smarthomeNG
 
 ## Grundeinrichtung von smartHomeNG
@@ -60,4 +62,4 @@ Rechts:
 
 Weiterentwickelte Form, ca. 1 Jahr später:
 
-![Beispiel3](https://user-images.githubusercontent.com/20954551/71661880-e40dd700-2d4f-11ea-8eaf-649efa3ac873.png)
+![Beispiel3](https://user-images.githubusercontent.com/20954551/196255234-71de8463-4bf9-4b84-9c23-816d685632e4.png)
