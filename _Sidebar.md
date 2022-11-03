@@ -2,7 +2,6 @@
 * [Wozu dieses Projekt?](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki#wozu-dieses-projekt-seite-noch-im-aufbau)
 * [Wie funktioniert das?](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki#wie-funktioniert-das)
 * [Was wird benötigt?](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki#was-wird-ben%C3%B6tigt-und-was-kostet-das)
-* [Plugin/Widget erweitern](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki#kann-ich-das-pluginwidget-erweitern)
 
 ## [Schritt 1 - Kabel](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-1:-Datenkabel-anfertigen)
 * [Geeignete Kabel](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-1:-Datenkabel-anfertigen#ein-geeignetes-kabel-suchen)
