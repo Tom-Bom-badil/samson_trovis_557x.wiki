@@ -35,7 +35,7 @@ Der mit der Trovis verbundene Computer (PC, Raspi, virtuelle Maschine auf einem 
 
 Die Schnittstelle wird über einen Gerätetreiber in das Betriebssystem eingebunden (Linux, Windows, Raspian) - der Treiber ist also quasi die 'Bedienungsanleitung' für das Betriebssystem, welches dann standardisierte Softwareschnittstellen für Anwendungsprogramme zur Verfügung stellen kann. Wäre das nicht so, müsste für die Hardware der ganzen verschiedenen Hersteller jeweils Individualprogrammierung betrieben werden.
 
-Schnittstellen haben üblicherweise einen eindeutigen Namen (COM1 oder COM2 unter Windows, /dev/ttyUSB1 oder /dev/ttyserial1 unter Linux etc). Über diesen Namen werden sie von den Anwendungsprogrammen wie z.B. der Heimautomation angesprochen. Deshalb ist es wichtig, die Software auf die richtige Schnittstelle einzustellen.
+> Wichtig: Schnittstellen haben üblicherweise einen eindeutigen Namen (COM1 oder COM2 unter Windows, /dev/ttyUSB1 oder /dev/ttyserial1 unter Linux etc). Über diesen Namen werden sie von den Anwendungsprogrammen wie z.B. der Heimautomation angesprochen. Deshalb ist es wichtig, bei Verwendung von USB und direkter serieller Kommunikation die Software auf die richtige Schnittstelle einzustellen.
 
 ## Protokoll (Modbus RTU vs. TCP)
 
@@ -66,8 +66,7 @@ Viele Adapter bringen heute bereits auf ihrer Netzwerkseite einen Modbus-TCP-Ser
 
 > Wichtig: Modbus-Geräte werden über eindeutige Adressen angesprochen - z.B. bekommt die Abfragesoftware auf dem PC die Adresse 1, während die Trovis die Adresse 3 hat.<br/><br/>Die höchste verwendbare Adresse an der Trovis ist theoretisch die 255. Diese hat sie auch erstmal nach einem Neustart, bis die tatsächliche Adresse eingestellt wird. In der Praxis funktionieren keine Adressen >247 im Dauerbetrieb. Deshalb läuft meine Trovis mit der Stationsadresse 247, einstellbar über PA6.
 
-Für Interessierte - gute und tiefergehende Infos zu Modbus hier:<br/>
-https://www.fernhillsoftware.com/help/drivers/modbus/modbus-protocol.html<br/>
+_Für Interessierte - gute und tiefergehende Infos zu Modbus [hier](https://www.fernhillsoftware.com/help/drivers/modbus/modbus-protocol.html)_
 
 ## Virtuelle Schnittstellen
 
