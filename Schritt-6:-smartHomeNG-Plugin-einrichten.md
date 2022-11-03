@@ -1,10 +1,12 @@
-# Grundeinrichtung von smartHomeNG
+# smarthomeNG
+
+## Grundeinrichtung von smartHomeNG
 
 Bitte hab Verständnis dafür, dass hier nicht weiter auf Installation, Konfiguration und Inbetriebnahme des Grundsystems eingegangen wird. Es wird hier vorausgesetzt, dass SmartHomeNG fertig installiert und konfiguriert ist. Individuellen Support gibt die Community [hier](https://knx-user-forum.de/forum/supportforen/smarthome-py) sowie die Anwenderdoku auf der [Webseite von smartHomeNG](https://www.smarthomeng.de/).
 
 _Tip: Wer es einfach haben möchte, nimmt das fertige [Raspi-Image von Onkelandi](https://knx-user-forum.de/forum/supportforen/smarthome-py/1365319-smarthomeng-1-6-image-f%C3%BCr-raspberry-pi). Damit lässt sich ein laufendes System samt Visu und allen Plugins in kürzester Zeit aufsetzen._
 
-# Kopieren des Plugins
+## Kopieren des Plugins (entfällt per 11-2019)
 
 ~~(Dieser Schritt ist nur solange notwendig, bis das Plugin in die offizielle shNG Plugin-Sammlung aufgenommen wurde. Es empfiehlt sich, für das Kopieren Samba auf dem shNG-System einzurichten, da dann einfaches Copy-Paste im Windows Explorer möglich ist - siehe [hier](https://www.smarthomeng.de/user/installation/komplettanleitung_samba.html)).~~
 
@@ -14,12 +16,12 @@ Das Plugin ist mittlerweile fester Bestandteil des shNG Plugin-Repos, wird also 
 
 Nur die Datei `<plugin-Verzeichnis>/shNG-items/trovis.yaml` muss noch von Hand in das Verzeichnis `/usr/local/smarthome/items` kopiert werden.
 
-# Installation der benötigten Module
+## Installation der benötigten Module
 
 Als Module werden serial und modbus benötigt:  
 `sudo pip3 install pyserial pymodbus` 
 
-# Konfiguration des Plugins
+## Konfiguration des Plugins
 
 Die Informationen aus folgenden beiden Dateien kopieren:
 - `<plugin-Verzeichnis>/shNG-etc/plugin.yaml`: Diese Einträge MÜSSEN zu `/usr/local/smarthome/etc/plugin.yaml` hinzugefügt werden.
@@ -27,11 +29,11 @@ Die Informationen aus folgenden beiden Dateien kopieren:
 
 Sollen Einstellungen wir Port, Baudrate oder Abfrageintervall geändert werden, so erfolgt dies im Abschnitt `Parameters` in der `plugin.yaml` im Plugin-Verzeichnis.
 
-# Items hinzufügen oder entfernen
+## Items hinzufügen oder entfernen
 
 Die Datei `/usr/local/smarthome/items/trovis.yaml` enthält alle Item-Definitionen und kann jederzeit erweitert oder gekürzt werden. In der Datei `plugin.yaml` im Plugin-Verzeichnis ist eine detaillierte Beschreibung aller Itemattribute zu finden.
 
-# Neustart
+## Neustart
 
 Bitte am Ende den Neustart von shNG nicht vergessen: `sudo service smarthome restart`  
 
@@ -39,9 +41,11 @@ Das Backend und das Admin-Interface sollten jetzt einen Abschnitt "heizung" mit 
 
 ![111](https://user-images.githubusercontent.com/20954551/62578535-ac365c80-b8a1-11e9-8445-83848b065107.png)
 
+# smartVISU
+
 _<todo - smartVISU Widget muss noch erstellt werden>_
 
-Derzeit werden die Elemente noch einzeln und nicht als kombiniertes Widget in den HTML-Code eingefügt. In der Beispielseite hier wird z.B. folgendes angezeigt:
+Derzeit werden die Elemente noch einzeln und nicht als ein kombiniertes Widget in den HTML-Code eingefügt. In der Beispielseite hier wird z.B. folgendes angezeigt:
 
 Links:
 * Umschaltbare svg's mit Hydraulikschema und farbiger Kennzeichnung des aktuellen Betriebszustands (Aus, Heizung, Warmwasser); darauf die aktuellen Messwerte aus dem Regler; klick=vergrößerte Ansicht mit zusätzlichen Beschriftungen.
@@ -54,5 +58,7 @@ Rechts:
 ![Beispiel1](https://user-images.githubusercontent.com/20954551/71661699-5336fb80-2d4f-11ea-9153-201dc349fa5d.png)
 
 ![Beispiel2](https://user-images.githubusercontent.com/20954551/71663900-3d2d3900-2d57-11ea-8353-309e2d9fb924.png)
+
+Weiterentwickelte Form, ca. 1 Jahr später:
 
 ![Beispiel3](https://user-images.githubusercontent.com/20954551/71661880-e40dd700-2d4f-11ea-8eaf-649efa3ac873.png)
