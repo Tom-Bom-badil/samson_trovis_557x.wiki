@@ -64,7 +64,7 @@ Die Trovis 'spricht' RTU - daher ist es wichtig, dass der verwendete USB-/LAN-Ad
 
 Viele Adapter bringen heute bereits auf ihrer Netzwerkseite einen Modbus-TCP-Server mit, der auf der seriellen Seite trotzdem per RTU kommunizieren kann. Der Adapter spielt dann Übersetzer für TCP/RTU. Dies ist aber nicht bei allen Adaptern der Fall. Deshalb: Augen auf beim Adapterkauf.
 
-> Wichtig: Modbus-Geräte werden über eindeutige Adressen angesprochen - z.B. bekommt die Abfragesoftware auf dem PC die Adresse 1, während die Trovis die Adresse 3 hat.<br/><br/>Die höchste verwendbare Adresse an der Trovis ist theoretisch die 255. Diese hat sie auch erstmal nach einem Neustart, bis die tatsächliche Adresse eingestellt wird. In der Praxis funktionieren keine Adressen >247 im Dauerbetrieb. Deshalb läuft meine Trovis mit der Stationsadresse 247, einstellbar über PA6.
+> Wichtig: Modbus-Geräte werden über eindeutige Adressen angesprochen - z.B. bekommt die Abfragesoftware auf dem PC die Adresse 1, während die Trovis die Adresse 3 hat.<br/><br/>Die höchste verwendbare Adresse an der Trovis ist theoretisch die 255. Diese hat sie auch erstmal nach einem Neustart, bis die tatsächliche Adresse eingestellt wird. In der Praxis funktionieren keine Adressen >247 im Dauerbetrieb (so wird z.B. 255 als sogenannte 'Broadcast'-Adresse verwendet, auf die alle Geräte hören). Deshalb läuft meine Trovis mit der Stationsadresse 247, einstellbar über PA6.
 
 _Für Interessierte - gute und tiefergehende Infos zu Modbus [hier](https://www.fernhillsoftware.com/help/drivers/modbus/modbus-protocol.html)_
 
