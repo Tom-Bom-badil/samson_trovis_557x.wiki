@@ -46,7 +46,7 @@ Das Backend und das Admin-Interface sollten jetzt einen Abschnitt "heizung" mit 
 
 # smartVISU
 
-Derzeit werden die Elemente der Browserseite noch einzeln und nicht als ein kombiniertes Widget in den HTML-Code eingefügt. Die verwendeten Bilder sind ein einem separaten Repo hier zu finden (abfotografiert und selbst nachgezeichnet, können daher gern weiterverwendet werden).
+Derzeit werden die Elemente der Browserseite noch einzeln und nicht als ein kombiniertes Widget in den HTML-Code eingefügt. Die verwendeten Bilder sind ein einem [separaten Git Repo](https://github.com/Tom-Bom-badil/sv-simple-layout/tree/main/Rene/pics/heizung) zu finden (abfotografiert und selbst nachgezeichnet, können daher gern weiterverwendet werden).
 
 Auf den folgenden Beispielseiten wird z.B. folgendes angezeigt (alle Bildschirmelemente sind interaktiv):
 
