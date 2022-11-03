@@ -94,7 +94,7 @@
   * [TrovisView](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weiterf%C3%BChrende-Informationen#trovisview)
   * [Firmware-Updater](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weiterf%C3%BChrende-Informationen#firmware-updater)
   * [Apps](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weiterf%C3%BChrende-Informationen#apps)
-[Nützliches](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weiterf%C3%BChrende-Informationen#n%C3%BCtzliches)
+* [Nützliches](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weiterf%C3%BChrende-Informationen#n%C3%BCtzliches)
   * [Zusätzliche Sensoren anschließen](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weiterf%C3%BChrende-Informationen#zus%C3%A4tzliche-sensoren-anschlie%C3%9Fen)
   * [Hinweise zur Programmierung](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weiterf%C3%BChrende-Informationen#hinweise-zur-programmierung)
   * [Troubleshooting](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weiterf%C3%BChrende-Informationen#troubleshooting)
