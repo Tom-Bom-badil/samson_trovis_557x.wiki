@@ -14,15 +14,15 @@ _Tip: Wer es einfach haben möchte, nimmt das fertige [Raspi-Image von Onkelandi
 
 Das Plugin ist mittlerweile fester Bestandteil des shNG Plugin-Repos, wird also automatisch mit allen anderen shNG-Plugins installiert.
 
-Nur die Datei `<plugin-Verzeichnis>/shNG-items/trovis.yaml` muss noch von Hand in das Verzeichnis `/usr/local/smarthome/items` kopiert werden.
+Nur die Datei `<plugin-Verzeichnis>/shNG-items/trovis.yaml` muss noch von Hand in das Verzeichnis `/usr/local/smarthome/items` kopiert werden. Plugin-Verzeichnis (Standard): `/usr/local/smarthome/plugins/trovis_557x`.
 
 ## Installation von Python-Modulen
 
-Als Module verwendet das Plugin serial und modbus:  `sudo pip3 install pyserial pymodbus`.
+Als Module verwendet das Plugin serial und modbus. Installation in der Kommandozeile:  `sudo pip3 install pyserial pymodbus`.
 
 ## Konfiguration des Plugins
 
-Plugin-Verzeichnis (Standard): `/usr/local/smarthome/plugins/trovis_557x`
+Plugin-Verzeichnis (Standard): `/usr/local/smarthome/plugins/trovis_557x`.
 
 Die Informationen aus folgenden beiden Dateien kopieren:
 - `<plugin-Verzeichnis>/shNG-etc/plugin.yaml`: Diese Einträge MÜSSEN zu `/usr/local/smarthome/etc/plugin.yaml` hinzugefügt werden, sonst kann shNG das Plugin nicht ordnungsgemäß laden.
