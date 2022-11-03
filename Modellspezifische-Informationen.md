@@ -29,7 +29,7 @@ Im Handbuch ist leider kein Pinout der Buchse enthalten.
 [Übersicht](https://www.samsongroup.com/document/t55730de.pdf) &nbsp;&nbsp;&nbsp;&nbsp; [Handbuch](https://www.samsongroup.com/document/e55731de.pdf) &nbsp;&nbsp;&nbsp;&nbsp; [Infos Samson](https://www.samsongroup.com/de/produkte-anwendungen/produkte/automationssysteme/5573-1/)
 
 Bestätigte Anbindungen:
-- bisher keine
+- bisher ist nur eine Anbindung über 0..10V bekannt, siehe [hier](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weitere-Anbindungen#loxone)
 
 Im Handbuch ist leider kein Pinout der Buchse enthalten.
 
