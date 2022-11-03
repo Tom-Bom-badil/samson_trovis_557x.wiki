@@ -16,3 +16,4 @@ Die folgende Liste enthält verschiedene Adapter, die in verschiedenen Projekten
 
 # SPS (Speicherprogrammierbare Steuerungen)
 * SIMATIC S7-1200
+* Wago 750-889
