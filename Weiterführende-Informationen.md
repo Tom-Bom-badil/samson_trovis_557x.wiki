@@ -232,6 +232,10 @@ Unbenutzte Sensoreingänge können mit zusätzlichen Sensoren bestückt werden. 
 
 ## Hinweise zur Programmierung
 
+### Liste der Register/Coils
+
+### Schreiben von Registern/Coils
+
 # Troubleshooting
 
 ## Probleme bei simultanem Zugriff
