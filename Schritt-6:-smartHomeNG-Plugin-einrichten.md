@@ -6,7 +6,7 @@ Bitte hab Verständnis dafür, dass hier nicht weiter auf Installation, Konfigur
 
 _Tip: Wer es einfach haben möchte, nimmt das fertige [Raspi-Image von Onkelandi](https://knx-user-forum.de/forum/supportforen/smarthome-py/1365319-smarthomeng-1-6-image-f%C3%BCr-raspberry-pi). Damit lässt sich ein laufendes System samt Visu und allen Plugins in kürzester Zeit aufsetzen._
 
-## Kopieren des Plugins (entfällt per 11-2019)
+## Kopieren des Plugins (Durchstreichung entfällt per 11-2019)
 
 ~~(Dieser Schritt ist nur solange notwendig, bis das Plugin in die offizielle shNG Plugin-Sammlung aufgenommen wurde. Es empfiehlt sich, für das Kopieren Samba auf dem shNG-System einzurichten, da dann einfaches Copy-Paste im Windows Explorer möglich ist - siehe [hier](https://www.smarthomeng.de/user/installation/komplettanleitung_samba.html)).~~
 
