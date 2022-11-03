@@ -25,12 +25,12 @@ Als Module verwendet das Plugin serial und modbus:  `sudo pip3 install pyserial 
 Plugin-Verzeichnis (Standard): `/usr/local/smarthome/plugins/trovis_557x`
 
 Die Informationen aus folgenden beiden Dateien kopieren:
-- `<plugin-Verzeichnis>/shNG-etc/plugin.yaml`: Diese Einträge MÜSSEN zu `/usr/local/smarthome/etc/plugin.yaml` hinzugefügt werden.
+- `<plugin-Verzeichnis>/shNG-etc/plugin.yaml`: Diese Einträge MÜSSEN zu `/usr/local/smarthome/etc/plugin.yaml` hinzugefügt werden, sonst kann shNG das Plugin nicht ordnungsgemäß laden.
 - `<plugin-Verzeichnis>/shNG-etc/logging.yaml`: Diese Einträge KÖNNEN zu `/usr/local/smarthome/etc/logging.yaml` hinzugefügt werden, wenn debug-Logging gewünscht ist. Achtung - es können dann große Logfiles unter /usr/local/smarthome/var/log entstehen!
 
 Sollen Einstellungen wir Port, Baudrate oder Abfrageintervall geändert werden, so erfolgt dies im Abschnitt `Parameters` in der `plugin.yaml` im Plugin-Verzeichnis.
 
-## Items hinzufügen oder entfernen
+## Items (Register, Coils) hinzufügen oder entfernen
 
 Die Datei `/usr/local/smarthome/items/trovis.yaml` enthält alle Item-Definitionen und kann jederzeit erweitert oder gekürzt werden. In der Datei `plugin.yaml` im Plugin-Verzeichnis ist eine detaillierte Beschreibung aller Itemattribute zu finden.
 
