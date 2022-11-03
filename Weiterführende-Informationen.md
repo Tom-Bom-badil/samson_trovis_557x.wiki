@@ -10,16 +10,19 @@ Bei der Anbindung der Trovis ist es wichtig, die verschiedenen Begrifflichkeiten
 
 Über die Jahre hat sich eine Vielzahl von Computerschnittstellen etabliert. Im Zusammenhang mit Trovis-Reglern fallen in diesem Zusammenhang meist folgende Namen: RS232 (=RS232-C), RS485, RS232-TTL (=UART).
 
+![](https://ipc2u.de/upload/medialibrary/bcc/bcc0cb687682ffa1a56e43a9fb695367.jpg)
+
 Schnittstellen unterscheiden sich hinsichtlich der verwendeten Kabel und Signale (z.B. Spannungspegel). Die folgende Übersicht soll das kurz verdeutlichen:
 
 * RS232-C aus den 1960ern - bidirektional; mindestens 3, früher 9..25 Adern, Signalpegel +/- 15V, Kabellänge bis 15m,
 * RS422 aus den 1970ern - bidirektional; 4 Drähte mit +/- 6V und Kabellängen bis >1km,
-* RS485 aus den 1990ern - unidirektional; 2 Drähte mit +/- 0,2V und Kabellängen bis >1km,
-* RS232-TTL aus den 2000ern - bidirektional; 3 Drähte, 'Digital'pegel 0V/+5V und eine Kabellänge bis 50m.
+* RS485 aus den 1990ern - unidirektional; 2 Drähte mit -7/+12V und Kabellängen bis >1km,
+* RS232-TTL aus den 2000ern - bidirektional; 3 Drähte, Digitalpegel 0V/5V oder 0v/3.3V und eine Kabellänge bis 50m.
 
-Wichtig ist, dass man die Trovis an den richtigen Pins der Buchse mit einem Adapter ankabelt, der den erwarteten Signalpegel hat. Deshalb wird ein RS485-Adapter in der Regel auch nicht an an den RS232C-Pins der Trovis-Buchse funktionieren - obwohl moderne RS232-Schnittstellen mittlerweile Signalpegel bis hinunter zu 3V unterstützen, aber eben nicht bis runter auf 0,2V.
+Wichtig ist, dass man die Trovis an den richtigen Pins der Buchse mit einem Adapter ankabelt, der den erwarteten Signalpegel und das erwartete Signalverhalten hat. Deshalb wird ein RS485-Adapter in der Regel auch nicht an an den RS232C-Pins der Trovis-Buchse funktionieren.
 
-_Anmerkung: Zwischen den verschiedenen Schnittstellen gibt es natürlich auch entsprechende Umsetzer, z.B. [sowas hier](https://www.amazon.de/dp/B08XLT21S6/ref=sspa_dk_detail_2)._
+_Anmerkung 1: Zwischen den verschiedenen Schnittstellen gibt es natürlich auch entsprechende Umsetzer, z.B. [sowas hier](https://www.amazon.de/dp/B08XLT21S6/ref=sspa_dk_detail_2)._
+_Anmerkung 2: [Hier](https://ipc2u.de/artikel/wissenswertes/die-hauptunterschiede-zwischen-rs-232-rs-422-und-rs-485/) weiterführende Erklärungen, falls gewünscht._
 
 ## Schnittstelle II (im Computer)
 
