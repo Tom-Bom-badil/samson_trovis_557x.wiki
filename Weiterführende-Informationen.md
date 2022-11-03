@@ -25,8 +25,6 @@ _Anmerkung: Zwischen den verschiedenen Schnittstellen gibt es natürlich auch en
 
 Um die Trovis abzufragen, benötigt man einen Computer (PC, Raspi, virtuelle Maschine auf einem NAS etc). Die darauf laufende Software erhält ihre Daten von der Trovis, indem sie über eine 'physikalische' Schnittstelle des Computers kommuniziert (USB, Netzwerk - das, wo der Stecker reinkommt).
 
-_ToDo Erklärung virtuelle Schnittstelle _
-
 Eine Ausnahme vom oben gesagten bilden ESP's (früher nannte man die Dinger schlicht 'Ein-Chip-Mikrorechner'). Die Firmware dieser Geräte (z.B. Tasmota, ESPEasy, Eigenbau-Firmware) hat häufig einen eingebauten Webserver, so man Daten auch über einen normalen Webbrowser abfragen kann. Hinzu kommt, dass die Firmware meist auch das direkte Senden von Daten aus dem ESP heraus unterstützt (z.B. über das verbreitete MQTT-Protokoll). ESP's verfügen über eine serielle TTL-Schnittstelle mit RxD und TxD, über die sie auch anfangs ihre Firmware erhalten ('flashen'). Daher können Sie direkt an die Trovis angeschlossen werden. Auf der anderen Seite haben sie meist auch WLAN mit an Bord - so können sie sehr einfach in das Netzwerk eingebunden werden.
 
 ## Protokoll (Modbus RTU vs. TCP)
@@ -59,9 +57,13 @@ Viele Adapter bringen heute bereits auf ihrer Netzwerkseite einen Modbus-TCP-Ser
 Für Interessierte - gute und tiefergehende Infos zu Modbus hier:<br/>
 https://www.fernhillsoftware.com/help/drivers/modbus/modbus-protocol.html<br/>
 
-## socat, mbusd (Linux), VCom (Windows)
+## Virtuelle Schnittstellen
 
---> ToDO - Sektion in Bearbeitung, bitte ignorieren
+_ToDo Erklärung virtuelle Schnittstelle _
+
+### socat (Linux)
+
+### mbusd (Linux)
 
 **mbusd Installation**
 
@@ -188,33 +190,32 @@ systemctl enable mbusd@trovis.service
 
 
 Test:
-
 systemctl start mbusd@trovis.service
 systemctl status mbusd@trovis.service 
 
+### VCom (Windows)
+ToDo
 
+# Software
 
-
-_ToDo_
-
-# TrovisView
+## TrovisView
 Die Standardsoftware von Samson findet man [hier](https://www.samsongroup.com/de/service-support/downloads/trovis-view/). **Achtung** - nicht gleich den ersten Link anklicken, sondern nach unten zu "Regler und Automationssysteme" scrollen und den Tab "Trovis 5500" auswählen.
 
 Die Mindestanforderungen für TrovisView sowie die unterstützten Adapter stehen [hier](https://www.samsongroup.com/document/t66610de.pdf). Der Hersteller der Adapter verkauft nach telefonischer Auskunft nicht an Privatpersonen - daher ist der Weg über die serielle Schnittstelle für 'Privatiers' der einzige, um den Regler per TrovisView sowie mit anderer Software auszulesen.
 
 Verwirrend ist [diese Information](https://www.kt-elektronik.de/n1/pdf/KTUSB/EB_11995_USB-CO3_DE007.pdf#page=4) (Seite 4) - offensichtlich ist es doch möglich, die 5575 mit Updates zu versehen und die Werte des Reglers über TrovisView auszulesen. Nur eben nicht über Modbus - es scheint der Gerätebus hierfür verwendet zu werden.
 
-# Geräte-Updates
+## Firmware-Updater
 Mittlerweile bietet Samson auch öffentlich Firmware-Updates an. Dazu auf die Seite des [Reglers](https://www.samsongroup.com/de/produkte-anwendungen/produkte/automationssysteme) gehen - unter 'Downloads' findet sich sowohl das Update-Tool als auch die aktuelle Firmware. Die Einstellungen im Update-Tool entsprechen denen in TrovisView.
 
-
-
-# Apps
+## Apps
 _--> ToDo_<br/>
 55Home (Nur Android)    https://play.google.com/store/apps/details?id=de.kt_elektronik.home<br/>
 55Pro (iOS, Android) https://apps.apple.com/de/app/55mobile/id943003351, https://play.google.com/store/apps/details?id=kt.ffMobile<br/>
 
-# Zusätzliche Sensoren anschließen
+# Nützliches
+
+## Zusätzliche Sensoren anschließen
 
 Unbenutzte Sensoreingänge können mit zusätzlichen Sensoren bestückt werden. Versuche haben gezeigt, dass die Trovis auch die Messwerte der nicht aktivierten Sensoren vorhält.
 
@@ -229,7 +230,7 @@ Unbenutzte Sensoreingänge können mit zusätzlichen Sensoren bestückt werden. 
 
 ![Bild](https://user-images.githubusercontent.com/20954551/199360572-21fec8e3-ea48-4c64-bf19-49b7fb195d6d.jpg)
 
-# Hinweise zur Programmierung
+## Hinweise zur Programmierung
 
 # Troubleshooting
 
