@@ -20,11 +20,11 @@ Das Projekt besteht aus 2 Teilen:
 
 Grundsätzlich verfügen die Regler -je nach Modell- über verschiedene Schnittstellen:
 
-* Einen Gerätebus (vermutlich HART®) zur Kommunikation mit einem Leitsystem,
-* einen Zählerbus (m-Bus) für einen oder mehrere Wärmemengenzähler,
-* einen Systembus (RS232-C mit Modbus RTU), z.B. zur Kommunikation mit TrovisView.
+* einen Gerätebus (vermutlich RS485 mit HART®-Protokoll) zur Kommunikation mit einem Leitsystem,
+* einen Zählerbus (M-Bus) für einen oder mehrere Wärmemengenzähler,
+* einen Systembus (RS232 mit Protokoll Modbus RTU), z.B. zur Kommunikation mit TrovisView.
 
-In diesem Projekt wird der Systembus verwendet, um sogenannte "Register" (16-bit Speicherplätze, engl. Parameters --> PA1..n) und "Schalter" (Einzelbits, engl. Coils --> CO1..n) mit den vorhandenen Einstellungen und Betriebswerten in regelmäßigen Intervallen auszulesen.
+In diesem Projekt wird der Systembus verwendet, um über Modbus sogenannte "Register" (16-bit Speicherplätze, engl. Parameters --> PA1..n) und "Schalter" (Einzelbits, engl. Coils --> CO1..n) mit den vorhandenen Einstellungen und Betriebswerten in regelmäßigen Intervallen auszulesen.
 
 # Was wird benötigt, und was kostet das?
 
