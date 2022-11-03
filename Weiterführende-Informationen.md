@@ -69,7 +69,14 @@ Das ganze funktioniert natürlich nur, wenn auch der Rechner mit mbusd läuft - 
 [Installation](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/mbusd-Installation)
 
 ### VCom (Windows)
-todo
+
+Auch die Linux-Fraktion hat festgestellt - es nützt alles nichts, die wichtigste Software für die Trovis (TrovisView, Firmware-Updater) läuft unter Windows. Hier kommt das kommerzielle Programm VCom des Herstellers USRIOT in's Spiel. Die gute Nachricht: Das Programm ist frei verfügbar.
+
+VCom erstellt sucht nach verfügbaren, bekannten USRIOT Apdatern im Netzwerk und erstellt für diese eine virtuelle Schnittstelle COMx:. Das Verfahren ist bereits [weiter vorn](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-3:-Virtuelle-Schnittstelle-einrichten#f%C3%BCr-lan-wifi-adapter) hier im Wiki beschrieben (im Beispielbild werden meine beiden Adapter für die Trovis (RS323TTL) und meine Helios KWL (RS485) gezeigt):
+
+![](https://user-images.githubusercontent.com/20954551/62521374-d51e0980-b82f-11e9-9d68-c54a58225f40.png)
+
+Der einzige Nachteil: Man weiß nie, was da eigentlich nach 'draußen' kommuniziert wird. Deshalb läuft VCom bei mir auf einer VM, die von/nach draußen durch die Firewall komplett geblockt wird.
 
 ## Protokoll (Modbus RTU vs. TCP)
 
