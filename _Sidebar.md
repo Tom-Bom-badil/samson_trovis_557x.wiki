@@ -88,5 +88,6 @@
 * Geräte-Updates
 * TrovisView
 * Zusätzliche Sensoren anschließen
+* Troubleshooting
 
 ## [Aktualisierungen](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Aktualisierte-Informationen)
