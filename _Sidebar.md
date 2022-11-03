@@ -25,13 +25,15 @@
 * [Linux / Bordmittel](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-5:-Erster-Test-von-Kabel-und-Adapter#linux-mit-bordmitteln)
 
 ## [Schritt 6 - Smarthome](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-6:-Smarthome-Anbindung)
+
 * [smarthomeNG](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-6:-Smarthome-Anbindung#smarthomeng)
-    ** [Grundeinrichtung](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-6:-Smarthome-Anbindung#kopieren-des-plugins)
-    ** [Plugin kopieren](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-6:-Smarthome-Anbindung#kopieren-des-plugins)
-    ** [Python-Module](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-6:-Smarthome-Anbindung#installation-von-notwendigen-python-modulen)
-    ** [Konfiguration](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-6:-Smarthome-Anbindung#konfiguration-des-plugins)
-    ** [Zusätzliche Items](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-6:-Smarthome-Anbindung#items-register-coils-hinzuf%C3%BCgen-oder-entfernen)
-    ** [Neustart](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-6:-Smarthome-Anbindung#neustart)
+
+  ** [Grundeinrichtung](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-6:-Smarthome-Anbindung#kopieren-des-plugins)
+  ** [Plugin kopieren](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-6:-Smarthome-Anbindung#kopieren-des-plugins)
+  ** [Python-Module](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-6:-Smarthome-Anbindung#installation-von-notwendigen-python-modulen)
+  ** [Konfiguration](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-6:-Smarthome-Anbindung#konfiguration-des-plugins)
+  ** [Zusätzliche Items](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-6:-Smarthome-Anbindung#items-register-coils-hinzuf%C3%BCgen-oder-entfernen)
+  ** [Neustart](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-6:-Smarthome-Anbindung#neustart)
 * xx
 
 
