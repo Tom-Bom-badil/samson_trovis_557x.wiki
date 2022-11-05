@@ -1,7 +1,7 @@
 Die folgende Liste enthält verschiedene Adapter, die in verschiedenen Projekten erfolgreich getestet wurden.
 
 # LAN/WLAN
-* [USR-TCP232-T2](https://www.usriot.com/products/serial-ttl-to-ethernet-module.html)
+* [USR-TCP232-T2](https://www.usriot.com/products/serial-ttl-to-ethernet-module.html)<br/>Standardadapter aus diesem Projekt, der häufig verwendet wird.<br/>Spannungsversorgung 5V direkt von der Trovis.
 * [USR-K7](https://www.pusr.com/products/ethernet-to-uart-modules-usr-k7.html)<br/>Schön klein, mit TCP/RTU Umsetzer, aber Achtung<br/>- sehr kleine Pins mit 2,03 statt 2,54mm Abstand. Lötkenntnisse empfohlen,<br/>- Versorgungsspannung 3,3V, Widerstand vorsehen.<br/> Anleitung folgt.
 * [USR-DR301 (Hutschiene)](https://www.pusr.com/products/din-rail-rs232-to-ethernet-converters-usr-dr301.html)
 * [Elfin-EE10](http://www.hi-flying.com/elfin-ee10-elfin-ee11)
