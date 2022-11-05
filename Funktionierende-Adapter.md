@@ -1,4 +1,4 @@
-Die folgende Liste enthält verschiedene Adapter, die in verschiedenen Projekten erfolgreich getestet wurden.
+Die folgende Liste enthält verschiedene Adapter, die in verschiedenen Projekten getestet wurden.
 
 # LAN/WLAN
 * [USR-TCP232-T2](https://www.usriot.com/products/serial-ttl-to-ethernet-module.html)<br/>Standardadapter aus diesem Projekt, der häufig verwendet wird.<br/>Spannungsversorgung 5V direkt von der Trovis.
