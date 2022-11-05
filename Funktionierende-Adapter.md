@@ -2,7 +2,7 @@ Die folgende Liste enthält verschiedene Adapter, die in verschiedenen Projekten
 
 # LAN/WLAN
 * [USR-TCP232-T2](https://www.usriot.com/products/serial-ttl-to-ethernet-module.html)
-* [USR-K7](https://www.pusr.com/products/ethernet-to-uart-modules-usr-k7.html)<br/>Schön klein, mit TCP/RTU Umsetzer, aber Achtung - sehr kleine Pins mit 2,03 statt 2,54mm Abstand. Lötkenntnisse empfohlen, Anleitung folgt.
+* [USR-K7](https://www.pusr.com/products/ethernet-to-uart-modules-usr-k7.html)<br/>Schön klein, mit TCP/RTU Umsetzer, aber Achtung<br/>- sehr kleine Pins mit 2,03 statt 2,54mm Abstand. Lötkenntnisse empfohlen,<br/>- Versorgungsspannung 3,3V, Widerstand vorsehen.<br/> Anleitung folgt.
 * [USR-DR301 (Hutschiene)](https://www.pusr.com/products/din-rail-rs232-to-ethernet-converters-usr-dr301.html)
 * [Elfin-EE10](http://www.hi-flying.com/elfin-ee10-elfin-ee11)
 
