@@ -19,6 +19,9 @@ Benjamin Hanke hat auf [seiner Webseite](https://benjaminhanke.de/baublog/techni
 
 Ein Forums-Thread zur seriellen Anbindung findet sich [hier](https://www.loxforum.com/forum/german/software-konfiguration-programm-und-visualisierung/277627-samson-trovis-5578-via-modbus-rtu).
 
+## ioBroker
+https://forum.iobroker.net/topic/43672/trovis-5573-1
+
 ## openHAB
 Lorem ipsum ...
 
