@@ -7,7 +7,7 @@ Die folgende Liste enthält RS232-Adapter, die in verschiedenen Projekten getest
 * [Elfin-EE10](http://www.hi-flying.com/elfin-ee10-elfin-ee11)<br/>(warte auf Rückmeldung)
 
 # USB
-* AZDelivery FT232RL
+* AZDelivery FT232RL :thumbsup:<br/>Ebenfalls in diesem Projekt getestet, siehe Beschreibung.
 * Waveshare USB to RS232/485/TTL
 
 # ESP's (Espressif 'System on a chip' Platform)
