@@ -115,7 +115,7 @@ Viele Adapter bringen heute bereits auf ihrer Netzwerkseite einen Modbus-TCP-Ser
 
 > Wichtig: Modbus-Geräte werden über eindeutige Adressen angesprochen - z.B. bekommt die Abfragesoftware auf dem PC die Adresse 1, während die Trovis die Adresse 3 hat.<br/><br/>Die höchste verwendbare Adresse an der Trovis ist theoretisch die 255. Diese hat sie auch erstmal nach einem Neustart, bis die tatsächliche Adresse eingestellt wird. In der Praxis funktionieren keine Adressen >247 im Dauerbetrieb (so wird z.B. 255 als sogenannte 'Broadcast'-Adresse verwendet, auf die alle Geräte hören). Deshalb läuft meine Trovis mit der Stationsadresse 247, einstellbar über PA6.
 
-_Für Interessierte - gute und tiefergehende Infos zu Modbus [hier](https://www.fernhillsoftware.com/help/drivers/modbus/modbus-protocol.html), [hier](https://www.modbustools.com/modbus.html) und [hier](https://www.simplymodbus.ca/FC04.htm)._
+_Für Interessierte - gute und tiefergehende Infos zu Modbus [hier](https://www.fernhillsoftware.com/help/drivers/modbus/modbus-protocol.html), [hier](https://www.modbustools.com/modbus.html), [hier](https://www.simplymodbus.ca/FC04.htm) und [hier](https://www.wut.de/e-57www-04-apde-000.php)._
 
 # Software
 
