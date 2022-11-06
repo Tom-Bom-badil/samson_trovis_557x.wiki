@@ -15,5 +15,5 @@ Die folgende Liste enthält RS232-Adapter, die in verschiedenen Projekten getest
 * ESP Wemos D1
 
 # SPS (Speicherprogrammierbare Steuerungen)
-* SIMATIC S7-1200
-* Wago 750-889
+* SIMATIC S7-1200 :thumbsup:
+* [Wago 750-889](https://www.sps-forum.de/threads/modbus-rtu-750-889-trovis-5579.97677/) :thumbsup:
