@@ -8,11 +8,11 @@ Die folgende Liste enthält RS232-Adapter, die in verschiedenen Projekten getest
 
 # USB
 * AZDelivery FT232RL :thumbsup:<br/>Ebenfalls in diesem Projekt getestet, siehe Beschreibung.
-* Waveshare USB to RS232/485/TTL
+* Waveshare USB to RS232/485/TTL :thumbsup:
 
 # ESP's (Espressif 'System on a chip' Platform)
-* ESP-01
-* ESP Wemos D1
+* ESP-01 :thumbsup:
+* ESP Wemos D1 :thumbsup:
 
 # SPS (Speicherprogrammierbare Steuerungen)
 * [SIMATIC S7-1200](https://www.mikrocontroller.net/topic/346223?page=1#4084755) :thumbsup:
