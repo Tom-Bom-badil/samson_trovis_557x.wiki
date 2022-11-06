@@ -15,11 +15,12 @@ Programmierbare SPS mit 17 Universaleingängen, 12 Relaisausgängen und Modbus.
 
 Bestätigte Anbindungen:
 
-- [5573-0001](https://github.com/Tom-Bom-badil/samson_trovis_557x/issues/3#issuecomment-1298158510) (ESP, [Wemos D1 Mini](https://www.wemos.cc/en/latest/d1/d1_mini.html), seitlich, 3->TxD, 6->RxD, 7->GND, 2->+5V)
-- [5573-0001](https://github.com/Tom-Bom-badil/samson_trovis_557x/issues/3#issuecomment-1298450003) (USB, [Waveshare USB TO RS232/485/TTL](https://www.waveshare.com/usb-to-rs232-485-ttl.htm), seitliche Buchse 1->RxD 7->GND 8->TxD)
-- [5573-0001](https://github.com/Tom-Bom-badil/samson_trovis_557x/issues/3#issuecomment-1298498195) (LAN, [USRIOT USR-TCP232-T2](https://www.pusr.com/products/serial-to-ethernet-converter-modules-usr-tcp232-t2.html), seitlich, 1->TxD, 8->RxD, 7->GND, 2->+5V)
+- [5573-001](https://github.com/Tom-Bom-badil/samson_trovis_557x/issues/3#issuecomment-1298158510) (ESP, [Wemos D1 Mini](https://www.wemos.cc/en/latest/d1/d1_mini.html), seitlich, 3->TxD, 6->RxD, 7->GND, 2->+5V)
+- [5573-001](https://github.com/Tom-Bom-badil/samson_trovis_557x/issues/3#issuecomment-1298450003) (USB, [Waveshare USB TO RS232/485/TTL](https://www.waveshare.com/usb-to-rs232-485-ttl.htm), seitliche Buchse 1->RxD 7->GND 8->TxD)
+- [5573-001](https://github.com/Tom-Bom-badil/samson_trovis_557x/issues/3#issuecomment-1298498195) (LAN, [USRIOT USR-TCP232-T2](https://www.pusr.com/products/serial-to-ethernet-converter-modules-usr-tcp232-t2.html), seitlich, 1->TxD, 8->RxD, 7->GND, 2->+5V)
+- [5573-001](https://github.com/Tom-Bom-badil/samson_trovis_557x/issues/3#issuecomment-1303832653) (Raspi seriell, seitlich, 1->TxD(Pi), 8->RxD(Pi), 7->GND,)
 
-Achtung - die 2. und 3. Beschaltung weicht von der hier im Wiki unter 'Kabel' gezeigten ab!<br/>
+Achtung - die Beschaltungen weichen von der hier im Wiki unter 'Kabel' gezeigten ab!<br/>
 Im Handbuch ist leider kein Pinout der Buchse enthalten.
 
 
