@@ -5,8 +5,11 @@ Ich habe mich in die Trovis-Thematik eingearbeitet, um den Regler in mein besteh
 ## ESP (esplink, FHEM Template)
 Vielen Dank an @BOFHELL - Beschreibung des Setup's siehe [hier](https://github.com/Tom-Bom-badil/samson_trovis_557x/issues/3#issuecomment-1298158510).
 
-## ESP (Tasmota, MQTT)
-Lorem ipsum ...
+## ESP (Tasmota MQTT)
+Vielen Dank an @TheChatty - Auslesen von wichtigen Daten der Trovis.
+Bei Bedarf kann auf dem ESP ein Modbus TCP/RTU Gateway gestartet werden, über das sich dann TrovisView verbinden kann.
+Projektbeschreibung und Aufbau [hier](https://github.com/TheChatty/SmartESPatMax).
+Original ModbusBridge Projekt der Entwickler [hier](https://github.com/arendst/Tasmota/issues/9586), Doku [hier](https://tasmota.github.io/docs/Modbus-Bridge/). Zugehöriges Konfigurationsscript [hier](https://tasmota.github.io/docs/Smart-Meter-Interface/).
 
 ## NodeRed
 https://www.mikrocontroller.net/topic/346223?page=1#6056058
