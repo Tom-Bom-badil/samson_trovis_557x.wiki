@@ -5,7 +5,7 @@ Die folgende Liste enthält RS232-Adapter, die in verschiedenen Projekten getest
 * [USR-K7](https://www.pusr.com/products/ethernet-to-uart-modules-usr-k7.html) :thumbsup:<br/>Schön klein, mit TCP/RTU Umsetzer, aber Achtung:<br/>- sehr kleine Pins mit 2,03 statt 2,54mm Abstand. Lötkenntnisse empfohlen,<br/>- Versorgungsspannung 3.0-3.6V 130mA, extra Spannungsversorgung erforderlich.<br/> Anleitung folgt, arbeite gerade an dem Adapter.
 * [USR-DR301 (Hutschiene)](https://www.pusr.com/products/din-rail-rs232-to-ethernet-converters-usr-dr301.html)<br/>(warte auf Rückmeldung)
 * [Elfin-EE10](http://www.hi-flying.com/elfin-ee10-elfin-ee11)<br/>(warte auf Rückmeldung)
-* USR-TCP232-E2<br/>bestellt, Infos folgen in Kürze
+* USR-TCP232-E2<br/>Bestellt, Infos folgen in Kürze
 
 # USB
 * AZDelivery FT232RL :thumbsup:<br/>Ebenfalls in diesem Projekt getestet, siehe Beschreibung.
