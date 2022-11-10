@@ -8,8 +8,8 @@ Die folgende Liste enthält RS232-Adapter, die in verschiedenen Projekten getest
 * USR-TCP232-E2<br/>Bestellt, Infos folgen in Kürze
 
 # USB
-* [FT232RL](https://www.az-delivery.de/products/ftdi-adapter-ft232rl?variant=36542809426) :thumbsup:<br/>Der erste Adapter, der von mir erfolgreich an der Trovis getestet wurde.
-* Waveshare USB to RS232/485/TTL :thumbsup:
+* [FT232RL (RS232, AZDelivery)](https://www.az-delivery.de/products/ftdi-adapter-ft232rl?variant=36542809426) :thumbsup:<br/>Der erste Adapter, der von mir erfolgreich an der Trovis getestet wurde.<br/>Im Grunde genau der Billig-Adapter, der für die Programmierung von ESP's verwendet wird.
+* [FT232RL/CH343G (Waveshare)](https://www.waveshare.com/usb-to-rs232-485-ttl.htm) :thumbsup:
 
 # ESP's (Espressif 'System on a chip' Platform)
 * ESP-01 :thumbsup:
