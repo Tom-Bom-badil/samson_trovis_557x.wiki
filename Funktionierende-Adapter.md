@@ -1,5 +1,7 @@
 Die folgende Liste enthält RS232-Adapter, die in verschiedenen Projekten getestet wurden.
 
+> Sollte in dieser Liste etwas fehlen, unvollständig oder falsch sein, bitte [hier](https://github.com/Tom-Bom-badil/samson_trovis_557x/issues/3) eine Kurzbeschreibung posten - vielen Dank!
+
 # LAN/WLAN
 * [USR-TCP232-T2](https://www.usriot.com/products/serial-ttl-to-ethernet-module.html) :thumbsup:<br/>Der Standardadapter in diesem Projekt, der häufig verwendet wird.<br/>Spannungsversorgung 5V direkt von der Trovis.
 * [USR-K7](https://www.pusr.com/products/ethernet-to-uart-modules-usr-k7.html) :thumbsup: :wrench:<br/>Schön klein, mit TCP/RTU Umsetzer, aber Achtung:<br/>- sehr kleine Pins mit 2,03 statt 2,54mm Abstand. Lötkenntnisse empfohlen,<br/>- Versorgungsspannung 3.0-3.6V 130mA, extra Spannungsversorgung erforderlich.<br/> Anleitung folgt, arbeite gerade an dem Adapter.
@@ -12,8 +14,8 @@ Die folgende Liste enthält RS232-Adapter, die in verschiedenen Projekten getest
 * [FT232RL/CH343G (Waveshare)](https://www.waveshare.com/usb-to-rs232-485-ttl.htm) :thumbsup:
 
 # ESP's (Espressif 'System on a chip' Platform)
-* ESP-01 :thumbsup:
-* ESP Wemos D1 :thumbsup:
+* [ESP-01](https://www.mikrocontroller.net/topic/346223?page=1#6456274) :thumbsup:
+* [Wemos D1](https://github.com/Tom-Bom-badil/samson_trovis_557x/issues/3#issuecomment-1298158510) :thumbsup:
 
 # SPS (Speicherprogrammierbare Steuerungen)
 * [SIMATIC S7-1200](https://www.mikrocontroller.net/topic/346223?page=1#4084755) :thumbsup:
