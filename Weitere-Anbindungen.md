@@ -10,7 +10,7 @@ Ich habe mich in die Trovis-Thematik eingearbeitet, um den Regler in mein besteh
 * Eine weitere Anbindung über das bestehende FHEM-Trovis5576-Modul von @Reinerlein ist [hier](https://github.com/Tom-Bom-badil/samson_trovis_557x/issues/3#issuecomment-1298502301) umrissen (danke an @OevreFlataeker).
 
 ## Tasmota / MQTT (ESP)
-* Vielen Dank an @TheChatty - Auslesen und Setzen von wichtigen Daten der Trovis über Tasmota. Bei Bedarf kann auf dem ESP ein Modbus TCP/RTU Gateway gestartet werden, über das sich sogar TrovisView verbinden kann. Projektbeschreibung und Aufbau [hier](https://github.com/TheChatty/SmartESPatMax). Original ModbusBridge-Projekt der Entwickler [hier](https://github.com/arendst/Tasmota/issues/9586), Doku [hier](https://tasmota.github.io/docs/Modbus-Bridge/). Zugehöriges Konfigurationsscript [hier](https://tasmota.github.io/docs/Smart-Meter-Interface/).
+* Vielen Dank an @TheChatty, der den Tasmota-Programmierer von der Notwendigkeit einer Modbus Bridge überzeugt hat - das Auslesen und Setzen von wichtigen Daten der Trovis ist damit möglich. Bei Bedarf kann auf dem ESP ein Modbus TCP/RTU Gateway gestartet werden, über das sich sogar TrovisView verbinden kann. Projektbeschreibung und Aufbau [hier](https://github.com/TheChatty/SmartESPatMax). Original ModbusBridge-Projekt der Entwickler [hier](https://github.com/arendst/Tasmota/issues/9586), Doku [hier](https://tasmota.github.io/docs/Modbus-Bridge/). Zugehöriges Konfigurationsscript [hier](https://tasmota.github.io/docs/Smart-Meter-Interface/).
 
 ## NodeRed
 * Matthias A. (@mattt) zeigt [hier](https://www.mikrocontroller.net/topic/346223?page=1#6056058) seine Anbindung an NodeRed - danke!
