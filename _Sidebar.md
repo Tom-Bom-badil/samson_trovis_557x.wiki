@@ -60,19 +60,18 @@
 * [KNX](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Funktionierende-Adapter#knx)<br/>
   Masifi Modbus Gateway
 
-
-
 ## [Funktionierende Anbindungen](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weitere-Anbindungen)
-* [ESP (esplink, FHEM Template)](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weitere-Anbindungen#esp-esplink-fhem-template)
-* ESP (Tasmota, MQTT)
-* NodeRed
-* FHEM (Modul)
-* FHEM (Template)
-* Loxone
-* openHAB
-* KNX (Masifi Gateway)
-* SIMATIC S7
-
+* [smarthomeNG]()
+* [FHEM]()
+* [Tasmota/MQTT]()
+* [NodeRed]()
+* [HomeAssistant]()
+* [Loxone]()
+* [ioBroker]()
+* [KNX]()
+* [SIMATIC Step7]()
+* [Wago CODESYS]()
+* [openHAB]()
 
 ## [Modellspezifische Informationen](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Modellspezifische-Informationen)
 [5571](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Modellspezifische-Informationen#5571), [5573](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Modellspezifische-Informationen#5573), [5573-1](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Modellspezifische-Informationen#5573-1), [5576](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Modellspezifische-Informationen#5576), [5578](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Modellspezifische-Informationen#5578), [5578-E](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Modellspezifische-Informationen#5578-e), [5579](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Modellspezifische-Informationen#5579)
