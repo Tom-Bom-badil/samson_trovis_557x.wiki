@@ -57,7 +57,7 @@
   * ESP-01, Wemos D1
 * [SPS](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Funktionierende-Adapter#sps-speicherprogrammierbare-steuerungen)
   * [S7 1200](https://www.mikrocontroller.net/topic/346223?page=1#4084755), [Wago 750-889](https://www.sps-forum.de/threads/modbus-rtu-750-889-trovis-5579.97677)
-* [KNX] 
+* [KNX] (https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Funktionierende-Adapter#knx)
   * Masifi Modbus Gateway
 
 
