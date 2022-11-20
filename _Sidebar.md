@@ -37,7 +37,7 @@
 
 <br/>
 
-## Info-Sammlung
+## Anhang: Info-Sammlung
 
 <br/>
 
