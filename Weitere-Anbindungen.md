@@ -2,16 +2,16 @@ Ich habe mich in die Trovis-Thematik eingearbeitet, um den Regler in mein besteh
 
 > Sollte in dieser Liste etwas fehlen, bitte [hier](https://github.com/Tom-Bom-badil/samson_trovis_557x/issues/3) eine Kurzbeschreibung posten, vielen Dank!
 
-## smarthomeNG (dieses Projekt)
-Die Projektbeschreibung startet [hier](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki#wozu-dieses-projekt).
+# smarthomeNG (dieses Projekt)
+* Die Projektbeschreibung startet [hier](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki#wozu-dieses-projekt).
 
 ## FHEM
-[Hier](https://github.com/Tom-Bom-badil/samson_trovis_557x/issues/3#issuecomment-1298158510) ein ESP-Projekt mit esplink und FHEM-Template, danke an @BOFHELL.
+* [Hier](https://github.com/Tom-Bom-badil/samson_trovis_557x/issues/3#issuecomment-1298158510) ein ESP-Projekt mit esplink und FHEM-Template, danke an @BOFHELL.
 
-Eine weitere Anbindung über das FHEM-Trovis5576-Modul von Reinerlein ist [hier](https://github.com/Tom-Bom-badil/samson_trovis_557x/issues/3#issuecomment-1298502301) umrissen (danke an @OevreFlataeker).
+* Eine weitere Anbindung über das FHEM-Trovis5576-Modul von Reinerlein ist [hier](https://github.com/Tom-Bom-badil/samson_trovis_557x/issues/3#issuecomment-1298502301) umrissen (danke an @OevreFlataeker).
 
 ## Tasmota / MQTT (ESP)
-Vielen Dank an @TheChatty - Auslesen von wichtigen Daten der Trovis.<br/>
+* Vielen Dank an @TheChatty - Auslesen von wichtigen Daten der Trovis.<br/>
 Bei Bedarf kann auf dem ESP ein Modbus TCP/RTU Gateway gestartet werden, über das sich dann TrovisView verbinden kann.<br/>
 Projektbeschreibung und Aufbau [hier](https://github.com/TheChatty/SmartESPatMax).<br/>
 Original ModbusBridge Projekt der Entwickler [hier](https://github.com/arendst/Tasmota/issues/9586), Doku [hier](https://tasmota.github.io/docs/Modbus-Bridge/). Zugehöriges Konfigurationsscript [hier](https://tasmota.github.io/docs/Smart-Meter-Interface/).
