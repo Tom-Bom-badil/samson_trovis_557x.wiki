@@ -35,16 +35,9 @@
 * [smartVISU-Beispielseite](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-6:-Smarthome-Anbindung#smartvisu)
 
 <br/>
-<br/>
-<br/>
-
 ---
----
----
-
-
-## ab hier in Bearbeitung, Infos unvollständig!
 <br/>
+# Info-Sammlung
 <br/>
 
 ## [Funktionierende Adapter](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Funktionierende-Adapter)
@@ -61,22 +54,25 @@
   Masifi Modbus Gateway
 
 ## [Funktionierende Anbindungen](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weitere-Anbindungen)
-* [smarthomeNG]()
-* [FHEM]()
-* [Tasmota/MQTT]()
-* [NodeRed]()
-* [HomeAssistant]()
-* [Loxone]()
-* [ioBroker]()
-* [KNX]()
-* [SIMATIC Step7]()
-* [Wago CODESYS]()
-* [openHAB]()
+
+* [smarthomeNG](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weitere-Anbindungen#smarthomeng-dieses-projekt)
+* [FHEM](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weitere-Anbindungen#fhem)
+* [Tasmota/MQTT](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weitere-Anbindungen#tasmota--mqtt-esp)
+* [NodeRed](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weitere-Anbindungen#nodered)
+* [HomeAssistant](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weitere-Anbindungen#homeassistant)
+* [Loxone](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weitere-Anbindungen#loxone)
+* [ioBroker](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weitere-Anbindungen#iobroker)
+* [KNX](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weitere-Anbindungen#knx-masifi-gateway)
+* [SIMATIC Step7](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weitere-Anbindungen#simatic-step7)
+* [Wago CODESYS](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weitere-Anbindungen#wago-codesys)
+* [openHAB](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weitere-Anbindungen#openhab)
 
 ## [Modellspezifische Informationen](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Modellspezifische-Informationen)
+
 [5571](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Modellspezifische-Informationen#5571), [5573](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Modellspezifische-Informationen#5573), [5573-1](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Modellspezifische-Informationen#5573-1), [5576](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Modellspezifische-Informationen#5576), [5578](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Modellspezifische-Informationen#5578), [5578-E](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Modellspezifische-Informationen#5578-e), [5579](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Modellspezifische-Informationen#5579)
 
 ## [Weiterführende Informationen](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weiterf%C3%BChrende-Informationen)
+
 * [Begriffe](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weiterf%C3%BChrende-Informationen#begriffe)
   * [Schnittstelle I - Trovis](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weiterf%C3%BChrende-Informationen#schnittstelle-i-an-der-trovis---das-was-in-der-buchse-drin-ist)
   * [Schnittstelle II - PC/Raspi](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weiterf%C3%BChrende-Informationen#schnittstelle-ii-im-computer)
@@ -94,4 +90,5 @@
     * [Schreiben von Registern/Coils](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weiterf%C3%BChrende-Informationen#schreiben-von-registerncoils)
   * [Troubleshooting](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weiterf%C3%BChrende-Informationen#troubleshooting)
     * [Mehrfachzugriff](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weiterf%C3%BChrende-Informationen#probleme-bei-simultanem-zugriff)
-## [Aktualisierungen](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Aktualisierte-Informationen)
+
+## [Aktualisierungen/internes](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Aktualisierte-Informationen)
