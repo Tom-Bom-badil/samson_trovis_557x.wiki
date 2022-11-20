@@ -75,7 +75,7 @@
 
 [5571](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Modellspezifische-Informationen#5571), [5573](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Modellspezifische-Informationen#5573), [5573-1](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Modellspezifische-Informationen#5573-1), [5576](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Modellspezifische-Informationen#5576), [5578](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Modellspezifische-Informationen#5578), [5578-E](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Modellspezifische-Informationen#5578-e), [5579](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Modellspezifische-Informationen#5579)
 
-## [Weiterführende Informationen](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weiterf%C3%BChrende-Informationen)
+## [Begriffe und 'Basics'](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Begriffe-und-'Basics')
 
 * [Begriffe](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weiterf%C3%BChrende-Informationen#begriffe)
   * [Schnittstelle I - Trovis](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weiterf%C3%BChrende-Informationen#schnittstelle-i-an-der-trovis---das-was-in-der-buchse-drin-ist)
