@@ -2,13 +2,12 @@ Ich habe mich in die Trovis-Thematik eingearbeitet, um den Regler in mein besteh
 
 > Sollte in dieser Liste etwas fehlen, bitte [hier](https://github.com/Tom-Bom-badil/samson_trovis_557x/issues/3) eine Kurzbeschreibung posten, vielen Dank!
 
-# smarthomeNG (dieses Projekt)
+## smarthomeNG (dieses Projekt)
 * Die Projektbeschreibung startet [hier](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki#wozu-dieses-projekt).
 
 ## FHEM
 * [Hier](https://github.com/Tom-Bom-badil/samson_trovis_557x/issues/3#issuecomment-1298158510) ein ESP-Projekt mit esplink und FHEM-Template, danke an @BOFHELL.
-
-* Eine weitere Anbindung über das FHEM-Trovis5576-Modul von Reinerlein ist [hier](https://github.com/Tom-Bom-badil/samson_trovis_557x/issues/3#issuecomment-1298502301) umrissen (danke an @OevreFlataeker).
+* Eine weitere Anbindung über das bestehende FHEM-Trovis5576-Modul von @Reinerlein ist [hier](https://github.com/Tom-Bom-badil/samson_trovis_557x/issues/3#issuecomment-1298502301) umrissen (danke an @OevreFlataeker).
 
 ## Tasmota / MQTT (ESP)
 * Vielen Dank an @TheChatty - Auslesen und Setzen von wichtigen Daten der Trovis. Bei Bedarf kann auf dem ESP ein Modbus TCP/RTU Gateway gestartet werden, über das sich dann TrovisView verbinden kann. Projektbeschreibung und Aufbau [hier](https://github.com/TheChatty/SmartESPatMax). Original ModbusBridge-Projekt der Entwickler [hier](https://github.com/arendst/Tasmota/issues/9586), Doku [hier](https://tasmota.github.io/docs/Modbus-Bridge/). Zugehöriges Konfigurationsscript [hier](https://tasmota.github.io/docs/Smart-Meter-Interface/).
@@ -17,19 +16,17 @@ Ich habe mich in die Trovis-Thematik eingearbeitet, um den Regler in mein besteh
 https://www.mikrocontroller.net/topic/346223?page=1#6056058
 
 ## HomeAssistant
-https://github.com/Tom-Bom-badil/samson_trovis_557x/issues/3#issuecomment-1298502301
-
+* @OevreFlataeker scheint seine Trovis nicht nur an FHEM, sondern auch an [HomeAssistant](https://github.com/Tom-Bom-badil/samson_trovis_557x/issues/3#issuecomment-1298502301) angebunden zu haben. Nochmal danke für die Beschreibung!
 
 ## Loxone
-Benjamin Hanke hat auf [seiner Webseite](https://benjaminhanke.de/baublog/technik/smarte-heizungssteuerung-mit-samson-trovis-5573-1-loxone) eine schöne Beschreibung, wie man eine 5573-1 per 0...10V anbindet, die später auch ihren Weg in das [Loxone-Wiki](https://loxwiki.atlassian.net/wiki/spaces/LOX/pages/1560905701/SAMSON+TROVIS+Serie+5500) gefunden hat.
-
-Ein weiterer Forums-Thread zur seriellen Anbindung findet sich [hier](https://www.loxforum.com/forum/german/software-konfiguration-programm-und-visualisierung/277627-samson-trovis-5578-via-modbus-rtu).
+* Benjamin Hanke hat auf [seiner Webseite](https://benjaminhanke.de/baublog/technik/smarte-heizungssteuerung-mit-samson-trovis-5573-1-loxone) eine schöne Beschreibung, wie man eine 5573-1 per 0...10V anbindet, die später auch ihren Weg in das [Loxone-Wiki](https://loxwiki.atlassian.net/wiki/spaces/LOX/pages/1560905701/SAMSON+TROVIS+Serie+5500) gefunden hat.
+* Ein weiterer Forums-Thread zur seriellen Anbindung findet sich [hier](https://www.loxforum.com/forum/german/software-konfiguration-programm-und-visualisierung/277627-samson-trovis-5578-via-modbus-rtu).
 
 ## ioBroker
-[Hier]https://forum.iobroker.net/topic/43672/trovis-5573-1 eine nach meinem Verständnis noch unvollständige Anbindung an ioBroker.
-
-## openHAB
-Lorem ipsum ...
+* [Hier]https://forum.iobroker.net/topic/43672/trovis-5573-1 eine nach meinem Verständnis noch nicht ganz vollständige Anbindung an ioBroker - grundsätzlich scheint es aber zu laufen, es fehlen wohl nur einige Register bzw. Coils.
 
 ## KNX (Masifi Gateway)
+Lorem ipsum ...
+
+## openHAB
 Lorem ipsum ...
