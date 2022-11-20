@@ -2,13 +2,16 @@ Ich habe mich in die Trovis-Thematik eingearbeitet, um den Regler in mein besteh
 
 > Sollte in dieser Liste etwas fehlen, bitte kurz Kontakt mit mir aufnehmen (=hier im Projekt ein Issue erstellen).
 
-## ESP (esplink, FHEM Template)
-Vielen Dank an @BOFHELL - Beschreibung des Setup's siehe [hier](https://github.com/Tom-Bom-badil/samson_trovis_557x/issues/3#issuecomment-1298158510).
+## smarthomeNG (dieses Projekt)
+Die Projektbeschreibung startet [hier](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki#wozu-dieses-projekt).
 
-## ESP (Tasmota MQTT)
-Vielen Dank an @TheChatty - Auslesen von wichtigen Daten der Trovis.
-Bei Bedarf kann auf dem ESP ein Modbus TCP/RTU Gateway gestartet werden, über das sich dann TrovisView verbinden kann.
-Projektbeschreibung und Aufbau [hier](https://github.com/TheChatty/SmartESPatMax).
+## FHEM
+[Hier](https://github.com/Tom-Bom-badil/samson_trovis_557x/issues/3#issuecomment-1298158510) ein ESP-Projekt mit esplink und FHEM-Template, danke an @BOFHELL.
+
+## Tasmota / MQTT
+Vielen Dank an @TheChatty - Auslesen von wichtigen Daten der Trovis.<br/>
+Bei Bedarf kann auf dem ESP ein Modbus TCP/RTU Gateway gestartet werden, über das sich dann TrovisView verbinden kann.<br/>
+Projektbeschreibung und Aufbau [hier](https://github.com/TheChatty/SmartESPatMax).<br/>
 Original ModbusBridge Projekt der Entwickler [hier](https://github.com/arendst/Tasmota/issues/9586), Doku [hier](https://tasmota.github.io/docs/Modbus-Bridge/). Zugehöriges Konfigurationsscript [hier](https://tasmota.github.io/docs/Smart-Meter-Interface/).
 
 ## NodeRed
