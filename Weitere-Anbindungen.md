@@ -28,5 +28,11 @@ Ich habe mich in die Trovis-Thematik eingearbeitet, um den Regler in mein besteh
 ## KNX (Masifi Gateway)
 * @Masifi aus dem KNX-UF entwirft immer wieder geniale Schaltungen - eine davon ist sein [KNX Modbus-Gateway](https://knx-user-forum.de/forum/%C3%B6ffentlicher-bereich/knx-eib-forum/diy-do-it-yourself/1684146-knx-modbus-gateway). Und @oefchen, ebenfalls aus dem KNX-UF, hat das gute Stück prompt genommen und mit einer 5576 und einer 5579 per RS485-Adapter [zum Laufen gebracht](https://knx-user-forum.de/forum/%C3%B6ffentlicher-bereich/knx-eib-forum/1815748-heizungsregler-samson-trovis-557x-an-knx-gateway-mit-openknx). Das Endergebnis ist zwar noch im Entstehen, aber der aktuelle Stand sieht schon super aus- danke Euch beiden!
 
+## SIMATIC Step7
+*
+
+## Wago CODESYS
+*
+
 ## openHAB
 * Ich bin mir sicher, dass ich bei meinen ganzen Recherchen auch über eine funktionierende openHAB-Anbindung gelesen habe - ich finde sie nur leider nicht mehr. Bitte [hier](https://github.com/Tom-Bom-badil/samson_trovis_557x/issues/3) kurz melden, falls sie jemand im Einsatz hat - danke!
