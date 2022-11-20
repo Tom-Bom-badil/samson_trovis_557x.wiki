@@ -18,3 +18,6 @@ Die folgende Liste enthält RS232-Adapter, die in verschiedenen Projekten getest
 # SPS (Speicherprogrammierbare Steuerungen)
 * [SIMATIC S7-1200](https://www.mikrocontroller.net/topic/346223?page=1#4084755) :thumbsup:
 * [Wago 750-889](https://www.sps-forum.de/threads/modbus-rtu-750-889-trovis-5579.97677/) :thumbsup:
+
+# KNX
+* Masifi Modbus Gateway
