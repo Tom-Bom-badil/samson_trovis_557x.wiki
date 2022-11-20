@@ -39,7 +39,9 @@
 ***
 
 <br/>
+
 ## Info-Sammlung
+
 <br/>
 
 ## [Funktionierende Adapter](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Funktionierende-Adapter)
