@@ -50,14 +50,14 @@
 ## [Funktionierende Adapter](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Funktionierende-Adapter)
 
 * [LAN/WLAN](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Funktionierende-Adapter#lanwlan)
-  * USR-TCP232-T2, USRIOT USR-TCP232-410S, USR-K7, USR-DR301 (Hutschiene), Elfin-EE10
+  USR-TCP232-T2, USRIOT USR-TCP232-410S, USR-K7, USR-DR301 (Hutschiene), Elfin-EE10
 * [USB](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Funktionierende-Adapter#usb)
   * AZDelivery FT232RL, Waveshare USB 2 RS232/485/TTL
 * [ESP](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Funktionierende-Adapter#esps-espressif-system-on-a-chip-platform)
   * ESP-01, Wemos D1
 * [SPS](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Funktionierende-Adapter#sps-speicherprogrammierbare-steuerungen)
-  * [S7 1200](https://www.mikrocontroller.net/topic/346223?page=1#4084755), [Wago 750-889](https://www.sps-forum.de/threads/modbus-rtu-750-889-trovis-5579.97677)
-* [KNX] (https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Funktionierende-Adapter#knx)
+  * S7 1200, Wago 750-889
+* [KNX](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Funktionierende-Adapter#knx)
   * Masifi Modbus Gateway
 
 
