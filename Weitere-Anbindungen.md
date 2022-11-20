@@ -16,8 +16,6 @@ Ich habe mich in die Trovis-Thematik eingearbeitet, um den Regler in mein besteh
 ## NodeRed
 https://www.mikrocontroller.net/topic/346223?page=1#6056058
 
-## FHEM (Modul)
-
 ## HomeAssistant
 https://github.com/Tom-Bom-badil/samson_trovis_557x/issues/3#issuecomment-1298502301
 
