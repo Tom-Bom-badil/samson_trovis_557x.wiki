@@ -43,8 +43,7 @@
 
 ## [Funktionierende Adapter](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Funktionierende-Adapter)
 
-* [LAN/WLAN](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Funktionierende-Adapter#lanwlan)<br/>
-  USR-TCP232-T2, USR-TCP232-410S, USR-K7, USR-DR301 (Hutschiene), Elfin-EE10
+* [LAN/WLAN<br/>USR-TCP232-T2, USR-TCP232-410S, USR-K7, USR-DR301 (Hutschiene), Elfin-EE10](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Funktionierende-Adapter#lanwlan)
 * [USB](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Funktionierende-Adapter#usb)<br/>
   AZDelivery FT232RL, Waveshare USB 2 RS232/485/TTL
 * [ESP](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Funktionierende-Adapter#esps-espressif-system-on-a-chip-platform)<br/>
