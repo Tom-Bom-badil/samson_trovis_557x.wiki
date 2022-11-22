@@ -5,7 +5,7 @@ Die folgende Liste enthält RS232-Adapter, die in verschiedenen Projekten getest
 # LAN/WLAN
 * [USR-TCP232-T2](https://www.usriot.com/products/serial-ttl-to-ethernet-module.html) :thumbsup:<br/>Der Standardadapter in diesem Projekt, der häufig verwendet wird.<br/>Spannungsversorgung 5V direkt von der Trovis.
 * [USR-K7](https://www.pusr.com/products/ethernet-to-uart-modules-usr-k7.html) :thumbsup: :wrench:<br/>Schön klein, mit TCP/RTU Umsetzer, aber Achtung:<br/>- sehr kleine Pins mit 2,03 statt 2,54mm Abstand. Lötkenntnisse empfohlen,<br/>- Versorgungsspannung 3.0-3.6V 130mA, extra Spannungsversorgung erforderlich.<br/> Anleitung folgt, arbeite gerade an dem Adapter.
-* [USR-DR301 (Hutschiene)](https://www.pusr.com/products/din-rail-rs232-to-ethernet-converters-usr-dr301.html) :wrench:<br/>(warte auf Rückmeldung)
+* [USR-DR301 (Hutschiene)](https://www.pusr.com/products/din-rail-rs232-to-ethernet-converters-usr-dr301.html) :thumbsup:<br/>
 * [Elfin-EE10](http://www.hi-flying.com/elfin-ee10-elfin-ee11) :wrench:<br/>(warte auf Rückmeldung)
 * USR-TCP232-E2 :wrench:<br/>Bestellt, Infos folgen in Kürze
 
