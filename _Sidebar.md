@@ -56,7 +56,7 @@
 * [Tasmota/MQTT](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weitere-Anbindungen#tasmota--mqtt-esp)
 * [NodeRed](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weitere-Anbindungen#nodered)
 * [HomeAssistant](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weitere-Anbindungen#homeassistant)
-* [espHome/homeAssitant](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weitere-Anbindungen#homeassistant)
+* [espHome/HomeAssitant](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weitere-Anbindungen#homeassistant)
 * [Loxone](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weitere-Anbindungen#loxone)
 * [ioBroker](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weitere-Anbindungen#iobroker)
 * [KNX](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weitere-Anbindungen#knx-masifi-gateway)
