@@ -2,7 +2,19 @@
 
 ## USR-K7 - Textbeschreibung folgt
 
-* Vorbereitende Arbeiten<br/>
+* Einleitung
+
+Der USR-K7 hat bei mir mittlerweile den USR-TCP232-T2 abgelöst.
+
+  * Vorteile:
+    * Er ist extrem klein - mehr als 50% der Größe ist die LAN-Buchse.
+    * Er besitzt einen eingebauten RTU-TCP-Konverter samt TCP Server - virtuelle Schnittstellen wie VCom, socat oder mbusd können somit bei Einsatz von Modbus TCP-Software entfallen (z.B. TrovisView, die Trovis-Handy-Apps von Samson sowie die meisten Standard-Modbus-Implementierungen von Smarthome-Software). Die Software verbindet sich einfach direkt und ohne Umwege auf den Adapter per ModbusTCP - und das von bis zu 8 verschiedenen Stellen bzw. Softwares gleichzeitig.
+
+  * Nachteile:
+    * Das Modul ist eigentlich ein 'embedded' Modul zur Integration in größere Schaltungen und Leiterplatten. Es verwendet bei den Anschlusspins ein Rastermaß von 2,04 statt der üblichen 2,54 mm. Das macht das Löten etwas fummelig, und da man auch keine Standard-Lochrasterplatinen verwenden kann, ist präzises Löten gefragt (gute Lötkenntnisse sind somit von Vorteil).
+    * WICHTIG! Das Modul erwartet eine Eingangsspannung von 3.0-3.6V und verfügt über keinerlei Überspannungsschutz. Der direkte Anschluss an die 5V der Trovis ZERSTÖRT (!!) das Modul. Um es trotzdem von der Trovis mit Spannung zu versorgen, verwende ich einen separaten 3V3-Stepdown Spannungswandler, der die 5V in konstante 3,3V umwandelt. Die Kosten für solch einen Spannungswandler liegen bei unter einem Euro.
+
+* Vorbereitende Arbeiten<br/><br/>
 ![a](https://user-images.githubusercontent.com/20954551/204057848-76587aa9-c837-4147-b98e-14d8e0a491af.png)<br/><br/>
 ![0a](https://user-images.githubusercontent.com/20954551/204057877-4c8c5543-7241-4efe-8f53-30daea09772b.JPG)<br/><br/>
 ![0b](https://user-images.githubusercontent.com/20954551/204057892-6fa313df-4806-480a-9f27-825a9b894524.JPG)<br/><br/>
