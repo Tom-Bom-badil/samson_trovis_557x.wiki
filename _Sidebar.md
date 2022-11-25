@@ -34,7 +34,7 @@
   * [Neustart](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-6:-Smarthome-Anbindung#neustart)
 * [smartVISU-Beispielseite](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-6:-Smarthome-Anbindung#smartvisu)
 
-## [Nachtrag: Weitere von mir getestete Adapter](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Nachtrag:-Weitere-von-mir-getestete-Adapter)
+## [Update: Weitere von mir getestete Adapter](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Nachtrag:-Weitere-von-mir-getestete-Adapter)
 
 
 <br/>
