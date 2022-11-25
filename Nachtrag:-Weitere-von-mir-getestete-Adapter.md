@@ -4,7 +4,7 @@
 
 ### Einleitung
 
-Der USR-K7 hat bei mir mittlerweile den USR-TCP232-T2 abgelöst.
+Der USR-K7 hat bei mir mittlerweile den in der Anleitung verwendeten USR-TCP232-T2 abgelöst.
 
   * Vorteile:
     * Er ist extrem klein und kompakt - mehr als 50% der Größe nimmt eine Standard-LAN-Buchse ein.<br/>
