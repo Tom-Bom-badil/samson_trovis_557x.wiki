@@ -7,7 +7,7 @@
 Der USR-K7 hat bei mir mittlerweile den USR-TCP232-T2 abgelöst.
 
   * Vorteile:
-    * Er ist extrem klein - mehr als 50% der Größe ist die LAN-Buchse.
+    * Er ist extrem klein und kompakt - mehr als 50% der Größe nimmt die LAN-Buchse ein.
     * Er besitzt einen eingebauten RTU-TCP-Konverter samt TCP Server - virtuelle Schnittstellen wie VCom, socat oder mbusd können somit bei Einsatz von Modbus TCP-Software entfallen (z.B. TrovisView, die Trovis-Handy-Apps von Samson sowie die meisten Standard-Modbus-Implementierungen von Smarthome-Software). Die Software verbindet sich einfach direkt und ohne Umwege auf den Adapter per ModbusTCP - und das von bis zu 8 verschiedenen Stellen bzw. Softwares gleichzeitig.
 
   * Nachteile:
@@ -20,6 +20,6 @@ Der USR-K7 hat bei mir mittlerweile den USR-TCP232-T2 abgelöst.
 ![0b](https://user-images.githubusercontent.com/20954551/204057892-6fa313df-4806-480a-9f27-825a9b894524.JPG)<br/><br/>
 ![IMG_8467](https://user-images.githubusercontent.com/20954551/204058206-5007fcba-88fc-4aab-9f1d-033749e8c1d8.JPG)
 
-* Kabel wie oben beschrieben anfertigen
+* Kabel wie oben für den TCP232-T2 beschrieben anfertigen.
 
 ## USR-TCP232-E2
