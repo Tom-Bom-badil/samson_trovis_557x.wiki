@@ -35,7 +35,8 @@
 * [smartVISU-Beispielseite](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-6:-Smarthome-Anbindung#smartvisu)
 
 ## [Update: Weitere von mir getestete Adapter](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Nachtrag:-Weitere-von-mir-getestete-Adapter)
-
+* [USR-K7](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Nachtrag:-Weitere-von-mir-getestete-Adapter#usr-k7---textbeschreibung-folgt)
+* [USR-TCP232-E2](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Nachtrag:-Weitere-von-mir-getestete-Adapter#usr-tcp232-e2)
 
 <br/>
 
