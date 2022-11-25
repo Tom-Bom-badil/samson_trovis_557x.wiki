@@ -62,10 +62,10 @@
 * [espHome/HomeAssitant](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weitere-Anbindungen#homeassistant)
 * [Loxone](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weitere-Anbindungen#loxone)
 * [ioBroker](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weitere-Anbindungen#iobroker)
+* [openHAB](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weitere-Anbindungen#openhab)
 * [KNX](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weitere-Anbindungen#knx-masifi-gateway)
 * [SIMATIC Step7](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weitere-Anbindungen#simatic-step7)
 * [Wago CODESYS](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weitere-Anbindungen#wago-codesys)
-* [openHAB](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weitere-Anbindungen#openhab)
 
 ## [Modellspezifische Informationen](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Modellspezifische-Informationen)
 
