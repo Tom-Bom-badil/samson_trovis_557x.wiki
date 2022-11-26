@@ -14,8 +14,8 @@ Nachdem ich 3 Jahre lang die Trovis über den USR-TCP232-T2 angebunden hatte, bi
     * Das Modul ist eigentlich ein 'embedded' Modul zur Integration in größere Schaltungen und Leiterplatten. Es verwendet bei den Anschlusspins ein Rastermaß von 2,04 statt der üblichen 2,54 mm. Das macht das Löten etwas fummelig, und da man auch keine Standard-Lochrasterplatinen verwenden kann, ist präzises Löten gefragt (gute Lötkenntnisse sind somit von Vorteil).<br/>
     * **WICHTIG!** Das Modul erwartet eine Eingangsspannung von 3.0-3.6V und verfügt über keinerlei Überspannungsschutz. Der direkte Anschluss an die 5V der Trovis ZERSTÖRT (!!) das Modul. Um es trotzdem über die Trovis mit Spannung zu versorgen, verwende ich einen separaten 3V3-Stepdown Spannungswandler, der die 5V in konstante 3,3V umwandelt. Die Kosten für solch einen Spannungswandler liegen bei unter einem Euro.
 
-* Vorbereitende Arbeiten<br/><br/>
-![a](https://user-images.githubusercontent.com/20954551/204057848-76587aa9-c837-4147-b98e-14d8e0a491af.png)<br/><br/>
+* Adapter vorbereiten<br/><br/>
+![a](https://user-images.githubusercontent.com/20954551/204057848-76587aa9-c837-4147-b98e-14d8e0a491af.png)<br/>Im ersten Schritt wird die Buchsenleiste zurechtgeschnitten (7 Pins breit). Ich empfehle, die später nicht benötigten Pins zu entfernen (mit der Zange herausziehen).<br/>Weiterhin werden die unbenutzen Pins am Adapter abgeschnitten (obere Reihe, links/rechts in der unteren Reihe) und der Adapter 1x mit Isolierband umwickelt, damit die später umgebogenen Pins nicht aus Versehen an den abgeschnittenen Enden einen Kurzschluss erzeugen.
 ![0a](https://user-images.githubusercontent.com/20954551/204057877-4c8c5543-7241-4efe-8f53-30daea09772b.JPG)<br/><br/>
 ![0b](https://user-images.githubusercontent.com/20954551/204061814-8f0ad24d-d10b-439f-aa30-d58c3a6bf934.JPG)<br/><br/>
 ![IMG_8467](https://user-images.githubusercontent.com/20954551/204058206-5007fcba-88fc-4aab-9f1d-033749e8c1d8.JPG)
