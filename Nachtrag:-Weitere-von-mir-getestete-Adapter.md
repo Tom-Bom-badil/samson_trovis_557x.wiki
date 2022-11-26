@@ -40,7 +40,7 @@ Nach einem Neustart ist der Adapter im Netzwerk erreichbar (Handy kann also wied
 
 ![groessenvergleich](https://user-images.githubusercontent.com/20954551/204088400-cf688abc-2445-45d4-b1e3-c82531f0cd2c.png)
 
-Der E2 ist der bisher größte von mir ausprobierte Adapter. Er ist fast 4x so groß wie der K7. Wer damit kein Problem hat, erhält gegenüber dem T2 alle Vorteile des K7, und noch einiges mehr:
+Der E2 ist der bisher größte von mir ausprobierte Adapter. Er ist 3x so groß wie der K7 und passt deswegen kaum in das Gehäuse der Trovis (nur, wenn dort sehr wenige Sensoren angebunden sind). Wer damit kein Problem hat, erhält gegenüber dem T2 alle Vorteile des K7, und noch einige mehr:
 
   * Vorteile:<br/><br/>
     * Der E2 ist durch die werksseitige eingelötete Stiftleiste so einfach zu installieren wie der T2 - notfalls sogar "freifliegend" (siehe Bild unten, der elektrische Anschluss des ersten Adapters war mit dem bereitliegenden Stecker hier in unter 2 Minuten erledigt).
