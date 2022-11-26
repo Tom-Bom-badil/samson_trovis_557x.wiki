@@ -1,3 +1,5 @@
+:fire: Update / Achtung: Bei Verwendung von alternativen Adaptern wie dem K7 oder dem E2 per ModbusTCP ist keine virtuelle Schnittstelle erforderlich, und dieser Schritt kann übersprungen werden (siehe Beschreibung zu alternativen Adaptern am Ende dieser Bauanleitung).
+
 # Für USB-Adapter
 
 In aktuellen Betriebssystemen wird ein USB-Adapter nach dem Einstecken normalerweise automatisch erkannt:
