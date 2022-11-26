@@ -17,7 +17,7 @@ Nachdem ich 3 Jahre lang die Trovis über den USR-TCP232-T2 angebunden hatte, bi
 * Adapter vorbereiten<br/><br/>
 ![a](https://user-images.githubusercontent.com/20954551/204057848-76587aa9-c837-4147-b98e-14d8e0a491af.png)<br/><br/>Im ersten Schritt wird die Buchsenleiste zurechtgeschnitten (6 Pins breit). Ich empfehle, die später nicht benötigten Pins zu entfernen (mit der Zange herausziehen). Weiterhin werden am Adapter die unbenutzen Pins abgeschnitten (komplette obere Reihe, links/rechts in der unteren Reihe) und der Adapter 1x mit Isolierband umwickelt, damit die noch stehenden, später umgebogenen Pins nicht aus Versehen an den abgeschnittenen Enden einen Kurzschluss erzeugen:<br/><br/>
 ![0a](https://user-images.githubusercontent.com/20954551/204057877-4c8c5543-7241-4efe-8f53-30daea09772b.JPG)<br/><br/>
-![0b](https://user-images.githubusercontent.com/20954551/204061814-8f0ad24d-d10b-439f-aa30-d58c3a6bf934.JPG)<br/><br/>
+![0b](https://user-images.githubusercontent.com/20954551/204080350-23088c01-9696-4908-ac5c-c24ddf3edfd1.JPG)<br/><br/>
 ![IMG_8467](https://user-images.githubusercontent.com/20954551/204058206-5007fcba-88fc-4aab-9f1d-033749e8c1d8.JPG)
 
 * Kabel wie oben für den TCP232-T2 beschrieben anfertigen.
