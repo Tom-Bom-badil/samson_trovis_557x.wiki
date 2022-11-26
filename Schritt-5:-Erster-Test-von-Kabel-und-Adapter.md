@@ -1,3 +1,5 @@
+:fire: **Update / Achtung:** Diese Anleitung bezieht sich auf die Verwendung von ModbusRTU gemäß dieser Anleitung. Bei Verwendung von alternativen Adaptern wie dem K7 oder dem E2 per ModbusTCP sind ggf. andere Einstellungen zu verwenden (siehe Beschreibung zu alternativen Adaptern am Ende dieser Bauanleitung).
+
 # Windows mit Trovis View (USB-Version)
 
 Ein guter Test, ob Kabel und Adapter funktionieren, ist unter Windows das kostenlose [Trovis-View](https://www.samson.de/de/service-support/downloads/trovis-view/) des Reglerherstellers.
