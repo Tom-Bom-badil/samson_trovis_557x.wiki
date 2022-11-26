@@ -5,7 +5,7 @@
 Nachdem ich 3 Jahre lang die Trovis über den USR-TCP232-T2 angebunden hatte, bin ich auf den USR-K7 umgestiegen:
 
   * Vorteile:
-    * Er ist extrem klein und kompakt - mehr als 50% der Größe nimmt eine Standard-LAN-Buchse ein. Durch die geringe Größe habe ich den Adapter bei mir im Produktivsystem mittlerweile im Kleinspannungsteil innerhalb des Trovis-Gehäuses verbaut (Sensorseite - _Achtung, Nachbauer: Den Adapter komplett mit Isolierband versehen, um versehentliche Kurzschlüsse durch das Metallgehäuse des LAN-Anschlusses zu verhindern!_).<br/>
+    * Er ist extrem klein und kompakt - mehr als 50% der Größe nimmt eine Standard-LAN-Buchse ein. Durch die geringe Größe habe ich den Adapter bei mir im Produktivsystem mittlerweile im Kleinspannungsteil innerhalb des Trovis-Gehäuses verbaut (Sensorseite - _Achtung, Nachbauer: Den Adapter komplett mit Isolierband versehen, um versehentliche Kurzschlüsse durch das Metallgehäuse des LAN-Anschlusses zu verhindern! Netzspannung aus!_).<br/>
     * Der Adapter beherrscht sowohl das serielle ModbusRTU, als auch ModbusTCP (dank eingebautem RTU->TCP-Konverter). Zwischen beidem kann jederzeit ohne Umverkabelung per Webkonfiguration umgeschaltet werden. Virtuelle Schnittstellen wie VCom, socat oder mbusd können somit bei Einsatz von Modbus TCP-Software entfallen (z.B. TrovisView, die Trovis-Handy-Apps von Samson sowie die meisten Standard-Modbus-Plugins von gängiger Smarthome-Software). Die Software verbindet sich direkt und ohne Umwege auf den Adapter per ModbusTCP - und das von bis zu 8 verschiedenen Stellen bzw. Softwares gleichzeitig.
 
   * Nachteile:
