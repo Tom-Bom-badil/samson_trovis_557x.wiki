@@ -26,9 +26,13 @@ Nachdem ich 3 Jahre lang die Trovis über den USR-TCP232-T2 angebunden hatte, bi
 
 * **Schritt 3:** Adapter in Betrieb nehmen<br/><br/>Die Trovis über das angefertigte Kabel und sowie das Netzwerkkabel mit dem Adapter verbinden. Das Handy auf feste IP '192.168.0.111' einstellen und im Handy-Browser die '192.168.0.7' aufrufen (Werkseinstellung des K7). Standardpasswort ist admin/admin, im zweiten Menü wird der Adapter nun in das lokale Netz geholt:<br/><br/>
 ![IP-Einstellungen](https://user-images.githubusercontent.com/20954551/204082267-76f31623-a769-4549-b796-13709ea8efa9.png)<br/><br/>
-Nach einem Neustart ist der Adapter im Netzwerk erreichbar (Handy kann also wieder auf DHCP gestellt werden). Jetzt wird wahlweise serieller Modbus (ModbusRTU, Standardport 8234) oder Netzwerk-Modbus (ModbusTCP, Standardport 502) eingestellt:
-![RTU](https://user-images.githubusercontent.com/20954551/204083055-99a252c2-86d8-46c7-a0b3-a2190835d75e.png)
+Nach einem Neustart ist der Adapter im Netzwerk erreichbar (Handy kann also wieder auf DHCP gestellt werden). Jetzt wird wahlweise serieller Modbus (ModbusRTU, Standardport 8234) oder Netzwerk-Modbus (ModbusTCP, Standardport 502) eingestellt:<br/><br/>
+![RTU](https://user-images.githubusercontent.com/20954551/204083055-99a252c2-86d8-46c7-a0b3-a2190835d75e.png)<br/><br/>
 ![TCP](https://user-images.githubusercontent.com/20954551/204082897-4727e815-6cda-4892-bd04-6afbf00e8f6c.png)
+
+* **Schritt 4:** Testverbindung<br/><br/>TrovisView sollte jetzt per VCom (ModbusRTU) oder direkt (ModbusTCP) eine Verbindung herstellen können:<br/><br/>
+
+Bei ModbusTCP kann die Verbindung auch parallel zu TrovisView vom Handy oder Tablet mit der 'Trovis 55Pro'-App hergestellt werden:
 
 
 ## USR-TCP232-E2
