@@ -50,4 +50,4 @@ Der E2 ist der bisher größte von mir ausprobierte Adapter. Er ist fast 4x so g
     * Der E2 verfügt im Webinterface über eine Update-Funktion für Firmware, die es auf allen anderen von mir eingesetzten Adaptern nicht gibt. Ob es auch passende Firmware dafür gibt, muss ich noch herausfinden.<br/><br/>![update](https://user-images.githubusercontent.com/20954551/204090607-956cc516-6fd9-406c-8fba-1bf203a9fb24.png)<br/><br/>
     * Noch unbestätigt: Der E2 verfügt über ein nicht detailliert dokumentiertes "RS485" Pin. Es ist also vorstellbar, dass er nicht nur TTL, sondern auf mindestens einem der Anschlüsse auch RS485 beherrscht. (ToDo)
 
-Die Vorgehensweise beim Anschluss dieses Adapters ist wie beim T2 (Schritt 1-6 oben im Wiki) und wird deshalb hier nicht noch einmal extra beschrieben.
+Die Vorgehensweise beim Anschluss dieses Adapters ist wie beim T2 (Schritt 1-6 oben im Wiki). Die Inbetriebnahme erfolgt wie oben bereits beim K7 beschrieben. Daher hier nicht noch einmal eine separate Anleitung dafür.
