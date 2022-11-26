@@ -27,7 +27,7 @@ Nachdem ich 3 Jahre lang die Trovis über den USR-TCP232-T2 angebunden hatte, bi
 * **Schritt 3:** Adapter in Betrieb nehmen<br/><br/>Die Trovis und das Netzwerkkabel verbinden. Das Handy auf feste IP '192.168.0.111'einstellen und im Browser die 192.168.0.7 (Werkseinstellung des K7) aufrufen. Standardpasswort ist admin/admin, im ersten Menü wird der Adapter nun in das lokale Netz geholt:<br/><br/>
 ![IP-Einstellungen](https://user-images.githubusercontent.com/20954551/204082267-76f31623-a769-4549-b796-13709ea8efa9.png)<br/><br/>
 Nach einem Neustart ist der Adapter im Netzwerk erreichbar (Handy kann also wieder auf DHCP gestellt werden). Jetzt wird wahlweise serieller Modbus (ModbusRTU, Standardport 8234) oder Netzwerk-Modbus (ModbusTCP, Standardport 502) eingestellt:
-![RTU](https://user-images.githubusercontent.com/20954551/204082802-d6342d88-42fb-41ad-b903-81537dcf044c.png)
+![RTU](https://user-images.githubusercontent.com/20954551/204083055-99a252c2-86d8-46c7-a0b3-a2190835d75e.png)
 ![TCP](https://user-images.githubusercontent.com/20954551/204082897-4727e815-6cda-4892-bd04-6afbf00e8f6c.png)
 
 
