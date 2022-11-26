@@ -35,3 +35,9 @@ Nach einem Neustart ist der Adapter im Netzwerk erreichbar (Handy kann also wied
 > Hinweis 2: 55Pro hat leider seit Einführung des Apple 'Dark Mode' kein Update erhalten. Die Bildschirme sind aufgrund der Farbgebung extrem schlecht lesbar. Unter Android scheint nach wie vor alles ok zu sein - wenn mir jemand 'schöne' Screenshots von seinem Android-Gerät schickt, baue ich die hier gern ein (Danke im Voraus!).
 
 ## USR-TCP232-E2 (ToDo)
+
+![groessenvergleich](https://user-images.githubusercontent.com/20954551/204088400-cf688abc-2445-45d4-b1e3-c82531f0cd2c.png)
+
+![nahansicht1](https://user-images.githubusercontent.com/20954551/204088518-304c0200-4ac7-4bff-9f1e-516ba601b0c6.png)
+
+
