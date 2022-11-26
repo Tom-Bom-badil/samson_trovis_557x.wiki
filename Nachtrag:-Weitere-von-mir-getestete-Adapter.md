@@ -24,6 +24,9 @@ Nachdem ich 3 Jahre lang die Trovis über den USR-TCP232-T2 angebunden hatte, bi
 
 * Schritt 2: Kabel wie oben für den TCP232-T2 beschrieben anfertigen.
 
-* Schritt 3: Adapter in Betrieb nehmen<br/>Die Trovis und das Netzwerkkabel verbinden. Das Handy auf feste IP '192.168.0.111'einstellen und im Browser die 192.168.0.7 (Werkseinstellung des K7) aufrufen. Standardpasswort ist admin/admin, im ersten Menü wird der Adapter nun in das lokale Netz geholt:
+* Schritt 3: Adapter in Betrieb nehmen<br/><br/>Die Trovis und das Netzwerkkabel verbinden. Das Handy auf feste IP '192.168.0.111'einstellen und im Browser die 192.168.0.7 (Werkseinstellung des K7) aufrufen. Standardpasswort ist admin/admin, im ersten Menü wird der Adapter nun in das lokale Netz geholt:<br/><br/>
+![IP-Einstellungen](https://user-images.githubusercontent.com/20954551/204082267-76f31623-a769-4549-b796-13709ea8efa9.png)
+
+
 
 ## USR-TCP232-E2
