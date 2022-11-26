@@ -1,8 +1,6 @@
-# (Seite im Aufbau)
+# USR-K7
 
-## USR-K7 - Textbeschreibung folgt
-
-### Einleitung
+## Einleitung
 
 Nachdem ich 3 Jahre lang die Trovis über den USR-TCP232-T2 angebunden hatte, bin ich auf den USR-K7 umgestiegen:
 
@@ -37,4 +35,4 @@ Nach einem Neustart ist der Adapter im Netzwerk erreichbar (Handy kann also wied
 
 > Hinweis 2: 55Pro hat leider seit Einführung des Apple 'Dark Mode' kein Update erhalten. Die Bildschirme sind aufgrund der Farbgebung extrem schlecht lesbar. Unter Android scheint nach wie vor alles ok zu sein - wenn mir jemand 'schöne' Screenshots von seinem Android-Gerät schickt, baue ich die hier gern ein (Danke im Voraus!).
 
-## USR-TCP232-E2
+## USR-TCP232-E2 (ToDo)
