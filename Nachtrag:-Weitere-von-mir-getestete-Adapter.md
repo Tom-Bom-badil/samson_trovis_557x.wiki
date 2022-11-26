@@ -1,6 +1,5 @@
-Hinweis: Hier werden zwei neue Adapter vorgestellt. Die obere Variante (USR-K7) erfordert einiges an Löterfahrung.
+> Hinweis: Hier werden zwei neue Adapter vorgestellt. Die obere Variante (USR-K7) erfordert einiges an Löterfahrung.<br/><br/>Wer sich das nicht zutraut, aber seine Trovis trotzdem per Handy bedienen will: Die [untere Variante](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Nachtrag:-Weitere-von-mir-getestete-Adapter#usr-tcp232-e2) (USR-TCT232-**E2**) funktioniert im Grunde wie in der Komplettanleitung dieses Wiki's mit dem 'alten' USR-232-**T2** beschrieben.
 
-Wer sich das nicht zutraut, aber seine Trovis trotzdem per Handy bedienen will: Die [untere Variante](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Nachtrag:-Weitere-von-mir-getestete-Adapter#usr-tcp232-e2) (USR-TCT232-**E2**) funktioniert im Grunde wie in der Komplettanleitung dieses Wiki's mit dem 'alten' USR-232-**T2** beschrieben.
 
 # USR-K7
 
