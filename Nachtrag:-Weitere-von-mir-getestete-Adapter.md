@@ -36,7 +36,6 @@ Im ersten Schritt wird die Buchsenleiste zurechtgeschnitten (6 Pins breit). Ich 
 
 > Hinweis 2: 55Pro hat leider seit Einführung des Apple 'Dark Mode' kein Update erhalten. Die Bildschirme sind aufgrund der Farbgebung extrem schlecht lesbar. Unter Android scheint nach wie vor alles ok zu sein - wenn mir jemand 'schöne' Screenshots von seinem Android-Gerät schickt, baue ich die hier gern ein (Danke im Voraus!).
 
-
 <br/><br/>
 ## USR-TCP232-E2
 
@@ -53,3 +52,5 @@ Der E2 ist der bisher größte von mir ausprobierte Adapter. Er ist 3x so groß 
     * Noch unbestätigt: Der E2 verfügt über ein nicht detailliert dokumentiertes "RS485" Pin. Es ist also vorstellbar, dass er nicht nur TTL/UART, sondern auf mindestens einem der Anschlüsse auch RS485 beherrscht. (ToDo)
 
 Die Vorgehensweise beim Anschluss dieses Adapters ist wie beim T2 (Schritt 1-6 oben im Wiki). Die Inbetriebnahme erfolgt wie oben bereits beim K7 beschrieben. Daher hier nicht noch einmal eine separate Anleitung dafür.
+
+> Hinweis: Man weiß nie, wer wann wie warum bei dieser Art von Elektronik nach Hause telefoniert - ich empfehle daher, den Internetzugriff für die IP-Adresse des Adapters im Router auf 'gesperrt' zu setzen. Internetzugriff wird bei allen mir bisher bekannten Umsetzungen nicht benötigt.
