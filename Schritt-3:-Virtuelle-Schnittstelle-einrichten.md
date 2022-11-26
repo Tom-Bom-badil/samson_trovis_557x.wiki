@@ -1,4 +1,4 @@
-:fire: Update / Achtung: Bei Verwendung von alternativen Adaptern wie dem K7 oder dem E2 per ModbusTCP ist keine virtuelle Schnittstelle erforderlich, und dieser Schritt kann übersprungen werden (siehe Beschreibung zu alternativen Adaptern am Ende dieser Bauanleitung).
+:fire: **Update / Achtung:** Bei Verwendung von alternativen Adaptern wie dem K7 oder dem E2 per ModbusTCP ist keine virtuelle Schnittstelle erforderlich, und dieser Schritt kann übersprungen werden (siehe Beschreibung zu alternativen Adaptern am Ende dieser Bauanleitung).
 
 # Für USB-Adapter
 
