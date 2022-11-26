@@ -38,6 +38,15 @@ Nach einem Neustart ist der Adapter im Netzwerk erreichbar (Handy kann also wied
 
 ![groessenvergleich](https://user-images.githubusercontent.com/20954551/204088400-cf688abc-2445-45d4-b1e3-c82531f0cd2c.png)
 
+Der E2 ist der bisher größte von mir ausprobierte Adapter. Er ist fast 4x so groß wie der K7. Wer damit kein Problem hat, erhält gegenüber dem T2 alle Vorteile des K7, und noch einiges mehr:
+
+  * Vorteile:
+    * Der E2 ist durch die werksseitige eingelötete Stiftleiste so einfach zu installieren wie der T2 - notfalls sogar "freifliegend" (siehe Bild unten).
+    * Der E2 kann mit 3V3 ODER 5V gespeist werden (Anschluss an die Trovis Versorgungsspannung ohne extra Step-Down-Modul und Löten).
+    * Der E2 beherrscht wie der K7 sowohl klassisches ModbusRTU als auch ModbusTCP.
+    * Und der Knaller (für Trovis-Tüftler wie mich interessant): Der E2 hat 2(!) separate serielle Anschlüsse, die unabhängig voneinander konfiguriert werden können. Man kann also zwei Kabel fertigen, eins für Serial1 ModbusTCP konfigurieren und eins für ModbusRTU. Durch einfaches Umstecken des Kabels an der Trovis kann man quasi in Sekunden von RTU auf TCP wechseln, ohne den Adapter wie beim K7 im Webinterface umstellen zu müssen.
+    * Der E2 verfügt im Webinterface über eine Update-Funktion für Firmware, die es auf allen anderen von mir eingesetzten Adaptern nicht gibt. Ob es auch passende Firmware dafür gibt, muss ich noch herausfinden.
+
 ![nahansicht1](https://user-images.githubusercontent.com/20954551/204088518-304c0200-4ac7-4bff-9f1e-516ba601b0c6.png)
 
 
