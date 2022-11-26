@@ -47,7 +47,9 @@ Der E2 ist der bisher größte von mir ausprobierte Adapter. Er ist fast 4x so g
     * Und der Knaller (für Trovis-Tüftler wie mich interessant): Der E2 hat 2(!) separate serielle Anschlüsse, die unabhängig voneinander konfiguriert werden können. Man kann also zwei Kabel fertigen, eins für Serial1 ModbusTCP konfigurieren und eins für ModbusRTU. Durch einfaches Umstecken des Kabels an der Trovis kann man quasi in Sekunden von RTU auf TCP wechseln, ohne den Adapter wie beim K7 im Webinterface umstellen zu müssen.
     * Der E2 verfügt im Webinterface über eine Update-Funktion für Firmware, die es auf allen anderen von mir eingesetzten Adaptern nicht gibt. Ob es auch passende Firmware dafür gibt, muss ich noch herausfinden.<br/><br/>
 ![nahansicht1](https://user-images.githubusercontent.com/20954551/204090312-789f01c3-a708-4b4a-b4ea-828782873df0.png)<br/><br/>
-![ttl1](https://user-images.githubusercontent.com/20954551/204090323-4343fea4-ea11-4ac8-8930-c32841d8cef0.png)
+![ttl1](https://user-images.githubusercontent.com/20954551/204090323-4343fea4-ea11-4ac8-8930-c32841d8cef0.png)<br/><br/>
+
+Die Vorgehensweise beim Anschluss dieses Adapters ist wie beim T2 (Schritt 1-6 oben im Wiki).
 
 
 
