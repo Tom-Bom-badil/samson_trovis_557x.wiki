@@ -33,14 +33,16 @@ Nach einem Neustart ist der Adapter im Netzwerk erreichbar (Handy kann also wied
 > Hinweis 1: TCP-Adapter werden in VCom nicht gefunden, es kann somit ohne Umschaltung auf seriell keine zusätzliche Schnittstelle COMx bereitgestellt werden. Die Umschaltung ist jederzeit möglich. Wer den VCom-Busmonitor bei TCP vermisst - die moderneren Adapter wir der K7 haben dafür den Menüpunkt "Web to serial".
 
 > Hinweis 2: 55Pro hat leider seit Einführung des Apple 'Dark Mode' kein Update erhalten. Die Bildschirme sind aufgrund der Farbgebung extrem schlecht lesbar. Unter Android scheint nach wie vor alles ok zu sein - wenn mir jemand 'schöne' Screenshots von seinem Android-Gerät schickt, baue ich die hier gern ein (Danke im Voraus!).
-<br/><br/><br/><br/>
+
+
+<br/><br/>
 ## USR-TCP232-E2 (ToDo)
 
 ![groessenvergleich](https://user-images.githubusercontent.com/20954551/204088400-cf688abc-2445-45d4-b1e3-c82531f0cd2c.png)
 
 Der E2 ist der bisher größte von mir ausprobierte Adapter. Er ist fast 4x so groß wie der K7. Wer damit kein Problem hat, erhält gegenüber dem T2 alle Vorteile des K7, und noch einiges mehr:
 
-  * Vorteile:
+  * Vorteile:<br/><br/>
     * Der E2 ist durch die werksseitige eingelötete Stiftleiste so einfach zu installieren wie der T2 - notfalls sogar "freifliegend" (siehe Bild unten, der elektrische Anschluss des Adapters war mit dem bereitliegenden Stecker in unter 2 Minuten erledigt).
     * Der E2 kann mit 3V3 ODER 5V gespeist werden (Anschluss an die Trovis Versorgungsspannung ohne extra Step-Down-Modul und Löten).
     * Der E2 beherrscht wie der K7 sowohl klassisches ModbusRTU als auch ModbusTCP.
