@@ -1,3 +1,7 @@
+Hinweis: Hier werden zwei neue Adapter vorgestellt. Die obere Variante (USR-K7) erfordert einiges an Löterfahrung.
+
+Wer sich das nicht zutraut, aber seine Trovis trotzdem per Handy bedienen will: Die [untere Variante](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Nachtrag:-Weitere-von-mir-getestete-Adapter#usr-tcp232-e2) (USR-TCT232-**E2**) funktioniert im Grunde wie in der Komplettanleitung dieses Wiki's mit dem 'alten' USR-232-**T2** beschrieben.
+
 # USR-K7
 
 ## Einleitung
@@ -21,9 +25,7 @@ Im ersten Schritt wird die Buchsenleiste zurechtgeschnitten (6 Pins breit). Ich 
 
 * **Schritt 2:** Kabel wie oben für den TCP232-T2 beschrieben anfertigen.
 
-* **Schritt 3:** Adapter in Betrieb nehmen<br/><br/>Die Trovis über das angefertigte Kabel mit dem Adapter verbinden und das Netzwerkkabel in den Adapter stecken. Das Handy auf feste IP '192.168.0.111' einstellen und im Handy-Browser die '192.168.0.7' aufrufen (Werkseinstellung des K7). Standardpasswort ist admin/admin, im zweiten Menü wird der Adapter nun in das lokale Netz geholt:<br/><br/>
-![IP-Einstellungen](https://user-images.githubusercontent.com/20954551/204082267-76f31623-a769-4549-b796-13709ea8efa9.png)<br/><br/>
-Nach einem Neustart ist der Adapter im Netzwerk erreichbar (Handy kann also wieder auf DHCP gestellt werden). Jetzt wird wahlweise serieller Modbus (ModbusRTU, Standardport 8234) oder Netzwerk-Modbus (ModbusTCP, Standardport 502) eingestellt:<br/><br/>
+* **Schritt 3:** Adapter in Betrieb nehmen<br/><br/>Die Trovis über das angefertigte Kabel mit dem Adapter verbinden und das Netzwerkkabel in den Adapter stecken. Das Handy auf feste IP '192.168.0.111' einstellen und im Handy-Browser die '192.168.0.7' aufrufen (Werkseinstellung des K7).<br/><br/>![IP-Einstellungen](https://user-images.githubusercontent.com/20954551/204082267-76f31623-a769-4549-b796-13709ea8efa9.png)<br/><br/>Standardpasswort ist admin/admin, im zweiten Menü wird der Adapter nun in das lokale Netz geholt:<br/><br/>![IMG_8489](https://user-images.githubusercontent.com/20954551/204097385-37ecf350-3f1a-434c-93ce-adc4192e2fe2.PNG)<br/><br/>Nach einem Neustart ist der Adapter im Netzwerk erreichbar (Handy kann also wieder auf DHCP gestellt werden). Jetzt wird wahlweise serieller Modbus (ModbusRTU, Standardport 8234) oder Netzwerk-Modbus (ModbusTCP, Standardport 502) eingestellt:<br/><br/>
 ![RTU](https://user-images.githubusercontent.com/20954551/204083055-99a252c2-86d8-46c7-a0b3-a2190835d75e.png)<br/><br/>
 ![TCP](https://user-images.githubusercontent.com/20954551/204082897-4727e815-6cda-4892-bd04-6afbf00e8f6c.png)
 
