@@ -14,19 +14,21 @@ Nachdem ich 3 Jahre lang die Trovis über den USR-TCP232-T2 angebunden hatte, bi
     * Das Modul ist eigentlich ein 'embedded' Modul zur Integration in größere Schaltungen und Leiterplatten. Es verwendet bei den Anschlusspins ein Rastermaß von 2,04 statt der üblichen 2,54 mm. Das macht das Löten etwas fummelig, und da man auch keine Standard-Lochrasterplatinen verwenden kann, ist präzises Löten gefragt (gute Lötkenntnisse sind somit von Vorteil).<br/>
     * **WICHTIG!** Das Modul erwartet eine Eingangsspannung von 3.0-3.6V und verfügt über keinerlei Überspannungsschutz. Der direkte Anschluss an die 5V der Trovis ZERSTÖRT (!!) das Modul. Um es trotzdem über die Trovis mit Spannung zu versorgen, verwende ich einen separaten 3V3-Stepdown Spannungswandler, der die 5V in konstante 3,3V umwandelt. Die Kosten für solch einen Spannungswandler liegen bei unter einem Euro.
 
-* Schritt 1: Adapter vorbereiten<br/><br/>
+* **Schritt 1:** Adapter vorbereiten<br/><br/>
 ![a](https://user-images.githubusercontent.com/20954551/204057848-76587aa9-c837-4147-b98e-14d8e0a491af.png)<br/><br/>Im ersten Schritt wird die Buchsenleiste zurechtgeschnitten (6 Pins breit). Ich empfehle, die später nicht benötigten Anschlüsse 2 und 6 zu entfernen (mit der Zange herausziehen, siehe übernächstes Bild).<br/><br/> Weiterhin werden am Adapter die unbenutzen Pins abgeschnitten (komplette obere Reihe, links/rechts in der unteren Reihe) und der Adapter 1x mit Isolierband umwickelt, damit die noch stehenden, später umgebogenen Pins nicht aus Versehen an den abgeschnittenen Enden einen Kurzschluss erzeugen (das Isolierband kann dabei über die noch stehenden Pins gezogen und die Pins durchgestochen werden):<br/><br/>
 ![0a](https://user-images.githubusercontent.com/20954551/204057877-4c8c5543-7241-4efe-8f53-30daea09772b.JPG)<br/><br/>Im nächsten Schritt wird die vorbereitete Buchsenleiste mit einem PVC-fähigen Kleber (ich hatte z.B. noch Dachrinnenkleber herumzuliegen) an den Adapter geklebt.<br/><br/>Nachdem der Kleber trocken ist, werden die Anschlüsse der Buchsenleiste in Richtung der Pins etwas justiert und die 3 Pins für Masse, RxD und TxD mit einem Schraubenzieher vorsichtig darauf gebogen (Pin 3V3 bleibt noch stehen, +5V an der Buchsenleiste sollte für einfacheres Löten etwas nach außen und oben gebogen werden):<br/><br/>
 ![0b](https://user-images.githubusercontent.com/20954551/204080350-23088c01-9696-4908-ac5c-c24ddf3edfd1.JPG)<br/><br/>Nun werden 3 Drähte mit +5V (Buchsenleiste, hier rot), Masse (hier schwarz) und 3V3 (Adapter, hier orange) verbunden.<br/><br/>Danach 3V3 ebenfalls umbiegen - ich empfehle nach OBEN, also in die andere Richtung als die bisherigen Pins. Die Drähte nun ordentlich anordnen und auf die Oberseite des Adapters führen. Eine weitere stramme Umwicklung mit Isolierband fixiert den Aufbau.<br/><br/>Die Drähte können jetzt gekürzt und an den Spannungswandler angelötet werden - dieser wird mit doppelseitigem Klebeband auf der Oberseite des Adapters befestigt:<br/><br/>
-![6](https://user-images.githubusercontent.com/20954551/204082032-bbc8c3c0-4c3f-45a0-abe1-7bf85de8bb25.JPG)
+![6](https://user-images.githubusercontent.com/20954551/204082579-d3489987-151e-4325-9f02-c9c81e5db367.JPG)
 
 > Hinweis: Ganz am Ende sollte eine weitere straffe "Komplettumwicklung" mit Isolierband den Spannungswandler mechanisch fixieren und den gesamten Aufbau elektrisch isolieren. Vorher jedoch alles in Schritt 3 testen, der Spannungswandler zeigt z.B. seine Funktion über LED's an.
 
-* Schritt 2: Kabel wie oben für den TCP232-T2 beschrieben anfertigen.
+* **Schritt 2:** Kabel wie oben für den TCP232-T2 beschrieben anfertigen.
 
-* Schritt 3: Adapter in Betrieb nehmen<br/><br/>Die Trovis und das Netzwerkkabel verbinden. Das Handy auf feste IP '192.168.0.111'einstellen und im Browser die 192.168.0.7 (Werkseinstellung des K7) aufrufen. Standardpasswort ist admin/admin, im ersten Menü wird der Adapter nun in das lokale Netz geholt:<br/><br/>
-![IP-Einstellungen](https://user-images.githubusercontent.com/20954551/204082267-76f31623-a769-4549-b796-13709ea8efa9.png)
-
+* **Schritt 3:** Adapter in Betrieb nehmen<br/><br/>Die Trovis und das Netzwerkkabel verbinden. Das Handy auf feste IP '192.168.0.111'einstellen und im Browser die 192.168.0.7 (Werkseinstellung des K7) aufrufen. Standardpasswort ist admin/admin, im ersten Menü wird der Adapter nun in das lokale Netz geholt:<br/><br/>
+![IP-Einstellungen](https://user-images.githubusercontent.com/20954551/204082267-76f31623-a769-4549-b796-13709ea8efa9.png)<br/><br/>
+Nach einem Neustart ist der Adapter im Netzwerk erreichbar (Handy kann also wieder auf DHCP gestellt werden). Jetzt wird wahlweise serieller Modbus (ModbusRTU, Standardport 8234) oder Netzwerk-Modbus (ModbusTCP, Standardport 502) eingestellt:
+![RTU](https://user-images.githubusercontent.com/20954551/204082802-d6342d88-42fb-41ad-b903-81537dcf044c.png)
+![TCP](https://user-images.githubusercontent.com/20954551/204082897-4727e815-6cda-4892-bd04-6afbf00e8f6c.png)
 
 
 ## USR-TCP232-E2
