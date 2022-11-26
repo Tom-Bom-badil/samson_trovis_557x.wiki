@@ -30,7 +30,7 @@ Nach einem Neustart ist der Adapter im Netzwerk erreichbar (Handy kann also wied
 * **Schritt 4:** Testverbindung<br/><br/>TrovisView sollte jetzt per VCom (ModbusRTU) oder direkt (ModbusTCP) eine Verbindung herstellen können. Bei ModbusTCP kann die Verbindung auch parallel zu TrovisView vom Handy oder Tablet mit der 'Trovis 55Pro'-App hergestellt werden:<br/><br/>
 ![TrovisView](https://user-images.githubusercontent.com/20954551/204084893-f38e0643-18a6-4996-bd11-58ee2e203620.png)<br/><br/>**Der Adapter ist jetzt betriebsbereit.**
 
-> Hinweis 1: TCP-Adapter werden in VCom nicht gefunden, es kann somit ohne Umschaltung auf seriell keine zusätzliche Schnittstelle COMx bereitgestellt werden. Die Umschaltung ist jederzeit möglich. Wer den VCom-Busmonitor bei TCP vermisst - die moderneren Adapter wir der K7 haben dafür den Menüpunkt "Web to serial".
+> Hinweis 1: TCP-Adapter werden in VCom nicht gefunden, es kann somit ohne Umschaltung auf seriell keine zusätzliche Schnittstelle COMx bereitgestellt werden. Die Umschaltung ist jederzeit per Web-Config des Adapters möglich. Wer den VCom-Busmonitor im TCP-Betrieb vermisst - die moderneren Adapter wie der K7 haben dafür in der Web-Config einen Menüpunkt "Web to serial".
 
 > Hinweis 2: 55Pro hat leider seit Einführung des Apple 'Dark Mode' kein Update erhalten. Die Bildschirme sind aufgrund der Farbgebung extrem schlecht lesbar. Unter Android scheint nach wie vor alles ok zu sein - wenn mir jemand 'schöne' Screenshots von seinem Android-Gerät schickt, baue ich die hier gern ein (Danke im Voraus!).
 
