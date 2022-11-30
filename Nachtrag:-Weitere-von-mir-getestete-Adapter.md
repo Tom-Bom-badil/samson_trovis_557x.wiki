@@ -28,7 +28,7 @@ Im ersten Schritt wird die Buchsenleiste zurechtgeschnitten (6 Pins breit). Ich 
 ![RTU](https://user-images.githubusercontent.com/20954551/204083055-99a252c2-86d8-46c7-a0b3-a2190835d75e.png)<br/><br/>
 ![TCP](https://user-images.githubusercontent.com/20954551/204082897-4727e815-6cda-4892-bd04-6afbf00e8f6c.png)
 
-* **Schritt 4:** Testverbindung<br/><br/>TrovisView sollte jetzt per VCom (ModbusRTU) oder direkt (ModbusTCP) eine Verbindung herstellen können. Bei ModbusTCP kann die Verbindung auch parallel zu TrovisView vom Handy oder Tablet mit der 'Trovis 55Pro'-App hergestellt werden:<br/><br/>
+* **Schritt 4:** Testverbindung<br/><br/>TrovisView sollte jetzt per VCom (ModbusRTU) oder direkt (ModbusTCP) eine Verbindung herstellen können. Bei ModbusTCP kann die Verbindung auch vom Handy oder Tablet mit der 'Trovis 55Pro'-App hergestellt werden:<br/><br/>
 ![TrovisView](https://user-images.githubusercontent.com/20954551/204084893-f38e0643-18a6-4996-bd11-58ee2e203620.png)<br/><br/>**Der Adapter ist jetzt betriebsbereit.**
 
 > Hinweis 1: TCP-Adapter werden in VCom nicht gefunden, es kann somit ohne Umschaltung auf seriell keine zusätzliche Schnittstelle COMx bereitgestellt werden. Die Umschaltung ist jederzeit per Web-Config des Adapters möglich. Wer den VCom-Busmonitor im TCP-Betrieb vermisst - die moderneren Adapter wie der K7 haben dafür in der Web-Config einen Menüpunkt "Web to serial".
