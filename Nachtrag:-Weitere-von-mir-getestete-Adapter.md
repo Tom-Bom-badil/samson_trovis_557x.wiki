@@ -1,5 +1,6 @@
-> Hinweis: Hier werden zwei neue Adapter vorgestellt. Die obere Variante (USR-K7) erfordert einiges an Löterfahrung.<br/><br/>Wer sich das nicht zutraut, aber seine Trovis trotzdem per Handy bedienen will: Die [untere Variante](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Nachtrag:-Weitere-von-mir-getestete-Adapter#usr-tcp232-e2) (USR-TCT232-**E2**) funktioniert im Grunde wie in der Komplettanleitung dieses Wiki's mit dem 'alten' USR-232-**T2** beschrieben.
+> Hinweis 1: Hier werden zwei neue Adapter vorgestellt. Die obere Variante (USR-K7) erfordert einiges an Löterfahrung.<br/><br/>Wer sich das nicht zutraut, aber seine Trovis trotzdem per Handy bedienen will: Die [untere Variante](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Nachtrag:-Weitere-von-mir-getestete-Adapter#usr-tcp232-e2) (USR-TCT232-**E2**) funktioniert im Grunde wie in der Komplettanleitung dieses Wiki's mit dem 'alten' USR-232-**T2** beschrieben und ist eher für den Elektroniklaien geeignet.
 
+> Hinweis 2: Man weiß nie, wer wann wie warum bei dieser Art von Elektronik nach Hause telefoniert - ich empfehle daher, den Internetzugriff für die IP-Adresse des Adapters im Router auf 'gesperrt' zu setzen. Internetzugriff wird bei allen mir bisher bekannten Umsetzungen nicht benötigt.
 
 # USR-K7
 
@@ -51,5 +52,3 @@ Der E2 ist der bisher größte von mir ausprobierte Adapter. Er ist 3x so groß 
     * Noch unbestätigt: Der E2 verfügt über ein nicht detailliert dokumentiertes "RS485" Pin. Es ist also vorstellbar, dass er nicht nur TTL/UART, sondern auf mindestens einem der Anschlüsse auch RS485 beherrscht. (ToDo)
 
 Die Vorgehensweise beim Anschluss dieses Adapters ist wie beim T2 (Schritt 1-6 oben im Wiki). Die Inbetriebnahme erfolgt wie oben bereits beim K7 beschrieben. Daher hier nicht noch einmal eine separate Anleitung dafür.
-
-> Hinweis: Man weiß nie, wer wann wie warum bei dieser Art von Elektronik nach Hause telefoniert - ich empfehle daher, den Internetzugriff für die IP-Adresse des Adapters im Router auf 'gesperrt' zu setzen. Internetzugriff wird bei allen mir bisher bekannten Umsetzungen nicht benötigt.
