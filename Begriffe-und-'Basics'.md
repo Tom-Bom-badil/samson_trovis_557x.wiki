@@ -93,19 +93,19 @@ Ein Protokoll ist sozusagen die gemeinsame 'Sprache', in der sich zwei Geräte u
 Die meisten der Trovis-557x-Modelle (bis auf die 5575/Pewo PCR06/...) sprechen Modbus, ein sehr schlankes Protokoll, das es bereits seit Ende der 1970er Jahre gibt. Modbus-Geräte verfügen über Speicherplätze, die abgefragt und auch teilweise beschrieben werden können. Dabei wird zwischen "Coils" (einzelnen Bits - 0 oder 1, ja oder nein, an oder aus) und "Registern" (Speicher für Werte) unterschieden.
 
 Ursprünglich wurden bei Modbus die Daten im Klartext übertragen (Modbus/ASCII):
-`Startzeichen|Zieladresse|Funktion(Abfragen/Schreiben)|Nutzdaten_Klartext|Prüfsumme|Endsequenz`<br/>
+`:(Startzeichen)|Zieladresse|Funktion(Abfragen/Schreiben)|Nutzdaten_Klartext|Prüfsumme|Endsequenz`<br/>
 also z.B.
 `:|GerätNr1|Abfrage|Register123|0815|CrLf`
 
 Um die Geschwindigkeit zu erhöhen, wurde die Kommunikation später binär durchgeführt (Modbus/RTU):
-`Wartezeit|Zieladresse|Funktion(Abfragen/Schreiben)|Nutzdaten_binär|Prüfsumme|Wartezeit`<br/>
+`Wartezeit|Zieladresse|Funktion(Abfragen/Schreiben)|Nutzdaten_binär|Prüfsumme`<br/>
 also z.B.
-`100msPause|GerätNr1|Abfrage|Register123|0815|100msPause`
+`100msPause|GerätNr1|Abfrage|Register123|0815`
 
-Mit der Verbreitung der Computernetze wurde 2007 Modbus/TCP geschaffen, wo über Port 502 kommuniziert wird:
-`Laufende_Nummer|0000|Paketlänge|Zieladresse|Nutzdaten_binär`<br/>
+Mit der Verbreitung der Computernetze wurde 2007 Modbus/TCP geschaffen, wo per TCP/IP-Paketen standardmäßig über Port 502 kommuniziert wird:
+`[TCP/IP-Header]Laufende_Nummer|0000|Paketlänge|Zieladresse|Nutzdaten_binär[TCP/IP-Endsequenz]`<br/>
 also z.B.
-`0001|0000|20Zeichen|GerätNr1|AbfrageMitRestlichenZeichen`
+`[TCP/IP-Header]0001|0000|20Zeichen|GerätNr1|AbfrageMitRestlichenZeichen[TCP/IP-Endsequenz]`
 
 Man sieht sehr deutlich, dass sich /RTU und /TCP stark unterscheiden.
 
