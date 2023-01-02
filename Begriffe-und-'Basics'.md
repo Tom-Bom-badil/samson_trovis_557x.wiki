@@ -105,7 +105,7 @@ also z.B.
 
 Mit der Verbreitung der Computernetze wurde 2007 Modbus/TCP geschaffen, wo per TCP/IP über den Standard-Port 502 kommuniziert wird:<br/>
 `[TCP-Header]Lfd_Nr|0000|Paketlänge|Ziel|Nutzdaten_binär[TCP-Endsequenz]`<br/>
-also z.B.<br/>
+also z.B.
 `[TCP-Header]0001|0000|20Zeichen|GerätNr1|Register123[TCP-Endsequenz]`
 
 Man sieht sehr deutlich, dass sich /RTU und /TCP stark unterscheiden.
