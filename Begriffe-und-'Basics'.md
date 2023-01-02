@@ -94,7 +94,7 @@ Es gibt viele verschiedene genormte Protokolle, die oft auch für bestimmte Schn
 Die meisten der Trovis-557x-Modelle (bis auf die 5575/Pewo PCR06/...) sprechen Modbus, ein sehr schlankes Protokoll, das es bereits seit Ende der 1970er Jahre gibt. Modbus-Geräte verfügen über Speicherplätze, die abgefragt und auch teilweise beschrieben werden können. Dabei wird zwischen "Coils" (einzelnen Bits - 0 oder 1, ja oder nein, an oder aus) und "Registern" (Speicher für Werte) unterschieden.
 
 Ursprünglich wurden bei Modbus die Daten im Klartext übertragen (Modbus/ASCII):<br/>
-`:(Startzeichen)|Zieladresse|Funktion(Abfragen/Schreiben)|Nutzdaten_Klartext|Prüfsumme|Endsequenz`<br/>
+`:|Zieladresse|Funktion(Abfragen/Schreiben)|Nutzdaten_Klartext|Prüfsumme|Endsequenz`<br/>
 also z.B.
 `:|GerätNr1|Abfrage|Register123|0815|CrLf`
 
