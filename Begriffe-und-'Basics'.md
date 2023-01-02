@@ -4,7 +4,6 @@
 
 **Ich bitte daher, die ganzen Vereinfachungen zu entschuldigen - sie dienen dem Gesamtverständnis. Sollte sich irgendwo trotzdem ein grober Schnitzer eingeschlichen haben, bitte kurz Bescheid geben - danke!**
 
-Bei der Anbindung der Trovis ist es wichtig, die verschiedenen Begrifflichkeiten zu kennen, mit denen hier hantiert wird. Im Folgenden daher die wichtigsten Begriffe kurz erklärt.
 
 ## Schnittstelle I (an der Trovis - das, was in der Buchse 'drin' ist)
 
