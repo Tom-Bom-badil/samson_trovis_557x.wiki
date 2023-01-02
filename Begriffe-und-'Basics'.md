@@ -91,7 +91,11 @@ Ein Protokoll ist sozusagen die gemeinsame 'Sprache', in der sich zwei Geräte u
 
 Es gibt viele verschiedene genormte Protokolle, die oft auch für bestimmte Schnittstellen / Verkabelungen / Anwendungsgebiete optimiert sind - z.B. CAN-Bus (Autos), Profibus (Industrie-Automatisierung), KNX (Hausautomation), M-Bus (Wärmemengenzähler, auch auf der Trovis) usw usw.
 
-Die meisten der Trovis-557x-Modelle (bis auf die 5575/Pewo PCR06/...) sprechen Modbus, ein sehr schlankes Protokoll, das es bereits seit Ende der 1970er Jahre gibt. Modbus-Geräte verfügen über Speicherplätze, die abgefragt und auch teilweise beschrieben werden können. Dabei wird zwischen "Coils" (einzelnen Bits - 0 oder 1, ja oder nein, an oder aus) und "Registern" (Speicher für Werte) unterschieden.
+Die meisten der Trovis-557x-Modelle (bis auf die 5575/Pewo PCR06/...) sprechen Modbus, ein sehr schlankes Protokoll, das es bereits seit Ende der 1970er Jahre gibt.
+
+Modbus-Geräte verfügen über Speicherplätze, die abgefragt und auch teilweise beschrieben werden können. Dabei wird zwischen "Coils" (einzelnen Bits - 0 oder 1, ja oder nein, an oder aus) und "Registern" (Speicher für Werte) unterschieden.
+
+Da Modbus im Grunde nur die Nachrichtenstruktur definiert (die Art der Speicherplätze und wie diese gelesen und geschrieben werden können), ist er im Grunde unabhängig von der darunter liegenden Hardware ('Physical Network Layer'). Üblicherweise wird er aufgrund seiner Schlankheit jedoch bei seriellen Schnittstellen wie RS232, RS422 oder RS485 eingesetzt. 
 
 Ursprünglich wurden bei Modbus die Daten im Klartext übertragen (Modbus/ASCII):<br/>
 `:|Zieladresse|Funktion(Abfragen/Schreiben)|Nutzdaten_Klartext|Prüfsumme|Endsequenz`<br/>
