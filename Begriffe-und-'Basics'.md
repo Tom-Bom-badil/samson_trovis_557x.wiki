@@ -103,10 +103,10 @@ Um die Geschwindigkeit zu erhöhen, wurde die Kommunikation später binär durch
 also z.B.
 `100msPause|GerätNr1|Abfrage|Register123|0815`
 
-Mit der Verbreitung der Computernetze wurde 2007 Modbus/TCP geschaffen, wo per TCP/IP-Paketen standardmäßig über Port 502 kommuniziert wird:
-`[TCP/IP-Header]Laufende_Nummer|0000|Paketlänge|Zieladresse|Nutzdaten_binär[TCP/IP-Endsequenz]`<br/>
-also z.B.
-`[TCP/IP-Header]0001|0000|20Zeichen|GerätNr1|AbfrageMitRestlichenZeichen[TCP/IP-Endsequenz]`
+Mit der Verbreitung der Computernetze wurde 2007 Modbus/TCP geschaffen, wo per TCP/IP über den Standard-Port 502 kommuniziert wird:<br/>
+`[TCP-Header]Lfd_Nr|0000|Paketlänge|Ziel|Nutzdaten_binär[TCP-Endsequenz]`<br/>
+also z.B.<br/>
+`[TCP-Header]0001|0000|20Zeichen|GerätNr1|Register123[TCP-Endsequenz]`
 
 Man sieht sehr deutlich, dass sich /RTU und /TCP stark unterscheiden.
 
