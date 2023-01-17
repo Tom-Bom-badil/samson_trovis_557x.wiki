@@ -128,7 +128,7 @@ Ein Beispiel: Register #40815 - #40817 auf einer Trovis enthalten den aktuellen 
 
 Ich kann zwar alle drei Register einzeln für sich auslesen, bekomme dabei aber keinen in sich plausiblen Wert, sofern ich die zugehörige Berechnungsformel nicht kenne oder ich nicht weiss, dass ich diese drei Register mathematisch auswerten und addieren muss - z.B. weil der Hersteller dazu keine Informationen gegeben hat (leider bei vielen Herstellern der Fall).
 
-__**WIE**__ die Daten technisch zu übertragen sind (also über welche Schnittstelle, mit welcher Geschwindigkeit und über was für ein Verkabelungssystem), definiert Modbus übrigens ebenfalls nicht:
+_**WIE**_ die Daten technisch zu übertragen sind (also über welche Schnittstelle, mit welcher Geschwindigkeit und über was für ein Verkabelungssystem), definiert Modbus übrigens ebenfalls nicht:
 
 * Seriell RS232 / 422 / 485 Zweidraht/Vierdraht, parallel Centronics LPT, Netzwerk,
 * 9.600 / 19.200 / 115.200 baud,
@@ -137,7 +137,7 @@ __**WIE**__ die Daten technisch zu übertragen sind (also über welche Schnittst
 
 Das ist Herstellersache und somit für jedes Gerät herauszufinden. Ohne die richtige und korrekt eingestellte Schnittstelle wird eine Modbus-Anbindung nicht funktionieren.
 
-__**WIE OFT**__ Daten übertragen werden, legt Modbus ebenfalls nicht fest. Es handelt sich hier um klassisches 'Polling' - das heisst, ein Master schickt eine konkrete Anfrage an einen Client, und nur dann schickt dieser eine Antwort mit den angefragten Daten.
+_**WIE OFT**_ Daten übertragen werden, legt Modbus ebenfalls nicht fest. Es handelt sich hier um klassisches 'Polling' - das heisst, ein Master schickt eine konkrete Anfrage an einen Client, und nur dann schickt dieser eine Antwort mit den angefragten Daten.
 
 ### Modbus ASCII, RTU und TCP
 
