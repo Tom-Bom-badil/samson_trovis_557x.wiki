@@ -85,17 +85,61 @@ In diesem Screenshot werden die beiden Adapter für die Trovis und meine Helios 
 
 Der einzige Nachteil: Man weiß nie, was da eigentlich auch nach 'draußen' kommuniziert wird. Deshalb läuft VCom bei mir auf einer VM, die von/nach draußen durch die Firewall komplett geblockt wird - dasselbe gilt übrigens für die Adapter.
 
-## Protokoll (Modbus RTU vs. TCP)
+## Protokoll - Modbus für Dummies
 
-Ein Protokoll ist sozusagen die gemeinsame 'Sprache', in der sich zwei Geräte unterhalten. Wie bei der menschlichen Sprache sind dabei Wörter, Satzbau, Betonungen und Pausen festgelegt - sonst versteht man sich nicht.
+Ein Protokoll ist sozusagen die gemeinsame 'Sprache', in der sich zwei Geräte unterhalten. Wie bei der menschlichen Sprache sind dabei Worte, Satzbau, Betonungen und Pausen festgelegt - sonst versteht man sich nicht.
 
 Es gibt viele verschiedene genormte Protokolle, die oft auch für bestimmte Schnittstellen / Verkabelungen / Anwendungsgebiete ausgelegt sind - z.B. CAN-Bus (Autos), Profibus (Industrie-Automatisierung), KNX (Hausautomation), M-Bus (Wärmemengenzähler, auch auf der Trovis) usw usw.
 
 Die meisten der Trovis-557x-Modelle (bis auf die 5575/Pewo PCR06/...) sprechen Modbus, ein sehr schlankes Protokoll, das es bereits seit Ende der 1970er Jahre gibt.
 
-Modbus-Geräte verfügen über Speicherplätze, die abgefragt und teilweise auch beschrieben werden können. Dabei wird zwischen "Coils" (einzelnen Bits - 0 oder 1, ja oder nein, an oder aus) und "Holding Registers" (16-bit Speicher für einzelne Werte) unterschieden.
+Da Modbus im Grunde nur die Nachrichtenstruktur definiert, ist er im Grunde unabhängig von der darunter liegenden Hardware ('Physical Network Layer'). Üblicherweise wird er aufgrund seiner Schlankheit jedoch bei seriellen Schnittstellen wie RS232, RS422 oder RS485 eingesetzt.
 
-Da Modbus im Grunde nur die Nachrichtenstruktur definiert (die Art der Speicherplätze und wie diese gelesen und geschrieben werden können), ist er im Grunde unabhängig von der darunter liegenden Hardware ('Physical Network Layer'). Üblicherweise wird er aufgrund seiner Schlankheit jedoch bei seriellen Schnittstellen wie RS232, RS422 oder RS485 eingesetzt. 
+### Was Modbus definiert
+
+Oft kommen Anfragen wie: __"Mein Wechselrichter / Stromzähler / WP-Controller / WMZ hat eine Standard-Modbus Schnittstelle. Wie binde ich den an?"__
+
+Im Grunde gibt es aber so etwas wie 'Standard Modbus'-Geräte nicht. Denn das Modbus-Protokoll definiert nur:
+
+* dass es direkt adressierbare Geräte in einem verkabelten System gibt (8 oder 16 Bit-Adressierung:<br/> 1..256 oder 1..65.536 gleichzeitig mögliche Geräte),
+* dass es in diesen Geräten numerierte Speicherplätze gibt, in denen<br/>16-bit-Werte (Register) oder<br/>Statusinformationen (Einzelbits = Coils = 0/1, an/aus, ja/nein)<br/>abgelegt sind,
+* ob und wie diese Speicherplätze gelesen und beschrieben werden können (Funktionscodes 1-15),
+* wie die Datenpakete für das Lesen und Schreiben sowie die zugehörigen Antworten inhaltlich aufzubauen sind.
+
+Das war es schon - für eine funktionierende Geräteanbindung braucht es aber viel mehr (siehe nächster Abschnitt).
+
+> Wichtig: Gemäß Punkt 1 werden Modbus-Geräte über eindeutige Adressen angesprochen - z.B. bekommt die Abfragesoftware auf dem PC die Adresse 1, während die Trovis die Adresse 3 hat.<br/><br/>Die höchste verwendbare Adresse an der Trovis ist theoretisch die 255 (8 Bit-Adresierung). Diese hat sie auch erstmal nach einem Neustart, bis die tatsächliche Adresse eingestellt wird. In der Praxis funktionieren keine Adressen >247 im Dauerbetrieb (so wird z.B. 255 als sogenannte 'Broadcast'-Adresse verwendet, auf die alle Geräte hören). Deshalb läuft meine Trovis mit der Stationsadresse 247, einstellbar über PA6.
+
+### Was Modbus NICHT definiert
+
+_**WAS**_ in welchem Speicherplatz eines Gerätes steht, definiert Modbus nicht. Bei einem Gerät steht an der Speicherstelle (Register) #0815 die Außentemperatur, beim nächsten der aktuelle Puls eines Patienten, beim Dritten die Netzfrequenz eines Stromnetzes, und beim vierten als ASCII-Code der erste Buchstabe der Gerätebezeichnung.
+
+Daher ist es wichtig, sich Listen der Register und Coils der anzuschließenden Geräte zu besorgen, denn die sind immer hersteller- und/oder gerätespezifisch.
+
+Manche Daten müssen nach dem Auslesen oder vor dem Beschreiben sogar aufbereitet werden, denn Modbus-Register fassen nur 16 Bit und damit nur einen begrenzten Zahlenbereich (2^16 = 0..65.535).
+
+Ein Beispiel: Register #40815 - #40817 auf einer Trovis enthalten den aktuellen Zählerstand des ersten von bis zu sechs gleichzeitig möglichen, per MBus angeschlossenen Wärmemengenzählern. Bei der Implementierung muss ich folgendes wissen (die drei Register enhalten beispielsweise die Zahlen 62 / 891 / 275):
+
+* Zählerstand = Zehntausenderstellen + Einerstellen + Nachkommastellen
+* Zählerstand = (#40815 x 10^4) + (#40816 x 10^0) + (#40817 x 10^-3)
+* Zählerstand = 62x10^4 + 891x10^0 + 275x10^-3
+* Zählerstand = 62.000 + 891 + 0,275
+* Zählerstand = 62.891,275
+
+Ich kann zwar alle drei Register einzeln für sich auslesen, bekomme dabei aber keinen in sich plausiblen Wert, sofern ich die zugehörige Berechnungsformel nicht kenne oder ich nicht weiss, dass ich diese drei Register mathematisch auswerten und addieren muss - z.B. weil der Hersteller dazu keine Informationen gegeben hat (leider bei vielen Herstellern der Fall).
+
+__**WIE**__ die Daten technisch zu übertragen sind (also über welche Schnittstelle, mit welcher Geschwindigkeit und über was für ein Verkabelungssystem), definiert Modbus übrigens ebenfalls nicht:
+
+* Seriell RS232 / 422 / 485 Zweidraht/Vierdraht, parallel Centronics LPT, Netzwerk,
+* 9.600 / 19.200 / 115.200 baud,
+* 6, 7 oder 8-bit-Übertragung,
+* Parität, Anzahl Start-Stopbits, XON/XOFF (wie z.B. das bekannte 8N1) usw.
+
+Das ist Herstellersache und somit für jedes Gerät herauszufinden. Ohne die richtige und korrekt eingestellte Schnittstelle wird eine Modbus-Anbindung nicht funktionieren.
+
+__**WIE OFT**__ Daten übertragen werden, legt Modbus ebenfalls nicht fest. Es handelt sich hier um klassisches 'Polling' - das heisst, ein Master schickt eine konkrete Anfrage an einen Client, und nur dann schickt dieser eine Antwort mit den angefragten Daten.
+
+### Modbus ASCII, RTU und TCP
 
 Ursprünglich wurden bei Modbus die Daten im Klartext übertragen (Modbus/ASCII):<br/>
 `:|Zieladresse|Funktion(Abfragen/Schreiben)|Nutzdaten_Klartext|Prüfsumme|Endsequenz`<br/>
@@ -118,10 +162,7 @@ Die Trovis 'spricht' RTU - daher ist es wichtig, dass der verwendete USB-/LAN-Ad
 
 Viele Adapter bringen heute bereits auf ihrer Netzwerkseite einen Modbus-TCP-Server mit, der auf der seriellen Seite trotzdem per RTU kommunizieren kann. Der Adapter spielt dann Übersetzer für TCP/RTU. Dies ist aber nicht bei allen Adaptern der Fall. Deshalb: Augen auf beim Adapterkauf.
 
-> Wichtig: Modbus-Geräte werden über eindeutige Adressen angesprochen - z.B. bekommt die Abfragesoftware auf dem PC die Adresse 1, während die Trovis die Adresse 3 hat.<br/><br/>Die höchste verwendbare Adresse an der Trovis ist theoretisch die 255. Diese hat sie auch erstmal nach einem Neustart, bis die tatsächliche Adresse eingestellt wird. In der Praxis funktionieren keine Adressen >247 im Dauerbetrieb (so wird z.B. 255 als sogenannte 'Broadcast'-Adresse verwendet, auf die alle Geräte hören). Deshalb läuft meine Trovis mit der Stationsadresse 247, einstellbar über PA6.
-
-_Für Interessierte - gute und tiefergehende Infos zu Modbus [hier](https://www.fernhillsoftware.com/help/drivers/modbus/modbus-protocol.html), [hier](https://www.modbustools.com/modbus.html), [hier](https://www.simplymodbus.ca/FC04.htm) und [hier](https://www.wut.de/e-57www-04-apde-000.php)._
-
+_Für Interessierte - gute und weitergehende Infos zu Modbus [hier](https://www.fernhillsoftware.com/help/drivers/modbus/modbus-protocol.html), [hier](https://www.modbustools.com/modbus.html), [hier](https://www.simplymodbus.ca/FC04.htm) und [hier](https://www.wut.de/e-57www-04-apde-000.php)._
 # Software
 
 ## TrovisView
