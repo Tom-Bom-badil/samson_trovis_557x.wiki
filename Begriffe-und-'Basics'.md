@@ -93,7 +93,7 @@ Es gibt viele verschiedene genormte Protokolle, die oft auch für bestimmte Schn
 
 Die meisten der Trovis-557x-Modelle (bis auf die 5575/Pewo PCR06/...) sprechen Modbus, ein sehr schlankes Protokoll, das es bereits seit Ende der 1970er Jahre gibt.
 
-Da Modbus im Grunde nur die Nachrichtenstruktur definiert, ist er im Grunde unabhängig von der darunter liegenden Hardware ('Physical Network Layer'). Üblicherweise wird er aufgrund seiner Schlankheit jedoch bei seriellen Schnittstellen wie RS232, RS422 oder RS485 eingesetzt.
+Da Modbus im Grunde nur die Nachrichtenstruktur definiert, ist er im Grunde unabhängig von der darunter liegenden Hardware ('Physical Network Layer'). Üblicherweise wird er aufgrund seiner Schlankheit jedoch bei seriellen Schnittstellen wie RS232, RS422 oder RS485 eingesetzt (siehe oben - [Schnittstelle I](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Begriffe-und-'Basics'#schnittstelle-i-an-der-trovis---das-was-in-der-buchse-drin-ist)).
 
 ### Was Modbus definiert
 
