@@ -112,7 +112,7 @@ Das war es schon - für eine funktionierende Geräteanbindung braucht es aber vi
 
 ### Was Modbus NICHT definiert
 
-_**WAS**_ in welchem Speicherplatz eines Gerätes steht, definiert Modbus nicht. Bei einem Gerät steht an der Speicherstelle (Register) #0815 die Außentemperatur, beim nächsten der aktuelle Puls eines Patienten, beim Dritten die Netzfrequenz eines Stromnetzes, und beim vierten als ASCII-Code der erste Buchstabe der Gerätebezeichnung.
+_**WAS**_ in welchem Speicherplatz eines Gerätes steht, definiert Modbus nicht. Bei einem Gerät steht an der Speicherstelle (Register) #0815 die Außentemperatur, beim nächsten der aktuelle Puls eines Patienten, beim Dritten die Netzfrequenz eines Stromnetzes, und beim vierten der ASCII-Code des ersten Buchstabens der Hersteller-Gerätebezeichnung.
 
 Daher ist es wichtig, sich Listen der Register und Coils der anzuschließenden Geräte zu besorgen, denn die sind immer hersteller- und/oder gerätespezifisch.
 
