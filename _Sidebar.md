@@ -80,7 +80,7 @@
     * [socat (Linux)](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Begriffe-und-'Basics'#socat-linux)
     * [mbusd (Linux)](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Begriffe-und-'Basics'#mbusd-linux)
     * [USR VCOM (Windows)](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Begriffe-und-'Basics'#vcom-windows)
-  * [Protokoll (Modbus RTU vs TCP)](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Begriffe-und-'Basics'#protokoll-modbus-rtu-vs-tcp)
+  * [Protokoll - Modbus für Dummies](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Begriffe-und-'Basics'#protokoll---modbus-f%C3%BCr-dummies)
 * [Herstellersoftware](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Begriffe-und-'Basics'#software)
   * [TrovisView](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Begriffe-und-'Basics'#trovisview)
   * [Firmware-Updater](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Begriffe-und-'Basics'#firmware-updater)
