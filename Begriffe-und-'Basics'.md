@@ -97,7 +97,7 @@ Modbus definiert nur die Nachrichtenstruktur, ist also im Grunde unabhängig von
 
 ### Was Modbus definiert
 
-Oft kommen Anfragen wie: _"Mein Wechselrichter / Stromzähler / WP-Controller / WMZ hat eine Standard Modbus-Schnittstelle. Wie binde ich den an?"_
+Oft kommen Anfragen wie: _"Mein Wechselrichter / Stromzähler / WP-Controller / WMZ / Heizungsregler hat eine Standard Modbus-Schnittstelle. Wo finde ich dafür eine Standard Modbus-Schnitttelle?"_
 
 Hier ist schon die Fragestellung falsch - denn so etwas wie 'Standard Modbus'-Geräte gibt es nicht. Das Modbus-Protokoll definiert nur:
 
@@ -108,11 +108,11 @@ Hier ist schon die Fragestellung falsch - denn so etwas wie 'Standard Modbus'-Ge
 
 Das war es auch schon - für eine funktionierende Geräteanbindung braucht es aber viel mehr (siehe nächster Abschnitt).
 
-> Wichtig: Gemäß Punkt 1 werden Modbus-Geräte über eindeutige Adressen angesprochen.<br/><br/>Die höchste verwendbare Adresse an der Trovis ist theoretisch die 255 (8 Bit-Adresierung). Diese hat sie auch erstmal nach einem Neustart, bis die eingestellte Adresse verwendet wird.<br/>In der Praxis funktionieren keine Adressen >247 im Dauerbetrieb (so wird z.B. 255 als sogenannte 'Broadcast'-Adresse verwendet, auf die alle Geräte hören). Deshalb läuft meine Trovis mit der Stationsadresse 247, einstellbar über PA6.
+> Wichtig: Gemäß Punkt 1 werden Modbus-Geräte über eindeutige Adressen angesprochen.<br/>Die höchste verwendbare Adresse an der Trovis ist theoretisch die 255 (8 Bit-Adresierung). Diese hat sie auch erstmal nach einem Neustart, bis die eingestellte Adresse verwendet wird.<br/>In der Praxis funktionieren keine Adressen >247 im Dauerbetrieb (so wird z.B. 255 als sogenannte 'Broadcast'-Adresse verwendet, auf die alle Geräte hören). Deshalb läuft meine Trovis mit der Stationsadresse 247, einstellbar über PA6.
 
 ### Was Modbus NICHT definiert
 
-_**WAS**_ in welchem Speicherplatz eines Gerätes steht, definiert Modbus nicht. Bei einem Gerät steht an der Speicherstelle (Register) #0815 die Außentemperatur, beim nächsten der aktuelle Puls eines Patienten, beim Dritten die Netzfrequenz eines Stromnetzes, und beim vierten der ASCII-Code des ersten Buchstabens der Hersteller-Gerätebezeichnung.
+_**WAS**_ in welchem Speicherplatz eines Gerätes steht, definiert Modbus nicht. Bei dem einen Gerät steht an der Speicherstelle #0815 die Außentemperatur, beim nächsten der aktuelle Puls eines Patienten, beim Dritten die Netzfrequenz eines Stromnetzes, und beim vierten der ASCII-Code des ersten Buchstabens der Hersteller-Gerätebezeichnung.
 
 Daher ist es wichtig, sich Listen der Register und Coils der anzuschließenden Geräte zu besorgen, denn die sind immer hersteller- und/oder gerätespezifisch.
 
