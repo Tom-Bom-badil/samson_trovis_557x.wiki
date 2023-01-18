@@ -130,11 +130,11 @@ Daher ist es wichtig, sich Listen der Register und Coils der anzuschließenden G
 Manche Daten müssen nach dem Auslesen oder vor dem Beschreiben sogar aufbereitet werden, denn Modbus-Register fassen nur 16 Bit und damit nur einen begrenzten Zahlenbereich (2^16 = 0..65.535).
 
 > Ein Beispiel: Register #40815 - #40817 auf einer Trovis enthalten den aktuellen Zählerstand des ersten von bis zu sechs gleichzeitig möglichen, per MBus angeschlossenen Wärmemengenzählern. Bei der Implementierung muss ich folgendes wissen (die drei Register enhalten beispielsweise die Zahlen 62 / 891 / 275):<br/><br/>
-  - Zählerstand = Zehntausenderstellen + Einerstellen + Nachkommastellen<br/>
-  - Zählerstand = (#40815 x 10^4) + (#40816 x 10^0) + (#40817 x 10^-3)<br/>
-  - Zählerstand = 62x10^4 + 891x10^0 + 275x10^-3<br/>
-  - Zählerstand = 62.000 + 891 + 0,275<br/>
-  - Zählerstand = 62.891,275<br/><br/>
+_Zählerstand = Zehntausenderstellen + Einerstellen + Nachkommastellen<br/>_
+_Zählerstand = (#40815 x 10^4) + (#40816 x 10^0) + (#40817 x 10^-3)<br/>_
+_Zählerstand = 62x10^4 + 891x10^0 + 275x10^-3<br/>_
+_Zählerstand = 62.000 + 891 + 0,275<br/>_
+_Zählerstand = 62.891,275_<br/><br/>
 Ich kann zwar alle drei Register einzeln für sich auslesen, bekomme dabei aber keinen in sich plausiblen Wert, sofern ich die zugehörige Berechnungsformel nicht kenne oder ich nicht weiss, dass ich diese drei Register mathematisch auswerten und addieren muss - z.B. weil der Hersteller dazu keine Informationen gegeben hat (leider bei vielen Herstellern der Fall).
 
 ### Modbus ASCII, RTU und TCP
