@@ -112,7 +112,18 @@ Das war es auch schon - für eine funktionierende Geräteanbindung braucht es ab
 
 ### Was Modbus NICHT definiert
 
-_**WAS**_ in welchem Speicherplatz eines Gerätes steht, definiert Modbus nicht. Bei dem einen Gerät steht an der Speicherstelle #0815 die Außentemperatur, beim nächsten der aktuelle Puls eines Patienten, beim Dritten die Netzfrequenz eines Stromnetzes, und beim vierten der ASCII-Code des ersten Buchstabens der Hersteller-Gerätebezeichnung.
+_**WIE**_ die Daten technisch zu übertragen sind (also über welche Schnittstelle, mit welcher Geschwindigkeit und über was für ein Verkabelungssystem), definiert Modbus nicht:
+
+* Seriell RS232 / 422 / 485 Zweidraht/Vierdraht, parallel Centronics LPT, Netzwerk,
+* 9.600 / 19.200 / 115.200 baud,
+* 6, 7 oder 8-bit-Übertragung,
+* Parität, Anzahl Start-Stopbits, XON/XOFF (wie z.B. das bekannte 8N1) usw.
+
+Das ist Herstellersache und somit für jedes Gerät herauszufinden. Ohne die richtige und korrekt eingestellte Schnittstelle wird eine Modbus-Anbindung nicht funktionieren.
+
+_**WIE OFT**_ Daten übertragen werden, legt Modbus ebenfalls nicht fest. Es handelt sich hier um klassisches 'Polling' - das heisst, ein Master schickt eine konkrete Anfrage an einen Client, und nur dann schickt dieser eine Antwort mit den angefragten Daten.
+
+_**WAS**_ in welchem Speicherplatz eines Gerätes steht, definiert Modbus ebenfalls nicht. Bei dem einen Gerät steht an der Speicherstelle #0815 die Außentemperatur, beim nächsten der aktuelle Puls eines Patienten, beim Dritten die Netzfrequenz eines Stromnetzes, und beim vierten der ASCII-Code des ersten Buchstabens der Hersteller-Gerätebezeichnung.
 
 Daher ist es wichtig, sich Listen der Register und Coils der anzuschließenden Geräte zu besorgen, denn die sind immer hersteller- und/oder gerätespezifisch.
 
@@ -127,17 +138,6 @@ Ein Beispiel: Register #40815 - #40817 auf einer Trovis enthalten den aktuellen 
 * Zählerstand = 62.891,275
 
 Ich kann zwar alle drei Register einzeln für sich auslesen, bekomme dabei aber keinen in sich plausiblen Wert, sofern ich die zugehörige Berechnungsformel nicht kenne oder ich nicht weiss, dass ich diese drei Register mathematisch auswerten und addieren muss - z.B. weil der Hersteller dazu keine Informationen gegeben hat (leider bei vielen Herstellern der Fall).
-
-_**WIE**_ die Daten technisch zu übertragen sind (also über welche Schnittstelle, mit welcher Geschwindigkeit und über was für ein Verkabelungssystem), definiert Modbus übrigens ebenfalls nicht:
-
-* Seriell RS232 / 422 / 485 Zweidraht/Vierdraht, parallel Centronics LPT, Netzwerk,
-* 9.600 / 19.200 / 115.200 baud,
-* 6, 7 oder 8-bit-Übertragung,
-* Parität, Anzahl Start-Stopbits, XON/XOFF (wie z.B. das bekannte 8N1) usw.
-
-Das ist Herstellersache und somit für jedes Gerät herauszufinden. Ohne die richtige und korrekt eingestellte Schnittstelle wird eine Modbus-Anbindung nicht funktionieren.
-
-_**WIE OFT**_ Daten übertragen werden, legt Modbus ebenfalls nicht fest. Es handelt sich hier um klassisches 'Polling' - das heisst, ein Master schickt eine konkrete Anfrage an einen Client, und nur dann schickt dieser eine Antwort mit den angefragten Daten.
 
 ### Modbus ASCII, RTU und TCP
 
