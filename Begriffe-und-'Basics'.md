@@ -101,12 +101,12 @@ Oft kommen Anfragen wie: _"Mein Wechselrichter / Stromzähler / WP-Controller / 
 
 Hier ist schon die Fragestellung falsch - denn so etwas wie 'Standard Modbus'-Geräte gibt es nicht. Das Modbus-Protokoll definiert nur:
 
-* dass es adressierbare Geräte gibt (8 oder 16 Bit-Adressierung, also <br/> 1..256 oder 1..65.536 gleichzeitig mögliche Geräte),
-* dass es in diesen Geräten nummerierte Speicherplätze gibt, in denen<br/>  - Werte (16-bit Register) oder<br/>-   Statusinformationen (Einzelbits = Coils = 0/1, an/aus, ja/nein)<br/>abgelegt sind,
-* ob und wie diese Speicherplätze gelesen und beschrieben werden können (Funktionscodes 1-15),
-* wie die Datenpakete für das Lesen und Schreiben sowie die zugehörigen Antworten inhaltlich aufzubauen sind.
+* dass es adressierbare **Geräte** gibt (8 oder 16 Bit-Adressierung, <br/>also 1..256 oder 1..65.536 gleichzeitig mögliche Geräte),
+* dass es in diesen Geräten nummerierte **Speicherplätze** gibt, in denen<br/>  - Werte (16-bit Register) oder<br/>-   Statusinformationen (Einzelbits = Coils = 0/1, an/aus, ja/nein)<br/>abgelegt sind,
+* ob und wie man diese Speicherplätze **lesen und beschreiben** kann (Funktionscodes 1-15),
+* wie die **Datenpakete** für das Lesen und Schreiben sowie die zugehörigen Antworten inhaltlich aufzubauen sind.
 
-Das war es auch schon - für eine funktionierende Geräteanbindung braucht es aber viel mehr (siehe nächster Abschnitt).
+Das war es auch schon - für eine funktionierende Geräteanbindung braucht es aber noch viel mehr (siehe nächster Abschnitt).
 
 > Wichtig: Gemäß Punkt 1 werden Modbus-Geräte über eindeutige Adressen angesprochen.<br/>Die höchste verwendbare Adresse an der Trovis ist theoretisch die 255 (8 Bit-Adresierung). Diese hat sie auch erstmal nach einem Neustart, bis die eingestellte Adresse verwendet wird.<br/>In der Praxis funktionieren keine Adressen >247 im Dauerbetrieb (so wird z.B. 255 als sogenannte 'Broadcast'-Adresse verwendet, auf die alle Geräte hören). Deshalb läuft meine Trovis mit der Stationsadresse 247, einstellbar über PA6.
 
