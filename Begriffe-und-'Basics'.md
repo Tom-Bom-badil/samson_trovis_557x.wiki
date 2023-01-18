@@ -121,7 +121,7 @@ _**WIE**_ die Daten technisch zu übertragen sind (also über welche Schnittstel
 
 Das ist Herstellersache und somit für jedes Gerät herauszufinden. Ohne die richtige und korrekt eingestellte Schnittstelle wird eine Modbus-Anbindung nicht funktionieren.
 
-_**WIE OFT**_ Daten übertragen werden, legt Modbus ebenfalls nicht fest. Es handelt sich hier um klassisches 'Polling' - das heisst, ein Master schickt eine konkrete Anfrage an einen Client, und nur dann schickt dieser eine Antwort mit den angefragten Daten.
+_**WIE OFT**_ Daten übertragen werden, legt Modbus ebenfalls nicht fest. Es handelt sich hier um klassisches 'Polling' - das heisst, ein Master schickt eine konkrete Anfrage an einen Client, und nur dann schickt dieser eine Antwort mit den angefragten Daten. Von sich aus bzw. ohne konkrete Anfrage wird also kein Gerät einfach so Daten auf den Bus senden.
 
 _**WAS**_ in welchem Speicherplatz eines Gerätes steht, definiert Modbus ebenfalls nicht. Bei dem einen Gerät steht an der Speicherstelle #0815 die Außentemperatur, beim nächsten der aktuelle Puls eines Patienten, beim Dritten die Netzfrequenz eines Stromnetzes, und beim vierten der ASCII-Code des ersten Buchstabens der Hersteller-Gerätebezeichnung.
 
