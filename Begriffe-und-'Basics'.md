@@ -93,22 +93,22 @@ Es gibt viele verschiedene genormte Protokolle, die oft auch für bestimmte Schn
 
 Die meisten der Trovis-557x-Modelle (bis auf die 5575/Pewo PCR06/...) sprechen Modbus, ein sehr schlankes Protokoll, das es bereits seit Ende der 1970er Jahre gibt.
 
-Modbus definiert im Grunde nur die Nachrichtenstruktur, ist also im Grunde unabhängig von der darunter liegenden Hardware ('Physical Network Layer'). Üblicherweise wird Modbus aufgrund seiner Schlankheit jedoch bei seriellen Schnittstellen wie RS232, RS422 oder RS485 eingesetzt (siehe oben - [Schnittstelle I](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Begriffe-und-'Basics'#schnittstelle-i-an-der-trovis---das-was-in-der-buchse-drin-ist)).
+Modbus definiert nur die Nachrichtenstruktur, ist also im Grunde unabhängig von der darunter liegenden Hardware ('Physical Network Layer'). Üblicherweise wird Modbus aufgrund seiner Schlankheit jedoch bei seriellen Schnittstellen wie RS232, RS422 oder RS485 eingesetzt (siehe oben - [Schnittstelle I](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Begriffe-und-'Basics'#schnittstelle-i-an-der-trovis---das-was-in-der-buchse-drin-ist)).
 
 ### Was Modbus definiert
 
-Oft kommen Anfragen wie: __"Mein Wechselrichter / Stromzähler / WP-Controller / WMZ hat eine Standard-Modbus Schnittstelle. Wie binde ich den an?"__
+Oft kommen Anfragen wie: _"Mein Wechselrichter / Stromzähler / WP-Controller / WMZ hat eine Standard Modbus-Schnittstelle. Wie binde ich den an?"_
 
-Im Grunde gibt es aber so etwas wie 'Standard Modbus'-Geräte nicht. Denn das Modbus-Protokoll definiert nur:
+Hier ist schon die Fragestellung falsch - denn so etwas wie 'Standard Modbus'-Geräte gibt es nicht. Das Modbus-Protokoll definiert nur:
 
-* dass es direkt adressierbare Geräte in einem verkabelten System gibt (8 oder 16 Bit-Adressierung:<br/> 1..256 oder 1..65.536 gleichzeitig mögliche Geräte),
-* dass es in diesen Geräten numerierte Speicherplätze gibt, in denen<br/>- Werte (16-bit Register) oder<br/>- Statusinformationen (Einzelbits = Coils = 0/1, an/aus, ja/nein)<br/>abgelegt sind,
+* dass es adressierbare Geräte gibt (8 oder 16 Bit-Adressierung, also <br/> 1..256 oder 1..65.536 gleichzeitig mögliche Geräte),
+* dass es in diesen Geräten nummerierte Speicherplätze gibt, in denen<br/>  - Werte (16-bit Register) oder<br/>-   Statusinformationen (Einzelbits = Coils = 0/1, an/aus, ja/nein)<br/>abgelegt sind,
 * ob und wie diese Speicherplätze gelesen und beschrieben werden können (Funktionscodes 1-15),
 * wie die Datenpakete für das Lesen und Schreiben sowie die zugehörigen Antworten inhaltlich aufzubauen sind.
 
-Das war es schon - für eine funktionierende Geräteanbindung braucht es aber viel mehr (siehe nächster Abschnitt).
+Das war es auch schon - für eine funktionierende Geräteanbindung braucht es aber viel mehr (siehe nächster Abschnitt).
 
-> Wichtig: Gemäß Punkt 1 werden Modbus-Geräte über eindeutige Adressen angesprochen - z.B. bekommt die Abfragesoftware auf dem PC die Adresse 1, während die Trovis die Adresse 3 hat.<br/><br/>Die höchste verwendbare Adresse an der Trovis ist theoretisch die 255 (8 Bit-Adresierung). Diese hat sie auch erstmal nach einem Neustart, bis die tatsächliche Adresse eingestellt wird. In der Praxis funktionieren keine Adressen >247 im Dauerbetrieb (so wird z.B. 255 als sogenannte 'Broadcast'-Adresse verwendet, auf die alle Geräte hören). Deshalb läuft meine Trovis mit der Stationsadresse 247, einstellbar über PA6.
+> Wichtig: Gemäß Punkt 1 werden Modbus-Geräte über eindeutige Adressen angesprochen.<br/><br/>Die höchste verwendbare Adresse an der Trovis ist theoretisch die 255 (8 Bit-Adresierung). Diese hat sie auch erstmal nach einem Neustart, bis die eingestellte Adresse verwendet wird.<br/>In der Praxis funktionieren keine Adressen >247 im Dauerbetrieb (so wird z.B. 255 als sogenannte 'Broadcast'-Adresse verwendet, auf die alle Geräte hören). Deshalb läuft meine Trovis mit der Stationsadresse 247, einstellbar über PA6.
 
 ### Was Modbus NICHT definiert
 
