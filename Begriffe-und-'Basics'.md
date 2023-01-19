@@ -121,13 +121,13 @@ _**WIE**_ die Daten technisch zu übertragen sind (also über welche Schnittstel
 
 Das ist Herstellersache und somit für jedes Gerät herauszufinden. Ohne die richtige und korrekt eingestellte Schnittstelle wird eine Modbus-Anbindung nicht funktionieren.
 
-_**WIE OFT**_ Daten übertragen werden, legt Modbus ebenfalls nicht fest. Es handelt sich hier um klassisches 'Polling' - das heisst, ein Master schickt eine konkrete Anfrage an eine Client-Adresse, und nur dann antwortet dieser Client mit den angefragten Daten. Von sich aus bzw. ohne konkrete Anfrage wird also kein Gerät einfach so Daten auf den Bus senden.
+_**WIE OFT**_ Daten übertragen werden, legt Modbus ebenfalls nicht fest. Es handelt sich hier um klassisches 'Polling' - das heißt, ein Master schickt eine konkrete Anfrage an einen Client, und nur dann antwortet dieser Client mit den angefragten Daten. Von sich aus bzw. ohne konkrete Anfrage wird kein Gerät einfach so Daten preisgeben oder 'auf Verdacht' senden.
 
-_**WAS**_ in welchem Speicherplatz eines Gerätes steht, definiert Modbus ebenfalls nicht. Bei dem einen Gerät steht an der Speicherstelle #0815 die Außentemperatur, beim nächsten der aktuelle Puls eines Patienten, beim Dritten die Netzfrequenz des Stromnetzes, und beim vierten der ASCII-Code des ersten Buchstabens der Hersteller-Gerätebezeichnung.
+_**WAS**_ in welchem Speicherplatz eines Gerätes steht, definiert Modbus ebenfalls nicht. Bei dem einen Gerät steht an der Speicherstelle #0815 die Außentemperatur, beim nächsten der aktuelle Puls eines Patienten, beim Dritten die Netzfrequenz des Stromnetzes, und beim vierten der ASCII-Code der ersten beiden Buchstabens der Hersteller-Gerätebezeichnung.
 
 Daher ist es wichtig, sich Listen der Register und Coils der anzuschließenden Geräte zu besorgen, denn diese sind immer hersteller- und/oder gerätespezifisch.
 
-Manche Daten müssen nach dem Auslesen oder vor dem Beschreiben sogar aufbereitet werden, denn Modbus-Register fassen nur 16 Bit und damit nur einen begrenzten Zahlenbereich (2^16 = 0..65.535).
+Manche Daten müssen nach dem Auslesen oder vor dem Beschreiben sogar aufbereitet werden, denn Modbus-Register fassen nur 16 Bit und damit nur einen begrenzten Zahlenbereich (2^16 = 0..65.535). Bei einigen Implementierungen werden auch Register kombiniert - z.B. wird aus zwei 16Bit-Registern dann ein 32Bit-Register. In letzterem Fall muss man noch die Bytereihenfolge beachten, die der Hersteller in die Client-Firmware implementiert hat (siehe [Little/Big Endian](https://de.wikipedia.org/wiki/Byte-Reihenfolge)).
 
 > Ein Beispiel: Register #40815 - #40817 auf einer Trovis enthalten den aktuellen Zählerstand des ersten von bis zu sechs gleichzeitig möglichen, per MBus angeschlossenen Wärmemengenzählern. Bei der Implementierung muss ich folgendes wissen (die drei Register enhalten beispielsweise die Zahlen 62 / 891 / 275):<br/><br/>
 _Zählerstand = Zehntausenderstellen + Einerstellen + Nachkommastellen<br/>_
