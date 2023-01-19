@@ -93,16 +93,16 @@ Es gibt viele verschiedene genormte Protokolle, die oft auch für bestimmte Schn
 
 Die meisten der Trovis-557x-Modelle (bis auf die 5575/Pewo PCR06/...) sprechen Modbus, ein sehr schlankes Protokoll, das es bereits seit Ende der 1970er Jahre gibt.
 
-Modbus definiert nur die Nachrichtenstruktur, ist also im Grunde unabhängig von der darunter liegenden Hardware ('Physical Network Layer'). Üblicherweise wird Modbus aufgrund seiner Schlankheit jedoch bei seriellen Schnittstellen wie RS232, RS422 oder RS485 eingesetzt (siehe oben - [Schnittstelle I](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Begriffe-und-'Basics'#schnittstelle-i-an-der-trovis---das-was-in-der-buchse-drin-ist)).
+Da Modbus eine reine Protokolldefinition ist, ist er unabhängig von der darunter liegenden Hardware ('Physical Network Layer'). Üblicherweise wird er aufgrund seiner Schlankheit bei seriellen Schnittstellen wie RS232, RS422 oder RS485 eingesetzt (siehe oben - [Schnittstelle I](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Begriffe-und-'Basics'#schnittstelle-i-an-der-trovis---das-was-in-der-buchse-drin-ist)).
 
 ### Was Modbus definiert
 
 Oft kommen Anfragen wie: _"Mein Wechselrichter / Stromzähler / WP-Controller / WMZ / Heizungsregler hat eine Standard Modbus-Schnittstelle. Wo finde ich dafür eine Standard Modbus-Schnitttelle?"_
 
-Hier ist schon die Fragestellung falsch - denn so etwas wie 'Standard Modbus'-Geräte gibt es nicht. Das Modbus-Protokoll definiert nur:
+Solche Fragen können ohne weitere Informationen nicht beantwortet werden, denn so etwas wie 'Standard Modbus'-Geräte gibt es nicht. Das Modbus-Protokoll definiert nur:
 
-* dass es adressierbare **Geräte** gibt (8 oder 16 Bit-Adressierung, <br/>also 1..256 oder 1..65.536 gleichzeitig mögliche Geräte),
-* dass es in diesen Geräten nummerierte **Speicherplätze** gibt, in denen<br/>  - Werte (16-bit Register) oder<br/>-   Statusinformationen (Einzelbits = Coils = 0/1, an/aus, ja/nein)<br/>abgelegt sind,
+* dass es adressierbare **Geräte** gibt (8 oder 16 Bit-Adressierung, also 1..256 oder 1..65.536 gleichzeitig mögliche Geräte),
+* dass es in diesen Geräten nummerierte **Speicherplätze** gibt, in denen Werte (16-bit Register) oder Statusinformationen / Schalter (Einzelbits = Coils = 0/1, an/aus, ja/nein) abgelegt sind,
 * ob und wie man diese Speicherplätze **lesen und beschreiben** kann (Funktionscodes 1-15),
 * wie die **Datenpakete** für das Lesen und Schreiben sowie die zugehörigen Antworten inhaltlich aufzubauen sind.
 
@@ -114,7 +114,7 @@ Das war es auch schon - für eine funktionierende Geräteanbindung braucht es ab
 
 _**WIE**_ die Daten technisch zu übertragen sind (also über welche Schnittstelle, mit welcher Geschwindigkeit und über was für ein Verkabelungssystem), definiert Modbus nicht:
 
-* Seriell RS232 / 422 / 485 Zweidraht/Vierdraht, parallel Centronics LPT, Netzwerk,
+* Seriell RS232 / 422 / 485 Zweidraht/Vierdraht, parallel Centronics, USB, LAN/WLAN,
 * 9.600 / 19.200 / 115.200 baud,
 * 6, 7 oder 8-bit-Übertragung,
 * Parität, Anzahl Start-Stopbits, XON/XOFF (wie z.B. das bekannte 8N1) usw.
@@ -135,7 +135,7 @@ _Zählerstand = (#40815 x 10^4) + (#40816 x 10^0) + (#40817 x 10^-3)<br/>_
 _Zählerstand = 62x10^4 + 891x10^0 + 275x10^-3<br/>_
 _Zählerstand = 62.000 + 891 + 0,275<br/>_
 _Zählerstand = 62.891,275_<br/><br/>
-Ich kann zwar alle drei Register einzeln für sich auslesen, bekomme dabei aber keinen in sich plausiblen Wert, sofern ich die zugehörige Berechnungsformel nicht kenne oder ich nicht weiss, dass ich diese drei Register mathematisch auswerten und addieren muss - z.B. weil der Hersteller dazu keine Informationen gegeben hat (leider bei vielen Herstellern der Fall).
+Man kann zwar alle drei Register einzeln auslesen, bekommt dann aber keinen plausiblen Gesamtwert, sofern die zugehörige Berechnungsformel nicht bekannt ist oder man nicht weiß, dass diese drei Register mathematisch ausgewertet und addiert werden müssen - z.B. weil der Hersteller dazu keine Informationen gegeben hat (das ist leider oft der Fall).
 
 ### Modbus ASCII, RTU und TCP
 
