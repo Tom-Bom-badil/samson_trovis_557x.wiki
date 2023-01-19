@@ -152,7 +152,7 @@ also z.B.
 `100msPause|GerätNr1|Schreiben|Register123,Wert=17|Prüf0815`
 
 Mit der Verbreitung der Computernetze wurde 2007 Modbus/TCP geschaffen, wo über Netzwerkport 502 kommuniziert wird:<br/>
-`[TCP-Header]Lfd_Nr|0000|Paketlänge|Ziel|Nutzdaten_binär[TCP-Endsequenz]`<br/>
+`[TCP-Header]Lfd_Nr|Protokoll_ID|Paketlänge|Ziel|Nutzdaten_binär[TCP-Endsequenz]`<br/>
 also z.B.
 `[TCP-Header]0001|0000|20Zeichen|GerätNr1|LeseRegister123[TCP-Endsequenz]`
 
