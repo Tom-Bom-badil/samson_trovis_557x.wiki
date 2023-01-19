@@ -151,7 +151,7 @@ Um die Geschwindigkeit zu erhöhen, wurde die Kommunikation später binär durch
 also z.B.
 `100msPause|GerätNr1|Schreiben|Register123,Wert=17|Prüf0815`
 
-Mit der Verbreitung der Computernetze wurde 2007 Modbus/TCP geschaffen, wo per TCP/IP über den Standard-Port 502 kommuniziert wird:<br/>
+Mit der Verbreitung der Computernetze wurde 2007 Modbus/TCP geschaffen, wo über das Netz per Port 502 kommuniziert wird:<br/>
 `[TCP-Header]Lfd_Nr|0000|Paketlänge|Ziel|Nutzdaten_binär[TCP-Endsequenz]`<br/>
 also z.B.
 `[TCP-Header]0001|0000|20Zeichen|GerätNr1|LeseRegister123[TCP-Endsequenz]`
