@@ -97,9 +97,9 @@ Da Modbus eine reine Protokolldefinition ist, ist er unabhängig von der darunte
 
 ### Was Modbus definiert
 
-Oft kommen Anfragen wie: _"Mein Wechselrichter / Stromzähler / WP-Controller / WMZ / Heizungsregler hat eine Standard Modbus-Schnittstelle. Wo finde ich dafür eine Standard Modbus-Schnitttelle?"_
+Oft kommen Anfragen wie: _"Mein Wechselrichter / Stromzähler / WP-Controller / WMZ / Heizungsregler hat eine Standard Modbus-Schnittstelle. Welcher Adapter wird empfohlen, um das Gerät XYZ anzubinden?"_
 
-Solche Fragen können ohne weitere Informationen nicht beantwortet werden, denn so etwas wie 'Standard Modbus'-Geräte gibt es nicht. Das Modbus-Protokoll definiert nur:
+Solche Fragen können ohne weitere Informationen nicht beantwortet werden, denn so etwas wie 'Standard Modbus'-Geräte gibt es im Grunde nicht. Das Modbus-Protokoll definiert nur:
 
 * dass es adressierbare **Geräte** gibt (8 oder 16 Bit-Adressierung, also 1..256 oder 1..65.536 gleichzeitig mögliche Geräte),
 * dass es in diesen Geräten nummerierte **Speicherplätze** gibt, in denen Werte (16-bit Register) oder Statusinformationen / Schalter (Einzelbits = Coils = 0/1, an/aus, ja/nein) abgelegt sind,
