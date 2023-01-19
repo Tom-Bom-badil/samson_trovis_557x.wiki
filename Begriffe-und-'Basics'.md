@@ -139,26 +139,30 @@ Man kann zwar alle drei Register einzeln auslesen, bekommt dann aber keinen plau
 
 ### Modbus ASCII, RTU und TCP
 
-Ursprünglich wurden bei Modbus die Daten im Klartext übertragen (Modbus/ASCII):<br/>
-`:|Zieladresse|Funktion(Abfragen/Schreiben)|Nutzdaten_Klartext|Prüfsumme|Endsequenz`<br/>
+Oft fallen im Zusammenhang mit Modbus die Begriffe RTU und TCP. Beide Varianten werden häufig verwendet. Es handelt sich um den Modus, in dem das Modbus-Protokoll betrieben wird:
+
+Ursprünglich (Ende 1970er) wurden bei Modbus die Daten im Klartext übertragen (Modbus/ASCII):<br/>
+`:|Zieladresse|Funktionscode|Nutzdaten_Klartext|Prüfsumme|Endsequenz`<br/>
 also z.B.
-`:|GerätNr1|Abfrage|Register123|0815|CrLf`
+`:|GerätNr1|Abfrage|Register123|Prüf0815|CrLf`
 
 Um die Geschwindigkeit zu erhöhen, wurde die Kommunikation später binär durchgeführt (Modbus/RTU):
-`Wartezeit|Zieladresse|Funktion(Abfragen/Schreiben)|Nutzdaten_binär|Prüfsumme`<br/>
+`Wartezeit|Zieladresse|Funktionscode|Nutzdaten_binär|Prüfsumme`<br/>
 also z.B.
-`100msPause|GerätNr1|Abfrage|Register123|0815`
+`100msPause|GerätNr1|Schreiben|Register123,Wert=17|Prüf0815`
 
 Mit der Verbreitung der Computernetze wurde 2007 Modbus/TCP geschaffen, wo per TCP/IP über den Standard-Port 502 kommuniziert wird:<br/>
 `[TCP-Header]Lfd_Nr|0000|Paketlänge|Ziel|Nutzdaten_binär[TCP-Endsequenz]`<br/>
 also z.B.
 `[TCP-Header]0001|0000|20Zeichen|GerätNr1|LeseRegister123[TCP-Endsequenz]`
 
-Man sieht sehr deutlich, dass sich /RTU und /TCP stark unterscheiden.
+Man sieht sehr deutlich, dass sich RTU und TCP vom Aufbau her sehr stark unterscheiden - die Auswahl des richtigen Modus ist also wichtig und richtet sich nach dem abzufragenden Client.
 
-Die Trovis 'spricht' RTU - daher ist es wichtig, dass der verwendete USB-/LAN-Adapter nicht nur die gleiche physikalische Schnittstelle wie die Trovis hat (RS232) und die richtigen Pins an der Trovis verbunden sind (siehe Schnittstellen I), sondern dass er auf der seriellen Seite auch 'RTU-fähig' ist.
+> Tip für die Fehlersuche bei unbekannten Geräten: Wie so oft bei TCP/IP, weichen manche Hersteller vom Standardport ab und wählen statt Port 502 einen beliebigen anderen - z.B. 1502.
 
-Viele Adapter bringen heute bereits auf ihrer Netzwerkseite einen Modbus-TCP-Server mit, der auf der seriellen Seite trotzdem per RTU kommunizieren kann. Der Adapter spielt dann Übersetzer für TCP/RTU. Dies ist aber nicht bei allen Adaptern der Fall. Deshalb: Augen auf beim Adapterkauf.
+Die Trovis 'spricht' RTU - daher ist es wichtig, dass der verwendete USB-/LAN-Adapter nicht nur die gleiche physikalische Schnittstelle wie die Trovis hat (RS232) und die richtigen Pins an der Trovis verbunden sind (Masse, RxD/TxD gekreuzt - siehe Schnittstellen I), sondern dass er auf der seriellen Seite auch 'RTU-fähig' ist.
+
+Viele Adapter bringen heute bereits auf ihrer Netzwerkseite einen Modbus-TCP-Server mit, der auf der seriellen Seite trotzdem per RTU mit dem Client kommunizieren kann. Der Adapter spielt dann Übersetzer für TCP/RTU. Dies ist aber nicht bei allen Adaptern der Fall. Deshalb: Augen auf beim Adapterkauf.
 
 _Für Interessierte - gute und weitergehende Infos zu Modbus [hier](https://www.fernhillsoftware.com/help/drivers/modbus/modbus-protocol.html), [hier](https://www.modbustools.com/modbus.html), [hier](https://www.simplymodbus.ca/FC04.htm) und [hier](https://www.wut.de/e-57www-04-apde-000.php)._
 # Software
