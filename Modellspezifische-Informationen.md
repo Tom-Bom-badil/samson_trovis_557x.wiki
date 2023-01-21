@@ -25,7 +25,7 @@ Im Handbuch ist leider kein Pinout der Buchse enthalten.
 
 
 # 5573-1
-2 Heizkreise Rk1-Rk2, 1 WW-Kreis Rk4, 8 Sensoren, 0-10V, Modbus, KEIN Gerätebus, Zählerbus (M-Bus)
+2 Heizkreise Rk1-Rk2, 1 WW-Kreis Rk4, 8 Sensoren, 0-10V, Modbus, KEIN Gerätebus, Zählerbus (M-Bus), Grafikdisplay
 
 [Übersicht](https://www.samsongroup.com/document/t55730de.pdf) &nbsp;&nbsp;&nbsp;&nbsp; [Handbuch](https://www.samsongroup.com/document/e55731de.pdf) &nbsp;&nbsp;&nbsp;&nbsp; [Infos Samson](https://www.samsongroup.com/de/produkte-anwendungen/produkte/automationssysteme/5573-1/)
 
