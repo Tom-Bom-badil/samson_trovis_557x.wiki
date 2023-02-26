@@ -10,7 +10,7 @@ Die folgende Liste enthält RS232-Adapter, die in verschiedenen Projekten getest
 * [Elfin-EE10](http://www.hi-flying.com/elfin-ee10-elfin-ee11) :wrench:<br/>(warte auf Rückmeldung)
 
 # USB
-* [FT232RL (RS232, AZDelivery)](https://www.az-delivery.de/products/ftdi-adapter-ft232rl?variant=36542809426) :thumbsup:<br/>Der erste Adapter, der von mir erfolgreich an der Trovis getestet wurde.<br/>Im Grunde genau der Billig-Adapter, der für die Programmierung von ESP's verwendet wird.
+* [FT232RL (RS232, AZDelivery)](https://www.az-delivery.de/products/ftdi-adapter-ft232rl?variant=36542809426) :thumbsup:<br/>Der erste Adapter, der damals von mir erfolgreich an der Trovis getestet wurde.<br/>Es ist derselbe "Billig-Adapter", der auch für die Programmierung von ESP's verwendet wird.
 * [FT232RL/CH343G (Waveshare)](https://www.waveshare.com/usb-to-rs232-485-ttl.htm) :thumbsup:
 
 # ESP's (Espressif 'System on a chip' Platform)
