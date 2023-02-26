@@ -22,4 +22,4 @@ Die folgende Liste enthält RS232-Adapter, die in verschiedenen Projekten getest
 * [Wago 750-889](https://www.sps-forum.de/threads/modbus-rtu-750-889-trovis-5579.97677/) :thumbsup:
 
 # KNX
-* [Masifi Modbus KNX Gateway](https://github.com/Tom-Bom-badil/samson_trovis_557x/issues/3#issuecomment-1308986999) :thumbsup:<br/>Mittlerweile gibt es 2 funktionierende Trovis-Implementierungen mit diesem Modul.
+* [Masifi Modbus KNX Gateway](https://github.com/Tom-Bom-badil/samson_trovis_557x/issues/3#issuecomment-1308986999) :thumbsup:<br/>Mittlerweile gibt es zwei mir bekannte (und funktionierende) Trovis-Implementierungen mit diesem Modul.
