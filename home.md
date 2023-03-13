@@ -23,7 +23,7 @@ In diesem Projekt wird der Systembus verwendet, um über Modbus sogenannte "Regi
 
 Das Projekt besteht demzufolge aus 2 Teilen:
 
-* Einem speziell gefertigten seriellen Kabel und dem richtigen Setup der Schnittstelle für die Kommunikation PC <--> Regler. Dieser Schritt ist auch für die anderen hier verlinkten Anbindungen notwendig.
+* Einem speziell gefertigten seriellen Kabel und dem richtigen Setup der Schnittstelle für die Kommunikation PC <--> Regler. Dieser Schritt ist auch für die anderen hier verlinkten Anbindungen notwendig.<br/><br/>
 * Einer Erweiterung für meine eigene Heimautomation [smarthomeNG](https://github.com/smarthomeNG/smarthome/wiki) zum Lesen und Aufbereiten der Rohdaten („Plugin“). Diese soll gleichzeitig als Vorlage für weitere Anbindungen dienen (eine Liste der bestehenden Anbindungen findet man weiter unten im Inhaltsverzeichnis auf der rechten Seite).
 
 # Was wird benötigt, und was kostet das?
