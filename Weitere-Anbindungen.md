@@ -1,6 +1,6 @@
-Ich habe mich in die Trovis-Thematik eingearbeitet, um den Regler in mein bestehendes Smarthome-System einzubinden (smarthomeNG und smartVISU). Mittlerweile sind auch viele andere Anbindungen an andere Systeme erfolgt, der Versuch einer Liste hier.
+Ich habe mich in die Trovis-Thematik eingearbeitet, um den Regler in mein eigenes Smarthome-System einzubinden (smarthomeNG). Mittlerweile sind aber auch viele Anbindungen an andere Systeme erfolgt, daher der Versuch einer Liste hier.
 
-> Sollte in dieser Liste etwas fehlen, unvollständig oder falsch sein, bitte [hier](https://github.com/Tom-Bom-badil/samson_trovis_557x/issues/3) eine Kurzbeschreibung posten - vielen Dank!
+> Sollte ein System fehlen, etwas unvollständig oder falsch sein, bitte [hier](https://github.com/Tom-Bom-badil/samson_trovis_557x/issues/3) eine Kurzbeschreibung posten - vielen Dank!
 
 ## smarthomeNG (dieses Projekt)
 * Die Projektbeschreibung startet [hier](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki#wozu-dieses-projekt).
