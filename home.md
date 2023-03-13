@@ -10,7 +10,7 @@ Dieses Wiki soll weiterhin der Zusammenfassung von Informationen zu den verschie
 ![Beispiel](https://user-images.githubusercontent.com/20954551/196255234-71de8463-4bf9-4b84-9c23-816d685632e4.png)
 
 >  <s>Aufgrund vieler Rückfragen:
->  Leider gibt es schlechte Nachrichten für alle Besitzer der weit verbreiteten **Trovis 5575** bzw. des OEM **Pewo PCR06** - dieses Modell hat _**keinen**_ Modbus und kann deshalb nicht 'angezapft' werden. Ein Umbau auf ein anderes Modell ist natürlich möglich, erfordert jedoch auch den Austausch des Regler-Sockels. Die Reglereinstellungen nach einem solchen Umbau bleiben gleich, also vorher Werte notieren!</s><br/>
+>  Leider gibt es schlechte Nachrichten für alle Besitzer der weit verbreiteten **Trovis 5575** bzw. des OEM **Pewo PCR06** - dieses Modell hat _**keinen**_ Modbus und kann deshalb nicht 'angezapft' werden. Ein Umbau auf ein anderes Modell ist natürlich möglich, erfordert jedoch auch den Austausch des Regler-Sockels. Die Reglereinstellungen nach einem solchen Umbau bleiben gleich, also vorher Werte notieren!</s><br/><br/>
 > Im Fall einer 5575 bitte [diesen Hinweis](https://github.com/Tom-Bom-badil/samson_trovis_557x/discussions/6#discussioncomment-5204224) beachten - danke an @edomi-fan, der nach etlichen Jahren der Tüftelei das Geheimnis endlich lüften konnte!
 
 # Wie funktioniert das?
