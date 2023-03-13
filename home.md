@@ -30,10 +30,8 @@ Das Projekt besteht demzufolge aus 2 Teilen:
 
 Um eine Kommunikation mit dem Regler aufzubauen, wird folgendes benötigt:
 
-* Ein **USB-, LAN- oder WiFi-Adapter**  (ich selbst verwende den [USR-TCP232-T2](https://www.usriot.com/products/serial-ttl-to-ethernet-module.html), da ich von dieser Firma bereits einen gut funktionierenden RS485-Adapter an meiner Helios KWL im Einsatz habe). Weiterhin habe ich auch erfolgreich einen [Standard-USB-FTDI-Adapter](https://www.amazon.de/gp/product/B01N9RZK6I) ausprobiert, wie er auch für das Flashen von ESP-Modulen verwendet wird.
-<br/>
-_:fire: Update: Mittlerweile verwende ich den USR-K7, der den 232-T2 nach mehreren Jahren Betrieb abgelöst hat (siehe Ende der Bauanleitung). Dadurch wird keine virtuelle Software-Schnittstelle mehr benötigt._
-<br/>
+* Ein **USB-, LAN- oder WiFi-Adapter**  (ich selbst verwende den [USR-TCP232-T2](https://www.usriot.com/products/serial-ttl-to-ethernet-module.html), da ich von dieser Firma bereits einen gut funktionierenden RS485-Adapter an meiner Helios KWL im Einsatz habe). Weiterhin habe ich auch erfolgreich einen [Standard-USB-FTDI-Adapter](https://www.amazon.de/gp/product/B01N9RZK6I) ausprobiert, wie er auch für das Flashen von ESP-Modulen verwendet wird.<br/>
+:fire: Update: Mittlerweile verwende ich den USR-K7, der den 232-T2 nach mehreren Jahren Betrieb abgelöst hat (siehe Ende der Bauanleitung). Dadurch wird keine virtuelle Software-Schnittstelle mehr benötigt.<br/>
 * Ein **altes LAN- oder RJ45-Telefonkabel mit 8 Pins** für die Verbindung des Adapters mit der seitliche Buchse am Gerät (=serielles Kabel Marke 'Eigenbau'). Wer sauber und schick arbeiten möchte, besorgt sich noch eine passende [**Buchsenleiste**](https://www.reichelt.de/Buchsenleisten/2/index.html?ACTION=2&LA=2&GROUPID=7435) (weiblich/female) für den Anschluß des Kabels an den Adapter, sowie etwas **Schrumpfschlauch** für die Isolierung der einzelnen Pins nach dem Löten.
 <br/>
 * <s>Eine **virtuelle Software-Schnittstelle**, über die der Computer (z.B. Raspi, NAS oder PC) mit dem Regler kommuniziert. Diese kann entweder mit Bordmitteln oder als kostenloser Download realisiert werden.</s> Bei den Anbindungen mit den neueren Adaptern (mit _:fire: Update_ gekennzeichnet) nicht mehr notwendig - siehe Menü rechts.
