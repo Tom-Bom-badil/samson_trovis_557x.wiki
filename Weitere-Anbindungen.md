@@ -15,6 +15,9 @@ Ich habe mich in die Trovis-Thematik eingearbeitet, um den Regler in mein eigene
 ## NodeRed
 * Matthias A. (@mattt) zeigt [hier](https://www.mikrocontroller.net/topic/346223?page=1#6056058) seine Anbindung an NodeRed - danke!
 
+## Edomi
+@edomi-fan hat [hier](https://github.com/Tom-Bom-badil/samson_trovis_557x/discussions/6#discussioncomment-5296033) eine detaillierte Beschreibung geposted, wie er die Trovis auch auf einer längeren Strecke an Edomi angebunden hat. Dankeschön!
+
 ## HomeAssistant
 * @OevreFlataeker scheint seine Trovis nicht nur an FHEM, sondern auch an [HomeAssistant](https://github.com/Tom-Bom-badil/samson_trovis_557x/issues/3#issuecomment-1298502301) angebunden zu haben. Nochmal danke für die Beschreibung!
 * Eine weitere Kurzbeschreibung per espHome/HomeAssistant von @hcrohland find man [hier](https://github.com/Tom-Bom-badil/samson_trovis_557x/issues/3#issuecomment-1325670946) - danke für die Rückmeldung!
