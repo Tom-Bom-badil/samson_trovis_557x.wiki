@@ -54,22 +54,23 @@
 
 ## [Funktionierende Anbindungen](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weitere-Anbindungen)
 
-* [smarthomeNG](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weitere-Anbindungen#smarthomeng-dieses-projekt)
-* [FHEM](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weitere-Anbindungen#fhem)
-* [Tasmota/MQTT](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weitere-Anbindungen#tasmota--mqtt-esp)
-* [NodeRed](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weitere-Anbindungen#nodered)
-* [HomeAssistant](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weitere-Anbindungen#homeassistant)
+* [Edomi](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weitere-Anbindungen#edomi)
 * [espHome/HomeAssitant](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weitere-Anbindungen#homeassistant)
-* [Loxone](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weitere-Anbindungen#loxone)
+* [FHEM](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weitere-Anbindungen#fhem)
+* [HomeAssistant](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weitere-Anbindungen#homeassistant)
 * [ioBroker](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weitere-Anbindungen#iobroker)
-* [openHAB](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weitere-Anbindungen#openhab)
 * [KNX](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weitere-Anbindungen#knx-masifi-gateway)
+* [Loxone](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weitere-Anbindungen#loxone)
+* [NodeRed](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weitere-Anbindungen#nodered)
+* [openHAB](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weitere-Anbindungen#openhab)
 * [SIMATIC Step7](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weitere-Anbindungen#simatic-step7)
+* [smarthomeNG](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weitere-Anbindungen#smarthomeng-dieses-projekt)
+* [Tasmota/MQTT](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weitere-Anbindungen#tasmota--mqtt-esp)
 * [Wago CODESYS](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weitere-Anbindungen#wago-codesys)
 
 ## [Modellspezifische Informationen](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Modellspezifische-Informationen)
 
-* [5571](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Modellspezifische-Informationen#5571), [5573](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Modellspezifische-Informationen#5573), [5573-1](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Modellspezifische-Informationen#5573-1), [5576](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Modellspezifische-Informationen#5576), [5578](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Modellspezifische-Informationen#5578), [5578-E](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Modellspezifische-Informationen#5578-e), [5579](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Modellspezifische-Informationen#5579)
+* [5571](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Modellspezifische-Informationen#5571), [5573](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Modellspezifische-Informationen#5573), [5573-1](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Modellspezifische-Informationen#5573-1), [5575](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Modellspezifische-Informationen#5575), [5576](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Modellspezifische-Informationen#5576), [5578](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Modellspezifische-Informationen#5578), [5578-E](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Modellspezifische-Informationen#5578-e), [5579](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Modellspezifische-Informationen#5579)
 
 ## [Begriffe und 'Basics'](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Begriffe-und-'Basics')
 
