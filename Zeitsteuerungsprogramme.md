@@ -54,7 +54,7 @@ Maximal 20 einzelne Feiertage können als fortlaufene Liste in den Registern 350
 
 In Ferienzeiträumen läuft die Trovis dauerhaft mit den Einstellungen für den Reduzierbetrieb.
 
-Maximal 10 Ferienzeiträume sind in 3520-3549 in jeweils 3 aufeinanderfolgenden Registern als 'Start, Stop, Regelkreise' speicherbar. Die zu steuernden Regelkreise sind dabei binär codiert (2<sup>0</sup>=1=HK1, 2<sup>1</sup>=2=HK2, 2<sup>2</sup>=4=HK3, 2<sup>3</sup>=8=WW). Der Wert '1' gilt somit für HK1, der Wert '6' für HK2+HK3, der Wert '11' für HK3+WW usw.
+Maximal 10 Ferienzeiträume sind in 3520-3549 in jeweils 3 aufeinanderfolgenden Registern als 'Start, Stop, Regelkreise' speicherbar. Die zu steuernden Regelkreise sind dabei binär codiert (2<sup>0</sup>=1=HK1, 2<sup>1</sup>=2=HK2, 2<sup>2</sup>=4=HK3, 2<sup>3</sup>=8=WW). Der Wert '1' gilt somit für HK1, der Wert '6' für HK2+HK3, der Wert '11' für HK1+HK2+WW usw.
 
 Auch Ferienzeiträume werden als Liste verarbeitet. Das erste Auftreten von '0' (egal ob als Datum oder Regelkreis) bricht somit die Verarbeitung ab. Von der Benutzung von '9999' wie bei Feiertagen rät Samson ab; sie scheint aber nicht explizit verboten zu sein. Zu beachen ist, dass beim Löschen eines Zeitraums alle 3 Register auf '0' gesetzt werden sollten.
 
