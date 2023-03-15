@@ -8,7 +8,7 @@ Die 3.000er Register enthalten die Zeitsteuerungsfunktionen der Trovis für
 
 > _Hinweis:_ Der Zugriff auf die Zeitfunktionen mit den Standard-Modbus-Funktionen 0x03 (Read Holding Register), 0x06 (Write Single Register) und 0x01 (Write Multiple Registers) ist erst ab Firmwares >V1.85 möglich. Bis 1.85 wurden dafür Modbus-Sonderfunktionen benutzt. Ein Upate auf eine aktuelle Firmware wird daher empfohlen.
 
-## Hinweise zu Wochenzeitprogrammen
+## Wochenzeitprogramme
 Die Speicherung der Wochenzeitprogramme erfolgt blockweise je
 
 * Regelkreis (Beispiel: Register 3000-3041=RK1),
