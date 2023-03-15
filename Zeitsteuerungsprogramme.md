@@ -38,7 +38,9 @@ Hier der Versuch einer einfachen grafischen Darstellung:
 
 Man kann sich das wie auf älteren, mechanischen Zeitschaltuhren vorstellen, die gern für Weihnachtsbaumbeleuchtungen verwendet wurden. Dort musste man in einem sich langsam drehenden 24h Tageskreis zum Einschalten auch einen kleinen Schaltnippel hereindrücken - dieser entspricht hier einem gesetzten Bit, nur dass die Reihenfolge umgekehrt ist (es wird von rechts nach links gelesen).
 
-> Wichtig: Einen Zylus Aus->Ein->Aus bezeichnet man als Nutzungszeitintervall. Bei 6 Bytes pro Tag x 16 Bit = 96 bits sind theoretisch 48 Zyklen pro Tag möglich. Nach Auskunft von Samson sind aber Regler und Reglerzubehör nur für maximal 3 Intervalle pro Tag ausgelegt (selbst wenn mehr angezeigt werden können). Die korrekte Verarbeitung von mehr als 3 Nutzungsintervallen pro Tag kann somit funktionieren, ist aber nicht garantiert! (Erfahrungswerte sind willkommen!)
+> Wichtig (1): Einen Zylus Aus->Ein->Aus bezeichnet man als Nutzungszeitintervall. Bei 6 Bytes pro Tag x 16 Bit = 96 Bit sind theoretisch 48 Nutzungszeitintervalle pro Tag möglich. Nach Auskunft von Samson sind aber Regler und Zubehör nur für maximal 3 Intervalle am Tag ausgelegt (selbst wenn mehr angezeigt werden können). Die korrekte Verarbeitung von mehr als 3 Nutzungsintervallen pro Tag könnte zwar funktionieren, ist aber nicht garantiert! (Erfahrungswerte sind willkommen!)
+
+> Wichtig (2): Gemäß Handbuch im Abschnitt "Nutzungszeiten anpassen" gilt folgendes: Werden weniger als 3 Nutzungsintervalle für einen Tag erfasst, so muss ein zusätzliches 'Abschlussintervall' mit identischer Start- und Endzeit eingegeben werden.
 
 ## Feiertage
 
