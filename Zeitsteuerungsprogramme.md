@@ -34,7 +34,7 @@ Innerhalb eines Zeitsteuerungs-Registers repräsentieren die einzelnen Bits von 
 
 Hier der Versuch einer einfachen grafischen Darstellung:
 
-![Trovis Zeitprogramm](https://user-images.githubusercontent.com/20954551/225375292-74b68c96-cc52-4c2f-bdb2-884e18d222b7.png)
+![Trovis Zeitprogramm-1](https://user-images.githubusercontent.com/20954551/225389841-a24f7c54-034d-483d-9b49-3c564db6ae12.png)
 
 Man kann sich das wie auf älteren, mechanischen Zeitschaltuhren vorstellen, die gern für Weihnachtsbaumbeleuchtungen verwendet wurden. Dort musste man in einem sich langsam drehenden 24h Tageskreis zum Einschalten auch einen kleinen Schaltnippel hereindrücken - dieser entspricht hier einem gesetzten Bit, nur dass die Reihenfolge umgekehrt ist (es wird von rechts nach links gelesen).
 
