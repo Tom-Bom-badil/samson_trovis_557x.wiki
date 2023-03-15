@@ -17,9 +17,10 @@ Die Speicherung der Wochenzeitprogramme erfolgt blockweise je
 
 Jeder Wochentag ist 6 Hauptperioden aufgeteilt, in denen im 15-Minuten-Takt geschaltet werden kann. Die Bits 2^0...2^3 entsprechen dabei der ersten Stunde, 2^4...2^7 der zweiten, 2^8...2^11 der dritten und 2 ^12...2^15 der vierten.
 
-> Zur Erinnerung: Modbus-Register heben eine Größe von 16 bit. Somit können darin 16 Ein/Aus Zustände gespeichert werden.<br/>
-Jede Schaltzeit der Trovis steht für 15 Minuten; 16 Schaltzeiten x je 15 Minuten = 240 Minuten = 4 Stunden je 16-bit Register.<br/>
-Ein 24h-Tag erfordert somit 6 Register á 4 Stunden. Eine komplette "Schaltwoche" für einen Regelkreis erfordert somit 7 Tage x 6 Register = 42 Register.
+> Zur Erinnerung: Modbus-Register haben eine Größe von 16 bit. Somit können darin 16 Zustände gespeichert werden.<br/>
+Jede Schaltzeit der Trovis steht für 15 Minuten; 16 Zustände x je 15 Minuten = 240 Minuten = 4 Stunden.<br/>
+Ein 24h-Tag erfordert somit 6 Register á 4 Stunden.<br/>
+Eine komplette "Schaltwoche" für einen Regelkreis erfordert somit 7 Tage x 6 Register = 42 Register.
 
 Innerhalb eines Zeitsteuerungs-Registers repräsentieren die einzelnen Bits von rechts nach links jeweils eine 15 Minuten Schaltzeit; jedes Nibble (Halbbyte) steht für eine komplette Stunde:
 
