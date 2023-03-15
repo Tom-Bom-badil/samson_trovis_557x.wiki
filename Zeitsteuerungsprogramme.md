@@ -36,7 +36,7 @@ Hier der Versuch einer einfachen grafischen Darstellung:
 
 ![Trovis Zeitprogramm-1](https://user-images.githubusercontent.com/20954551/225389841-a24f7c54-034d-483d-9b49-3c564db6ae12.png)
 
-Man kann sich das wie auf älteren, mechanischen Zeitschaltuhren vorstellen, die gern für Weihnachtsbaumbeleuchtungen verwendet wurden. Dort musste man in einem sich langsam drehenden 24h Tageskreis zum Einschalten auch einen kleinen Schaltnippel hereindrücken - dieser entspricht hier einem gesetzten Bit, nur dass die Reihenfolge umgekehrt ist (es wird von rechts nach links gelesen).
+Man kann sich das wie eine mechanische Zeitschaltuhr vorstellen, wie sie gern für Weihnachtsbaumbeleuchtungen oder Aquarien verwendet wird. Dort muss man in einem sich langsam drehenden 24h Tageskreis zum Einschalten auch einen kleinen Schaltnippel hereindrücken - dieser entspricht hier einem gesetzten Bit, nur dass die Reihenfolge umgekehrt ist (die Bitfolge wird von rechts nach links gelesen).
 
 > Wichtig (1): Einen Zylus Aus->Ein->Aus bezeichnet man als Nutzungszeitintervall. Bei 6 Bytes pro Tag x 16 Bit = 96 Bit sind theoretisch 48 Nutzungszeitintervalle pro Tag möglich. Nach Auskunft von Samson sind aber Regler und Zubehör nur für maximal 3 Intervalle am Tag ausgelegt (selbst wenn mehr angezeigt werden können). Die korrekte Verarbeitung von mehr als 3 Nutzungsintervallen pro Tag könnte zwar funktionieren, ist aber nicht garantiert! (Erfahrungswerte sind willkommen!)
 
