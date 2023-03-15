@@ -53,7 +53,7 @@ Auch Ferienzeiträume werden als Liste verarbeitet. Das erste Auftreten von '0' 
 
 --------------------- temporäre Liste bis zur Einarbeitung in _registers.py
 
-Kurzname	ID	HR	Beschreibung
+Kurzname | ID | HR | Beschreibung<br/>
 ZeitHK1Mo00-04 | 3000 | 43001 | Zeitsteuerung HK1 Mo 00-04 | <br/>
 ZeitHK1Mo04-08 | 3001 | 43002 | Zeitsteuerung HK1 Mo 04-08 | <br/>
 ZeitHK1Mo08-12 | 3002 | 43003 | Zeitsteuerung HK1 Mo 08-12 | <br/>
