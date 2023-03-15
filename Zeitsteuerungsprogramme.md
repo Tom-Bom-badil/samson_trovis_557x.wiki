@@ -20,7 +20,7 @@ Jede Schaltzeit der Trovis steht für 15 Minuten; 16 Zustände x je 15 Minuten =
 Ein 24h-Tag erfordert somit 6 Register á 4 Stunden.<br/>
 Eine komplette "Schaltwoche" für einen Regelkreis erfordert somit 7 Tage x 6 Register = 42 Register.
 
-Innerhalb eines Zeitsteuerungs-Registers repräsentieren die einzelnen Bits von rechts nach links jeweils eine 15 Minuten Schaltzeit; jedes Nibble (Halbbyte) steht für eine komplette Stunde:
+Innerhalb eines Zeitsteuerungs-Registers repräsentieren die einzelnen Bits von rechts nach links jeweils 15 Minuten Schaltzeit; jedes Nibble (Halbbyte) steht für eine komplette Stunde, jedes der 4 Bits dieses Nibbles für eine Viertelstunde:
 
 * 0000 0000 0000 0000 = 0 = gesamter Zeitraum aus (z.B. 00:00-04:00),<br/>
 * 0000 0000 0000 0001 = 1 = erste Viertelstunde an (z.B. 00:00-00:15),<br/>
@@ -31,6 +31,8 @@ Innerhalb eines Zeitsteuerungs-Registers repräsentieren die einzelnen Bits von 
 * 1100 0000 0000 0000 = 49152 = letzte halbe Stunde an (z.B. 03:30-04:00),<br/>
 * 1111 0000 0000 0000 = 61440 = letzte Stunde an (z.B. 03:00-04:00),<br/>
 * 1111 1111 1111 1111 = 65535 = gesamter Zeitraum an (z.B. 00:00-04:00).
+
+Hier der Versuch einer einfachen grafischen Darstellung:
 
 ![Trovis Zeitprogramm](https://user-images.githubusercontent.com/20954551/225375292-74b68c96-cc52-4c2f-bdb2-884e18d222b7.png)
 
