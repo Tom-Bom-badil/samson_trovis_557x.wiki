@@ -92,7 +92,7 @@
     * [Liste der Register/Coils](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Begriffe-und-'Basics'#liste-der-registercoils)
     * [Register-/Coil Sniffer](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Begriffe-und-'Basics'#register-coil-sniffer)
     * [Schreiben von Registern/Coils](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Begriffe-und-'Basics'#schreiben-von-registerncoils)
-    * [Zeitsteuerungsprogramme](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Trovis-Zeitsteuerungsprogramme)
+    * [Zeitsteuerungsprogramme](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Zeitsteuerungsprogramme)
   * [Troubleshooting](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Begriffe-und-'Basics'#troubleshooting)
     * [Mehrfachzugriff](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Begriffe-und-'Basics'#probleme-bei-simultanem-zugriff)
 
