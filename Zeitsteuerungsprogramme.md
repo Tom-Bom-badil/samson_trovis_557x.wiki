@@ -7,6 +7,8 @@ Die 3.000er Register enthalten die Zeitsteuerungsfunktionen der Trovis für
 > _Hinweis:_ Der Zugriff auf die Zeitfunktionen mit den Standard-Modbus-Funktionen 0x03 (Read Holding Register), 0x06 (Write Single Register) und 0x01 (Write Multiple Registers) ist erst ab Firmwares >V1.85 möglich. Bis 1.85 wurden dafür Modbus-Sonderfunktionen benutzt. Ein Upate auf eine aktuelle Firmware wird daher empfohlen.
 
 ## Wochenzeitprogramme
+Wochenzeitprogramme dienen der automatischen Umschaltung zwischen Tagbetrieb (=Nennbetrieb, Sonne) und Nachtbetrieb (=Reduzierbetrieb, Mond).
+
 Die Speicherung der Wochenzeitprogramme erfolgt blockweise je
 
 * Regelkreis (Beispiel: Register 3000-3041=RK1),
@@ -44,9 +46,13 @@ Man kann sich das wie eine mechanische Zeitschaltuhr vorstellen, wie sie gern f�
 
 ## Feiertage
 
+An Feiertagen gelten die für 'Sonntag' eingestellten Nutzungszeiten.
+
 Maximal 20 einzelne Feiertage können als fortlaufene Liste in den Registern 3500...3519 hinterlegt werden. Die Liste gilt am ersten Register mit dem Wert '0' als beendet (die Verarbeitung wird abgebrochen); Einträge können jedoch mittels '9999' ungültig gemacht werden, ohne die Verarbeitung abzubrechen. Die Anzeige '99.99.' erfolgt dann aber auch am Regler.
 
 ## Ferienzeiträume
+
+In Ferienzeiträumen läuft die Trovis dauerhaft mit den Einstellungen für den Reduzierbetrieb.
 
 Maximal 10 Ferienzeiträume sind in 3520-3549 in jeweils 3 aufeinanderfolgenden Registern als 'Start, Stop, Regelkreise' speicherbar. Die zu steuernden Regelkreise sind dabei binär codiert (2<sup>0</sup>=1=HK1, 2<sup>1</sup>=2=HK2, 2<sup>2</sup>=4=HK3, 2<sup>3</sup>=8=WW). Der Wert '1' gilt somit für HK1, der Wert '6' für HK2+HK3, der Wert '11' für HK3+WW usw.
 
