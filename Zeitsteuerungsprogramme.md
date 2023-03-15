@@ -32,6 +32,8 @@ Innerhalb eines Zeitsteuerungs-Registers repräsentieren die einzelnen Bits von 
 * 1111 0000 0000 0000 = 61440 = letzte Stunde an (z.B. 03:00-04:00),<br/>
 * 1111 1111 1111 1111 = 65535 = gesamter Zeitraum an (z.B. 00:00-04:00).
 
+![Trovis Zeitprogramm](https://user-images.githubusercontent.com/20954551/225375292-74b68c96-cc52-4c2f-bdb2-884e18d222b7.png)
+
 Man kann sich das wie auf älteren, mechanischen Zeitschaltuhren vorstellen, die gern für Weihnachtsbaumbeleuchtungen verwendet wurden. Dort musste man in einem sich langsam drehenden 24h Tageskreis zum Einschalten auch einen kleinen Schaltnippel hereindrücken - dieser entspricht hier einem gesetzten Bit, nur dass die Reihenfolge umgekehrt ist (es wird von rechts nach links gelesen).
 
 > Wichtig: Einen Zylus Aus->Ein->Aus bezeichnet man als Nutzungszeitintervall. Bei 6 Bytes pro Tag x 16 Bit = 96 bits sind theoretisch 48 Zyklen pro Tag möglich. Nach Auskunft von Samson sind aber Regler und Reglerzubehör nur für maximal 3 Intervalle pro Tag ausgelegt (selbst wenn mehr angezeigt werden können). Die korrekte Verarbeitung von mehr als 3 Nutzungsintervallen pro Tag kann somit funktionieren, ist aber nicht garantiert! (Erfahrungswerte sind willkommen!)
