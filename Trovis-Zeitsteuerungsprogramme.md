@@ -24,15 +24,15 @@ Eine komplette "Schaltwoche" für einen Regelkreis erfordert somit 7 Tage x 6 Re
 
 Innerhalb eines Zeitsteuerungs-Registers repräsentieren die einzelnen Bits von rechts nach links jeweils eine 15 Minuten Schaltzeit; jedes Nibble (Halbbyte) steht für eine komplette Stunde:
 
-0000 0000 0000 0000 = gesamter Zeitraum aus (z.B. 00:00-04:00)<br/>
-0000 0000 0000 0001 = erste Viertelstunde an (z.B. 00:00-00:15)<br/>
-0000 0000 0000 0010 = zweite Viertelstunde an (z.B. 00:15-00:30)<br/>
-0000 0000 0000 0011 = erste halbe Stunde an (z.B. 00:00-00:30)<br/>
-0000 0000 0000 1111 = erste Stunde an (z.B. 00:00-01:00)<br/>
-1000 0000 0000 0000 = letzte Viertelstunde an (z.B. 03:45-04:00)<br/>
-1100 0000 0000 0000 = letzte halbe Stunde an (z.B. 03:30-04:00)<br/>
-1111 0000 0000 0000 = letzte Stunde an (z.B. 03:00-04:00)<br/>
-1111 1111 1111 1111 = gesamter Zeitraum an (z.B. 00:00-04:00)<br/>
+* 0000 0000 0000 0000 = gesamter Zeitraum aus (z.B. 00:00-04:00)<br/>
+* 0000 0000 0000 0001 = erste Viertelstunde an (z.B. 00:00-00:15)<br/>
+* 0000 0000 0000 0010 = zweite Viertelstunde an (z.B. 00:15-00:30)<br/>
+* 0000 0000 0000 0011 = erste halbe Stunde an (z.B. 00:00-00:30)<br/>
+* 0000 0000 0000 1111 = erste Stunde an (z.B. 00:00-01:00)<br/>
+* 1000 0000 0000 0000 = letzte Viertelstunde an (z.B. 03:45-04:00)<br/>
+* 1100 0000 0000 0000 = letzte halbe Stunde an (z.B. 03:30-04:00)<br/>
+* 1111 0000 0000 0000 = letzte Stunde an (z.B. 03:00-04:00)<br/>
+* 1111 1111 1111 1111 = gesamter Zeitraum an (z.B. 00:00-04:00)<br/>
 
 Man kann sich das wie auf älteren, mechanischen Zeitschaltuhren vorstellen, die gern für Weihnachtsbaumbeleuchtungen verwendet wurden. Dort musste man zum Einschalten in einem sich langsam drehenden 24h Tageskreis einen kleinen 'Nippel' hereindrücken - der Nippel entspricht hier einem gesetzten Bit, nur dass die Reihenfolge umgekehrt ist (von rechts nach links).
 
