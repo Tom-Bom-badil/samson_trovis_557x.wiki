@@ -15,7 +15,7 @@ Die Speicherung der Wochenzeitprogramme erfolgt blockweise je
 * Wochentag (Beispiel: Register 3000-3005=RK1 Montag, 3006-3011=Dienstag)
 * 4h-Periode (z.B. Register 3000=RK1 Montag 00:00-03:59, 3001=RK1 Montag 04:00-07:59).
 
-Jeder Wochentag ist 6 Hauptperioden aufgeteilt, in denen im 15-Minuten-Takt geschaltet werden kann. Die Bits 2^0...2^3 entsprechen dabei der ersten Stunde, 2^4...2^7 der zweiten, 2^8...2^11 der dritten und 2 ^12...2^15 der vierten.
+Jeder Wochentag ist 6 Hauptperioden aufgeteilt, in denen im 15-Minuten-Takt geschaltet werden kann. Die Bits 2<sup>0</sup>...2 <sup>3</sup> entsprechen dabei der ersten Stunde, 2<sup>4</sup>...2<sup>7</sup> der zweiten, 2<sup>8</sup>...2<sup>11</sup> der dritten und 2<sup>12</sup>...2<sup>15</sup> der vierten.
 
 > Zur Erinnerung: Modbus-Register haben eine Größe von 16 bit. Somit können darin 16 Zustände gespeichert werden.<br/>
 Jede Schaltzeit der Trovis steht für 15 Minuten; 16 Zustände x je 15 Minuten = 240 Minuten = 4 Stunden.<br/>
@@ -44,7 +44,7 @@ Maximal 20 einzelne Feiertage können als fortlaufene Liste in den Registern 350
 
 ## Ferienzeiträume
 
-Maximal 10 Ferienzeiträume sind in 3520-3549 in jeweils 3 aufeinanderfolgenden Registern als 'Start, Stop, Regelkreise' speicherbar. Die zu steuernden Regelkreise sind dabei binär codiert (2^0=1=HK1, 2^1=2=HK2, 2^2=4=HK3, 2^3=8=WW). Der Wert '1' gilt somit für HK1, der Wert '6' für HK2+HK3, der Wert '11' für HK3+WW usw.
+Maximal 10 Ferienzeiträume sind in 3520-3549 in jeweils 3 aufeinanderfolgenden Registern als 'Start, Stop, Regelkreise' speicherbar. Die zu steuernden Regelkreise sind dabei binär codiert (2<sup>0</sup>=1=HK1, 2<sup>1</sup>=2=HK2, 2<sup>2</sup>=4=HK3, 2<sup>3</sup>=8=WW). Der Wert '1' gilt somit für HK1, der Wert '6' für HK2+HK3, der Wert '11' für HK3+WW usw.
 
 Auch Ferienzeiträume werden als Liste verarbeitet. Das erste Auftreten von '0' (egal ob als Datum oder Regelkreis) bricht somit die Verarbeitung ab. Von der Benutzung von '9999' wie bei Feiertagen rät Samson ab; sie scheint aber nicht explizit verboten zu sein. Zu beachen ist, dass beim Löschen eines Zeitraums alle 3 Register auf '0' gesetzt werden sollten.
 
