@@ -1,5 +1,3 @@
-# Trovis Zeitsteuerungsprogramme
-
 _Vorweg: Vielen Dank an @macsobeck aus dem KNX User Forum, der diese Informationen von Samson besorgt hat!_
 
 Die 3.000er Register enthalten die Zeitsteuerungsfunktionen der Trovis für
