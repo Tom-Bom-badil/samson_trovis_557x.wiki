@@ -201,6 +201,10 @@ Unbenutzte Sensoreingänge können mit zusätzlichen Sensoren bestückt werden. 
 
 ## Hinweise zur Programmierung
 
+### Reglerneustart
+
+Das Register 40005 zunächst mit 1732H (= 5938 dezimal) und anschließend mit 0002H (= 2 dezimal) beschreiben – danach führt der Regler automatisch einen Reglerneustart aus.
+
 ### Liste der Register/Coils
 Eine Liste der bekannten Register und Coils ist im [Templates-Verzeichnis](https://github.com/Tom-Bom-badil/samson_trovis_557x/tree/master/templates) zu finden (Basis: 5576-0003). Die Liste hat dabei das Format eines 'Nested Dictionary' (nested dict - Dicts in einem Dict, also einer Liste von unsortierten Elementen). Dieses Format ist z.B. in Python direkt einlesbar. Die Liste wird von Zeit zu Zeit von mir ergänzt und erweitert.
 
