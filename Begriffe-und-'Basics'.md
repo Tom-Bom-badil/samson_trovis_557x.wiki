@@ -230,7 +230,7 @@ _--> ToDo: Was bedeutet das, was macht das, wie wirkt sich das aus?_
 
 ### Näherungsformel für die Trovis Heizkennlinie ('Heizkurve')
 
-Der Benutzer [@robhubi aus dem Haustechnikdialog-Forum](https://www.haustechnikdialog.de/Forum/p/3447779) hat mit sehr viel Geduld eine Näherungsformel für die Trovis-Heizkurve ermittelt (hellgraue Linien = Trovis-Handbuch):
+Der Benutzer @robhubi aus dem Haustechnikdialog-Forum hat mit sehr viel Geduld eine Näherungsformel für die gängigen Steigungen der Trovis-Heizkurve ermittelt (hellgraue Linien = Trovis-Handbuch):
 
 VTsoll = 24+Niveau+2\*Steigung\*(RTsoll-20) - (0,1+0,9\*Steigung) \* (1,5\*(AT-20) + 0,01 \* (AT-20)^2 )
 
