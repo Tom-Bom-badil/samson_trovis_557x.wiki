@@ -93,7 +93,6 @@
     * [Register-/Coil Sniffer](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Begriffe-und-'Basics'#register-coil-sniffer)
     * [Schreiben von Registern/Coils](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Begriffe-und-'Basics'#schreiben-von-registerncoils)
     * [Zeitsteuerungsprogramme](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Zeitsteuerungsprogramme)
-  * [Troubleshooting](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Begriffe-und-'Basics'#troubleshooting)
-    * [Mehrfachzugriff](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Begriffe-und-'Basics'#probleme-bei-simultanem-zugriff)
+  * [Heizkurve](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Begriffe-und-'Basics'#n%C3%A4herungsformel-f%C3%BCr-die-trovis-heizkennlinie-heizkurve)
 
 ## [Aktualisierungen/internes](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Aktualisierte-Informationen)
