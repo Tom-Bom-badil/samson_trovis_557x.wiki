@@ -228,29 +228,12 @@ Um die Trovis nicht nur auslesen, sondern auch beschreiben zu können, ist vorhe
 > Hinweis: In einem der letzten Firmwareupdates kam die Funktion CO6-F20=1 hinzu: "diverse Modbusvorgaben wirken nicht auf die Sammelebene/GLT-Anzeige".
 _--> ToDo: Was bedeutet das, was macht das, wie wirkt sich das aus?_
 
-# Troubleshooting
+## Näherungsformel für die Trovis Heizkennlinie ('Heizkurve')
 
-## Probleme bei simultanem Zugriff
---> #ToDo
+Der Benutzer [@robhubi aus dem Haustechnikdialog-Forum](https://www.haustechnikdialog.de/Forum/p/3447779) hat mit sehr viel Geduld eine Näherungsformel für die Trovis-Heizkurve ermittelt (hellgraue Linien = Trovis-Handbuch):
 
-Einige Nutzer berichten über seltsames Verhalten, wenn sie per Handy-App und mbusd auf den Regler zugreifen. Dies kann ich mittlerweile im Netzwerk reproduzieren (USB-Zugriff kann ich mangels Adapter leider nicht mehr testen).
+VTsoll = 24+Niveau+2*Steigung*(RTsoll-20) - (0,1+0,9*Steigung) * (1,5*(AT-20) + 0,01 * (AT-20)^2 )
 
-Sofern mbusd auf die Trovis über dieselbe Schnittstelle zugreifen soll, die bereits ein anderer Dienst verwendet (bei mir: Zugriff über `/dev/trovis` durch mein smarthomeNG-Plugin), scheint es zu Problemen zu kommen. Die Kommunikation wird teilweise über Stunden blockiert, wie diese reproduzierbaren Plots zeigen:
+![Heizkurve](https://abload.de/img/hkl_v5_trovisz0c1m.png)
 
-![fehler_mbusd](https://user-images.githubusercontent.com/20954551/197390154-dc95f0cf-abfe-488f-ac41-2aa7623be0fa.png)
-
-Beide Plots zeigen die Erwärmungen des WW-Speichers und müssten eigentlich vom Verlauf her gleich sein. Im rechten Plot bekommt das Plugin aber zwischen 4:15 und 6:00 statt alle 60s insgesamt nur 4x (!) Daten, was zu langen Linien zwischen Datenpunkten führt.
-
-Das Plugin liest den Regler schon seit Jahren stabil und zuverlässig im Minutentakt über `/dev/trovis` aus. Sobald zusätzlich der mbusd-Dienst gestartet wird und ebenfalls `/dev/trovis` verwendet, gehen die Probleme los. Sobald der mbusd-Dienst gestoppt wird, kann das Plugin wieder alle 60s Daten lesen.
-
-Ob es tatsächlich an mbusd liegt oder am verwendeten RS232-Adapter, kann ich momentan noch nicht sagen. Es könnte durchaus der Adapter sein, denn zwei völlig verschiedene Modbus-Master greifen darauf mit gleicher Absender-IP und gleichem Port zu, und der Adapter kann diese eventuell nicht auseinander halten.
-
---> Lösung #Beschreibung    #ToDo
-- /dev #1 zusätzliche IP
-- /dev #2 zusätzliche socat-Schnittstelle
-
-
-
----
-(ignorieren)
-Eine Ausnahme vom oben gesagten bilden ESP's (früher nannte man die Dinger schlicht 'Ein-Chip-Mikrorechner'). Die Firmware dieser Geräte (z.B. Tasmota, ESPEasy, Eigenbau-Firmware) hat häufig einen eingebauten Webserver, so man Daten auch über einen normalen Webbrowser abfragen kann. Hinzu kommt, dass die Firmware meist auch das direkte Senden von Daten aus dem ESP heraus unterstützt (z.B. über das verbreitete MQTT-Protokoll). ESP's verfügen über eine serielle TTL-Schnittstelle mit RxD und TxD, über die sie auch anfangs ihre Firmware erhalten ('flashen'). Daher können Sie direkt an die Trovis angeschlossen werden. Auf der anderen Seite haben sie meist auch WLAN mit an Bord - so können sie sehr einfach in das Netzwerk eingebunden werden.
+Vielen Dank für Deine Mühen und Geduld, robhubi!!!
