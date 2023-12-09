@@ -36,6 +36,8 @@ Grundsätzlich ist der Adapter über Masse/GND mit der Masse am Regler zu verbin
 > RxD <------------ TxD (Pin 6)  
 > GND ------------- GND (Pin 7) 
 
+_Allgemeiner Hinweis:_ Bei Einsatz einer externen Spannungsversorgung ist trotzdem GND auf beiden Seiten zu verbinden (+5V NICHT verbinden, nur GND - [siehe hier](https://github.com/Tom-Bom-badil/samson_trovis_557x/discussions/12#discussioncomment-7806185))!!!
+
 _Hinweis für die 5573:_ Gemäß User TheStig müssen bei der 5573 auf Reglerseite statt Pins 3+6 die beiden äußeren Pins 1+8 für RxD/TxD verwendet werden. Auch muss dort die Modemfunktion an sich UND die automatische Modemkonfiguration abgeschaltet werden. Weiteres dazu [hier](https://knx-user-forum.de/forum/supportforen/smarthome-py/1390281-trovis-557x-heizungsregler-plugin?p=1684638#post1684638) und [hier](https://knx-user-forum.de/forum/supportforen/smarthome-py/1390281-trovis-557x-heizungsregler-plugin?p=1685113#post1685113). Danke an @theMPstig für das geduldige Herantasten an die Lösung!
 
 ![62139364-7e717680-b2e9-11e9-9070-c4ba0aed6b4c](https://user-images.githubusercontent.com/20954551/62523147-7490cb80-b833-11e9-8d51-4e86006979ea.jpg)
