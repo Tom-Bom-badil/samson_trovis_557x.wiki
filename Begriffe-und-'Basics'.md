@@ -177,6 +177,8 @@ Verwirrend ist [diese Information](https://www.kt-elektronik.de/n1/pdf/KTUSB/EB_
 ## Firmware-Updater
 Mittlerweile bietet Samson auch öffentlich Firmware-Updates an. Dazu auf die Seite des [Reglers](https://www.samsongroup.com/de/produkte-anwendungen/produkte/automationssysteme) gehen - unter 'Downloads' findet sich sowohl das Update-Tool als auch die aktuelle Firmware. Die Einstellungen im Update-Tool entsprechen denen in TrovisView.
 
+Hinweis: Einige User berichten von Problemen beim Update per ModbusTCP. Die Kommunikation wird erfolgreich aufgebaut, aber der Upload läuft nicht an. In diesem Fall hilft eine kurzzeitige Umschaltung Umschaltung auf ModbusRTU und Kommunikation über eine virtuelle Schnittstelle COMx:, z.B. mit VCom.
+
 ## Apps
 _--> ToDo_<br/>
 55Home (Nur Android)    https://play.google.com/store/apps/details?id=de.kt_elektronik.home<br/>
