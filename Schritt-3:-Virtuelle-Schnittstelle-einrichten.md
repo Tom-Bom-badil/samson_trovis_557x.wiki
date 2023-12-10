@@ -16,7 +16,7 @@ _Bitte beachten: Nach Angaben einiger Nutzer sollte kein zu hoher COM-Port für 
 
 ![1](https://user-images.githubusercontent.com/20954551/62521374-d51e0980-b82f-11e9-9d68-c54a58225f40.png)
 
-Das Praktische an dieser Art Treiber ist, dass man quasi einen kostenlosen 'Port sniffer' gleich mitgeliefert bekommt, mit dem man die Kommunikation über die Schnittstelle verfolgen kann. Dies hilft ungemein bei der Entwicklung für unbekannte Protokolle, wie es z.B. bei meiner Helios KWL der Fall war:
+Das Praktische an dieser Art Treiber ist, dass man quasi einen kostenlosen 'Port sniffer' gleich mitgeliefert bekommt, mit dem man die Kommunikation über die Schnittstelle verfolgen kann. Dies hilft sehr bei der Entwicklung für Geräte mit wenig dokumentierten Registern, wie es z.B. bei meiner Helios KWL der Fall war:
 
 ![2](https://user-images.githubusercontent.com/20954551/62521484-0a2a5c00-b830-11e9-8433-1f4413dff2f2.png)
 
