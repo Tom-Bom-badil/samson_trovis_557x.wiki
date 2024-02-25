@@ -37,7 +37,7 @@ Python starten:
 
 Testscript ausführen:  
 `> import minimalmodbus`  
-`> instrument = minimalmodbus.schnittstelle('dev/ttyUSB0', 10) # richtige Schnittstelle!!!`  
+`> instrument = minimalmodbus.schnittstelle('/dev/ttyUSB0', 10) # richtige Schnittstelle wählen!!!`  
 `> print(schnittstelle.read_register(0, 0))`  
 `>>> 5576`  
 
