@@ -50,9 +50,9 @@ Im [smarthomeNG-Projekt](https://github.com/Tom-Bom-badil/samson_trovis_557x/wik
 
 Was dort konkret kommuniziert wird (z.B. Daten gemäß Modbus-Protokoll, siehe unten) ist socat aber egal - es kennt nur seine Endpunkte und stellt die Datenströme dazwischen sicher. Möchte man also Modbus-Geräte darüber anbinden, muss man das Protokoll selbst bzw. mit Hilfe einer Bibliothek (z.B. pymodbus) selbst implementieren.
 
+### mbusd (Linux)
 <sup>(danke an [@sancho679](https://knx-user-forum.de/forum/supportforen/smarthome-py/1390281-trovis-557x-heizungsregler-plugin?p=1653152#post1653152))</sup>
 
-### mbusd (Linux)
 Im Gegensatz zu socat ist mbusd ein echtes 'Modbus Gateway TCP/RTU' (siehe unten). Es ist ein Projekt von Victor Antonovich (3cky) und [auf Github im Quellcode verfügbar](https://github.com/3cky/mbusd).
 
 mbusd verbindet sich auf der einen Seite permanent mit dem Modbus RTU-Gerät. Auf der anderen Seite kann es dann beliebig über Modbus-TCP angesprochen werden und übernimmt die Übersetzung TCP/RTU. Hierfür kann im System eine dauerhafte virtuelle Schnittstelle (z.B. /dev/trovis-mbusd) hinterlegt werden.
