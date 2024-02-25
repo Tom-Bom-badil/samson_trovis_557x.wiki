@@ -44,6 +44,8 @@ Es gibt aber Software, die das typische Verhalten einer solchen Schnittstelle ge
 Im Zusammenhang mit den verlinkten Trovis-Projekten kommt dabei folgende Software zur Anwendung:
 
 ### socat (Linux)
+<sup>(danke an [@sancho679](https://knx-user-forum.de/forum/supportforen/smarthome-py/1390281-trovis-557x-heizungsregler-plugin?p=1653152#post1653152))</sup>
+
 socat ist eine komplexere Implementierung des 1995 erschienenen netcat-Befehls und gehört bei vielen UNIX-/Linux-Systemen quasi zur 'Grundausstattung'. Es verbindet zwei Endpunkte mit Datenströmen und kann die Kommunikation sogar zusätzlich abzweigen (z.B. um sie parallel zu beobachten - so ähnlich, wie auch Netzwerk-Sniffer wie Wireshark arbeiten). Obwohl socat eigentlich für die Kommandozeile gedacht ist, lässt es sich als Dienst im Hintergrund permanent machen ('daemon').
 
 Im [smarthomeNG-Projekt](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-3:-Virtuelle-Schnittstelle-einrichten#f%C3%BCr-lan-wifi-adapter) wird gezeigt, wie man mit socat eine virtuelle Schnittstelle /dev/trovis erstellt, über die ein Modbus-Server oder -Client dann kommunizieren kann. /dev/trovis ist dabei aus Sicht der Anwendung eine serielle Schnittstelle - in Wirklichkeit wird aber jegliche Kommunikation darüber an eine Netzwerk-IP weitergeleitet, und jegliche von dort eingehende Kommunikation geht über die simulierte 'serielle Schnittstelle' zurück an die Anwendung.
@@ -51,7 +53,7 @@ Im [smarthomeNG-Projekt](https://github.com/Tom-Bom-badil/samson_trovis_557x/wik
 Was dort konkret kommuniziert wird (z.B. Daten gemäß Modbus-Protokoll, siehe unten) ist socat aber egal - es kennt nur seine Endpunkte und stellt die Datenströme dazwischen sicher. Möchte man also Modbus-Geräte darüber anbinden, muss man das Protokoll selbst bzw. mit Hilfe einer Bibliothek (z.B. pymodbus) selbst implementieren.
 
 ### mbusd (Linux)
-<sup>(danke an [@sancho679](https://knx-user-forum.de/forum/supportforen/smarthome-py/1390281-trovis-557x-heizungsregler-plugin?p=1653152#post1653152))</sup>
+<sup>(danke an [@volki21](https://www.mikrocontroller.net/topic/346223?page=1#6917624))</sup>
 
 Im Gegensatz zu socat ist mbusd ein echtes 'Modbus Gateway TCP/RTU' (siehe unten). Es ist ein Projekt von Victor Antonovich (3cky) und [auf Github im Quellcode verfügbar](https://github.com/3cky/mbusd).
 
@@ -68,8 +70,6 @@ Trovis (RTU) --> RS232 Adapter --> mbusd wandelt in Modbus TCP um, IP:Port --> L
 Das ganze funktioniert natürlich nur, wenn auch der Rechner mit mbusd läuft - ist aber eine super Lösung, die Samson App's ins Spiel zu bringen. Und quasi so ganz nebenbei stellt mbusd auch noch (wie socat) eine virtuelle serielle Schnittstelle für auf dem Rechner installierte Software zur Verfügung.
 
 [Installation](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/mbusd-Installation)
-
-<sup>(danke an [@volki21](https://www.mikrocontroller.net/topic/346223?page=1#6917624))</sup>
 
 ### VCom (Windows)
 
