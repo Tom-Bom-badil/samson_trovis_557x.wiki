@@ -1,6 +1,4 @@
 
-[Wichtig - bei einer bereits laufenden Konfiguration bitte diesen Issue beachten - vielen Dank!](https://github.com/Tom-Bom-badil/samson_trovis_557x/issues/3)
-
 # Wozu dieses Projekt?
 
 Ziel ist das Lesen und Visualisieren der Parameter und Betriebsdaten von Samson Trovis 557x Heizungsreglern über Netzwerk und USB. Die Software wird für eine Trovis 5576-0003 entwickelt, ist jedoch auch auf anderen Modellen mit Modbus-Schnittstelle lauffähig (z.B. 5571, 5573, 5578, 5579).
