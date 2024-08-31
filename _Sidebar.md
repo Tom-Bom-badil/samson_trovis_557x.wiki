@@ -1,4 +1,4 @@
-## [Startseite](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Startseite)
+## [Startseite](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki)
 * [Wozu dieses Projekt?](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki#wozu-dieses-projekt-seite-noch-im-aufbau)
 * [Wie funktioniert das?](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki#wie-funktioniert-das)
 * [Was wird benötigt?](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki#was-wird-ben%C3%B6tigt-und-was-kostet-das)
