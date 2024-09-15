@@ -232,19 +232,21 @@ _--> ToDo: Was bedeutet das, was macht das, wie wirkt sich das aus?_
 
 ### Trovis Heizkennlinie ('Heizkurve')
 
-Oft kommen Fragen zur Heizkurve und somit zum Regelverhalten der Trovis auf. Daher hier ein paar (vereinfachte) Darstellungen zur sogenannten "Witterungsgeführten Regelung". _(Anmerkung: Neben dieser gibt es auch den Betrieb mit einer komplett benutzerdefinierten 4-Punkt-Heizkennlinie sowie als Festwertegler. Beide sind mir in der Praxis jedoch noch nicht untergekommen.)_
+Oft kommen Fragen zur Heizkurve und somit zum Regelverhalten der Trovis auf. Daher hier zwei (vereinfachte) Darstellungen zur sogenannten "Witterungsgeführten Regelung". _(Anmerkung: Neben dieser gibt es auch den Betrieb mit einer komplett benutzerdefinierten 4-Punkt-Heizkennlinie sowie als Festwertegler, beide werden in der Praxis jedoch selten verwendet.)_
 
 In den meisten "klassischen" Reglern liegt der Fußpunkt der Heizkurve bei 20/20 (20° Außentemperatur = 20° Vorlauf). Dieser Fußpunkt kann durch den Parameter "Niveau" nach oben oder unten verschoben werden, so dass sich bei einem Startpunkt von 20° Außentemperatur eine höhere oder geringere Vorlauftemperatur der Heizung ergibt.
 
-Hinzu kommt der Parameter "Steigung", der definiert, wie schnell die Vorlauftemperatur bei sinkender Außentemperatur vom Fußpunkt ansteigen soll:
+Hinzu kommt der Parameter "Steigung", der definiert, wie schnell die Vorlauftemperatur bei sinkender Außentemperatur vom Fußpunkt aus ansteigen soll. Dieses Schema ist so auch in den Trovis-Handbüchern dargestellt:
 
 ![heizkurve1](https://github.com/user-attachments/assets/8457dbd1-d611-410a-81c2-4765622e5de6)
 
-Dieses Schema ist so auch in den Trovis-Handbüchern dargestellt. Die Trovis verfügt jedoch noch über einen weiteren Parameter, der nicht über PA1/2/3 in der Konfigurationsebene eingestellt wird, sondern direkt über die Drehschalter zugänglich ist: Sollwert Tag und Sollwert Nacht (auch "Raum-Solltemperatur" genannt - siehe ganz vorn im Handbuch unter "1.1.2 Drehschalter"). Dieser Parameter verschiebt sowohl den X- als auch den Y-Wert des werksmäßigen Fußpunkts von 20/20/20 (Außentemperatur/Vorlauftemperatur/Raumsoll):
+Die Trovis verfügt jedoch über einen weiteren Parameter, der nicht über PA1/2/3 in der Konfigurationsebene eingestellt wird, sondern direkt über die Drehschalter zugänglich ist: Sollwert Tag und Sollwert Nacht (auch "Raum-Solltemperatur" genannt - siehe ganz vorn im Handbuch). Dieser Parameter verschiebt sowohl den X- als auch den Y-Wert des werksmäßigen Fußpunkts von 20/20/20 (Außentemperatur/Vorlauftemperatur/Raumsoll). Hier eine schematische Darstellung:
 
 ![heizkurve2](https://github.com/user-attachments/assets/e5693ce1-f98e-4018-b691-231d1df3083f)
 
-Hier gibt es oft Rückfragen, denn vielen ist dieser Zusammenhang am Anfang nicht bekannt. Wichtig ist auch, dass in den meisten Anlagen KEINE Temperatursensoren ("Raumfühler") oder Ferngeber in den Räumen verbaut sind (Eingänge RF1, RF2, FG1, FG2), sondern nur die Fühler in der Übergabestation und ggf. am Warmwasserspeicher. Somit hat die Trovis keine Möglichkeit, zu erkennen, wie warm die Räume wirklich sind - die Raumtemperatur ist dann mangels gemessener Echtwerte ein rein rechnerischer Parameter zur Einstellung der Heizkennlinie.
+Zum Raumsoll gibt es häufig Rückfragen - warum ist die tatsächliche Raumtemperatur so weit vom eingestellten Raumsoll entfernt?
+
+Wichtig für das Verständnis ist, dass in den meisten Heizungen KEINE Temperatursensoren ("Raumfühler") in den Räumen verbaut sind (Eingänge RF1, RF2, FG1, FG2). Somit hat die Trovis keine Möglichkeit, zu messen, wie warm es in den Räumen wirklich ist - die Raumtemperatur ist ein rein rechnerischer 'imaginärer' Parameter zur Feinanpassung der Heizkennlinie.
 
 Der Benutzer @robhubi aus dem Haustechnikdialog-Forum hat mit sehr viel Geduld eine Näherungsformel für die gängigen Steigungen der Trovis-Heizkurve ermittelt:
 
