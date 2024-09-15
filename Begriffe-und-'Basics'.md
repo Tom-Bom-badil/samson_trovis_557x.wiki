@@ -248,6 +248,8 @@ Zum Raumsoll gibt es häufig Rückfragen - warum ist die tatsächliche Raumtempe
 
 Wichtig für das Verständnis ist, dass in den meisten Heizungen KEINE Temperatursensoren ("Raumfühler") in den Räumen verbaut sind (Eingänge RF1, RF2, FG1, FG2). Somit hat die Trovis keine Möglichkeit, zu messen, wie warm es in den Räumen wirklich ist - die Raumtemperatur ist ein rein rechnerischer 'imaginärer' Parameter zur Feinanpassung der Heizkennlinie.
 
+Es empfiehlt sich somit, das Raumsoll einmalig einzustellen und danach nur noch Steigung und Niveau anzupassen, da sonst zu viele Parameter gleichzeitig eingestellt werden.
+
 Der Benutzer @robhubi aus dem Haustechnikdialog-Forum hat mit sehr viel Geduld eine Näherungsformel für die gängigen Steigungen der Trovis-Heizkurve ermittelt:
 
 VTsoll = 24+Niveau+2\*Steigung\*(RTsoll-20) - (0,1+0,9\*Steigung) \* (1,5\*(AT-20) + 0,01 \* (AT-20)^2 )
