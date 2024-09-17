@@ -54,6 +54,7 @@ Bestätigte Anbindungen:
 Bestätigte Anbindungen:
 - [5576-0003](https://github.com/Tom-Bom-badil/samson_trovis_557x/issues/3#issuecomment-1297533387) (LAN, [USRIOT USR-TCP232-T2](https://www.pusr.com/products/serial-to-ethernet-converter-modules-usr-tcp232-t2.html), seitlich, 3->TxD, 6->RxD, 7->GND, 2->+5V)
 - [5576](https://github.com/Tom-Bom-badil/samson_trovis_557x/issues/3#issuecomment-1298502301) (LAN, [USRIOT USR-TCP232-410S](https://www.pusr.com/products/modbus-serial-to-ethernet-converters-usr-tcp232-410s.html), seitlich)
+- in meiner eigenen Heizung im operativen Einsatz (mit allen in der Anleitung aufgelisteten Adaptern getestet)
 
 
 # 5578
