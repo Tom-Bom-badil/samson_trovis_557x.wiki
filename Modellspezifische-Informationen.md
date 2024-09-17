@@ -1,7 +1,7 @@
 # Übersicht
 Die Einstiegsseite für die 557x-Serie ist [hier](https://www.samsongroup.com/de/produkte-anwendungen/produkte/automationssysteme) zu finden. Eine tabellarische Übersicht der Regler findet sich in [diesem Dokument](https://www.samsongroup.com/document/t55000de.pdf). Eine Übersicht der technischen Spezifikation des verwendeten Modbusprotokolls findet man [hier](https://www.samsongroup.com/document/t54090de.pdf#page=6).
 
-# 5571
+# :end: 5571 (EOL)
 Programmierbare SPS mit 17 Universaleingängen, 12 Relaisausgängen und Modbus.
 * wird in der aktuellen Samson Reglerübersicht nicht mehr gelistet
 * bisher liegen keine Erfahrungsberichte vor
@@ -36,7 +36,14 @@ Bestätigte Anbindungen:
 Im Handbuch ist leider kein Pinout der Buchse enthalten.
 
 
-# 5576
+# :end: 5575 (EOL)
+2 Heizkreise Rk1-Rk2, 1 WW-Kreis Rk4, 8 Sensoren, 0-10V, Modbus, Gerätebus, Zählerbus (M-Bus)
+
+Bestätigte Anbindungen:
+- [5575](https://github.com/Tom-Bom-badil/samson_trovis_557x/discussions/6#discussioncomment-5204224)
+
+
+# :end: 5576 (EOL)
 2 Heizkreise Rk1-Rk2, 1 WW-Kreis Rk4, 15 Sensoren, 0-10V, Modbus, Gerätebus, Zählerbus (M-Bus)
 
 [Übersicht](https://www.samsongroup.com/document/t55760de.pdf) &nbsp;&nbsp;&nbsp;&nbsp; [Handbuch](https://www.samsongroup.com/de/produkte-anwendungen/produkte/automationssysteme/5576.pdf) &nbsp;&nbsp;&nbsp;&nbsp; [Infos Samson](https://www.samsongroup.com/de/produkte-anwendungen/produkte/automationssysteme/details/automationssystemtype/details/automationssystemtype/5576) &nbsp;&nbsp;&nbsp;&nbsp; [Beschaltung Buchse](https://www.samsongroup.com/document/t55760de.pdf#page=5)
@@ -52,7 +59,6 @@ Bestätigte Anbindungen:
 
 [Übersicht](https://www.samsongroup.com/document/t55780de.pdf) &nbsp;&nbsp;&nbsp;&nbsp; [Handbuch](https://www.samsongroup.com/document/e55780de.pdf) &nbsp;&nbsp;&nbsp;&nbsp; [Infos Samson](https://www.samsongroup.com/de/produkte-anwendungen/produkte/automationssysteme/details/automationssystemtype/details/automationssystemtype/5578/)
 
-
 Bestätigte Anbindungen:
 - [5578](https://github.com/Tom-Bom-badil/samson_trovis_557x/issues/3#issuecomment-1298406877) (LAN, [Aten SN3101](https://www.aten.com/de/de/products/datenkommunikation/secure-device-server/sn3101) + Digitus-Adapter, seitlich, 1->TxD, 2->RxD, 8->GND)
 
@@ -65,11 +71,10 @@ Bestätigte Anbindungen:
 Bestätigte Anbindungen:
 - bisher keine
 
-# 5579
+# :end: 5579 (EOL)
 3 Heizkreise Rk1-Rk3, 1 WW-Kreis Rk4, 17 Sensoren, 0-10V, Modbus, Gerätebus, Zählerbus (M-Bus)
 
 [Übersicht](https://www.samsongroup.com/document/t55790de.pdf) &nbsp;&nbsp;&nbsp;&nbsp; [Handbuch](https://www.samsongroup.com/document/e55790de.pdf) &nbsp;&nbsp;&nbsp;&nbsp; [Infos Samson](https://www.samsongroup.com/de/produkte-anwendungen/produkte/automationssysteme/details/automationssystemtype/5579) &nbsp;&nbsp;&nbsp;&nbsp; [Beschaltung Buchse](https://www.samsongroup.com/document/t55790de.pdf#page=5)
 
-
 Bestätigte Anbindungen:
-- bisher keine
+- läuft bei mir als Bastel-Trovis mit demselben Adapter wie die 5576
