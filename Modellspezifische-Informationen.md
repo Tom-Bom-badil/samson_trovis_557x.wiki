@@ -1,6 +1,8 @@
 # Übersicht
 Die Einstiegsseite für die 557x-Serie ist [hier](https://www.samsongroup.com/de/produkte-anwendungen/produkte/automationssysteme) zu finden. Eine tabellarische Übersicht der Regler findet sich in [diesem Dokument](https://www.samsongroup.com/document/t55000de.pdf). Eine Übersicht der technischen Spezifikation des verwendeten Modbusprotokolls findet man [hier](https://www.samsongroup.com/document/t54090de.pdf#page=6).
 
+:hot: **Wichtiger Hinweis:** Die Modelle 5571, 5575, 5576 und 5579 sind Stand 09/2024 nicht mehr auf der Webseite gelistet, der Großteil der Dokumente ist nicht mehr dort im Menü verfügbar. Da die Sockel gleich zu sein scheinen (bitte nochmal selbst verifizieren!), scheint folgender Austausch im Fall eines defekten Reglers möglich zu sein: 5575 --> 5573, 5576/5579 --> 5578.
+
 # :end: 5571 (EOL)
 Programmierbare SPS mit 17 Universaleingängen, 12 Relaisausgängen und Modbus.
 * wird in der aktuellen Samson Reglerübersicht nicht mehr gelistet
