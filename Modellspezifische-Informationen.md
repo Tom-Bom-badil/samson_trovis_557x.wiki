@@ -40,7 +40,7 @@ Im Handbuch ist leider kein Pinout der Buchse enthalten.
 2 Heizkreise Rk1-Rk2, 1 WW-Kreis Rk4, 8 Sensoren, 0-10V, Modbus, Gerätebus, Zählerbus (M-Bus)
 
 Bestätigte Anbindungen:
-- [5575](https://github.com/Tom-Bom-badil/samson_trovis_557x/discussions/6#discussioncomment-5204224)
+- [edomi-fan](https://github.com/Tom-Bom-badil/samson_trovis_557x/discussions/6#discussioncomment-5204224) hat die Anbindung nach jahrelangem Rätseln geknackt :)
 
 
 # :end: 5576 (EOL)
