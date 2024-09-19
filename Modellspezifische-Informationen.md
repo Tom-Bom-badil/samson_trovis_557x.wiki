@@ -11,7 +11,7 @@ Programmierbare SPS mit 17 Universaleingängen, 12 Relaisausgängen und Modbus.
 [Handbuch](https://www.samsongroup.com/document/e55710de.pdf) &nbsp;&nbsp;&nbsp;&nbsp; [Infos KT-Elektronik](https://www.kt-elektronik.de/akt/de-products-08.php)
 
 # 5573
-2 Heizkreise Rk1-Rk2, 1 WW-Kreis Rk4, 8 Sensoren, 0-10V, Modbus, KEIN Gerätebus, Zählerbus (M-Bus)
+2 Heizkreise Rk1-Rk2, 1 WW-Kreis Rk4, 8 Sensoren, 0-10V, Modbus, KEIN Gerätebus, Zählerbus (M-Bus), Modbus Slave RS-232 + RS-485
 
 [Übersicht](https://www.samsongroup.com/document/t55730de.pdf) &nbsp;&nbsp;&nbsp;&nbsp; [Handbuch](https://www.samsongroup.com/document/e55730de.pdf) &nbsp;&nbsp;&nbsp;&nbsp; [Infos Samson](https://www.samsongroup.com/de/produkte-anwendungen/produkte/automationssysteme/details/automationssystemtype/5573/)
 
@@ -27,7 +27,7 @@ Im Handbuch ist leider kein Pinout der Buchse enthalten.
 
 
 # 5573-1
-2 Heizkreise Rk1-Rk2, 1 WW-Kreis Rk4, 8 Sensoren, 0-10V, Modbus, KEIN Gerätebus, Zählerbus (M-Bus), Grafikdisplay
+2 Heizkreise Rk1-Rk2, 1 WW-Kreis Rk4, 8 Sensoren, 0-10V, Modbus, KEIN Gerätebus, Zählerbus (M-Bus), Modbus Slave RS-232 + RS-485, Grafikdisplay
 
 [Übersicht](https://www.samsongroup.com/document/t55730de.pdf) &nbsp;&nbsp;&nbsp;&nbsp; [Handbuch](https://www.samsongroup.com/document/e55731de.pdf) &nbsp;&nbsp;&nbsp;&nbsp; [Infos Samson](https://www.samsongroup.com/de/produkte-anwendungen/produkte/automationssysteme/5573-1/)
 
@@ -39,14 +39,14 @@ Im Handbuch ist leider kein Pinout der Buchse enthalten.
 
 
 # :end: 5575 (EOL)
-2 Heizkreise Rk1-Rk2, 1 WW-Kreis Rk4, 8 Sensoren, 0-10V, Modbus, Gerätebus, Zählerbus (M-Bus)
+2 Heizkreise Rk1-Rk2, 1 WW-Kreis Rk4, 8 Sensoren, 0-10V, Modbus, Gerätebus, KEIN Zählerbus (M-Bus), KEIN Modbus Slave
 
 Bestätigte Anbindungen:
 - [edomi-fan](https://github.com/Tom-Bom-badil/samson_trovis_557x/discussions/6#discussioncomment-5204224) hat die Anbindung nach jahrelangem Rätseln geknackt :)
 
 
 # :end: 5576 (EOL)
-2 Heizkreise Rk1-Rk2, 1 WW-Kreis Rk4, 15 Sensoren, 0-10V, Modbus, Gerätebus, Zählerbus (M-Bus)
+2 Heizkreise Rk1-Rk2, 1 WW-Kreis Rk4, 15 Sensoren, 0-10V, Modbus, Gerätebus, Zählerbus (M-Bus), Modbus Slave RS-232 + RS-485
 
 [Übersicht](https://www.samsongroup.com/document/t55760de.pdf) &nbsp;&nbsp;&nbsp;&nbsp; [Handbuch](https://www.samsongroup.com/de/produkte-anwendungen/produkte/automationssysteme/5576.pdf) &nbsp;&nbsp;&nbsp;&nbsp; [Infos Samson](https://www.samsongroup.com/de/produkte-anwendungen/produkte/automationssysteme/details/automationssystemtype/details/automationssystemtype/5576) &nbsp;&nbsp;&nbsp;&nbsp; [Beschaltung Buchse](https://www.samsongroup.com/document/t55760de.pdf#page=5)
 
@@ -58,7 +58,7 @@ Bestätigte Anbindungen:
 
 
 # 5578
-3 Heizkreise Rk1-Rk3, 1 WW-Kreis Rk4, 17 Sensoren, 0-10V, Modbus, Gerätebus, Zählerbus (M-Bus)
+3 Heizkreise Rk1-Rk3, 1 WW-Kreis Rk4, 17 Sensoren, 0-10V, Modbus, Gerätebus, Zählerbus (M-Bus), Modbus Slave RS-232 + RS-485
 
 [Übersicht](https://www.samsongroup.com/document/t55780de.pdf) &nbsp;&nbsp;&nbsp;&nbsp; [Handbuch](https://www.samsongroup.com/document/e55780de.pdf) &nbsp;&nbsp;&nbsp;&nbsp; [Infos Samson](https://www.samsongroup.com/de/produkte-anwendungen/produkte/automationssysteme/details/automationssystemtype/details/automationssystemtype/5578/)
 
@@ -67,7 +67,7 @@ Bestätigte Anbindungen:
 
 
 # 5578-E
-3 Heizkreise Rk1-Rk3, 1 WW-Kreis Rk4, 14 Sensoren, 0-10V, Modbus, Gerätebus, Zählerbus (M-Bus), Ethernet
+3 Heizkreise Rk1-Rk3, 1 WW-Kreis Rk4, 14 Sensoren, 0-10V, Modbus, Gerätebus, Zählerbus (M-Bus), Modbus Slave nur RS-485, Ethernet
 
 [Übersicht](https://www.samsongroup.com/document/t5578ede.pdf) &nbsp;&nbsp;&nbsp;&nbsp; [Handbuch](https://www.samsongroup.com/document/e5578ede.pdf) &nbsp;&nbsp;&nbsp;&nbsp; [Infos Samson](https://www.samsongroup.com/de/produkte-anwendungen/produkte/automationssysteme/5578-e/)
 
@@ -75,7 +75,7 @@ Bestätigte Anbindungen:
 - bisher keine
 
 # :end: 5579 (EOL)
-3 Heizkreise Rk1-Rk3, 1 WW-Kreis Rk4, 17 Sensoren, 0-10V, Modbus, Gerätebus, Zählerbus (M-Bus)
+3 Heizkreise Rk1-Rk3, 1 WW-Kreis Rk4, 17 Sensoren, 0-10V, Modbus, Gerätebus, Zählerbus (M-Bus), Modbus Slave RS-232 + RS-485
 
 [Übersicht](https://www.samsongroup.com/document/t55790de.pdf) &nbsp;&nbsp;&nbsp;&nbsp; [Handbuch](https://www.samsongroup.com/document/e55790de.pdf) &nbsp;&nbsp;&nbsp;&nbsp; [Infos Samson](https://www.samsongroup.com/de/produkte-anwendungen/produkte/automationssysteme/details/automationssystemtype/5579) &nbsp;&nbsp;&nbsp;&nbsp; [Beschaltung Buchse](https://www.samsongroup.com/document/t55790de.pdf#page=5)
 
