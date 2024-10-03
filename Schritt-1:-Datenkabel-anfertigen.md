@@ -1,10 +1,10 @@
 # Ein geeignetes Kabel suchen
 
-Als Datenkabel eignet sich ein altes Netzwerk- oder Telefonkabel mit 8 Pins. Empfohlen wird eine Kabellänge von max. 50 cm; längere Kabel können, müssen aber nicht funktionieren. Vielleicht kann man die Kabellänge durch Beschaltung von RTS/CTS (bzw. DCD/DTR) erhöhen - das habe ich aber nicht ausprobiert.
+Als Datenkabel eignet sich ein altes Netzwerk- oder Telefon-/Faxkabel mit 8 Pins aus der 'Grabbelkiste' (die etwas kleineren RJ11-Telefon-Stecker lassen sich besser bzw. haltbarer 'einclipsen' als ein RJ45 Netzwerkkabel, beide funktionieren aber). Empfohlen wird eine Kabellänge von max. 50 cm; längere Kabel können, müssen aber nicht funktionieren.
 
 Das Kabel bei ca. 50 cm abkneifen und abisolieren, danach die Farben der Pins 2, 3, 6 und 7 herausfinden und notieren (Sichtprüfung reicht meist nicht, also möglichst ein Multimeter oder einen Durchgangsprüfer verwenden).
 
-Für den Anschluss an den Adapter ist das Kabel jetzt an die entsprechenden Pins des Adapters anzuklemmen (siehe nächster Abschnitt). Ich selbst verwende hier auf die Breite des Adapters gekürzte Buchsenleisten; für die ersten Gehversuche kann man natürlich auch die Kabel mit dem Adapter direkt verlöten oder Breadboard-Kabel anlöten (die Buchsenseite wird benötigt).
+Für den Anschluss an den Adapter ist das Kabel jetzt an die entsprechenden Pins des Adapters anzuklemmen (siehe nächster Abschnitt). Ich selbst verwende hier gekürzte Buchsenleisten; für die ersten Gehversuche kann man natürlich auch die Kabel mit dem Adapter direkt verlöten, freifliegend verkabeln oder ein Breadboard-Kabel anlöten (die --> Buchsenseite wird benötigt).
  
 ![kabel1](https://user-images.githubusercontent.com/20954551/62137041-921ade00-b2e5-11e9-8906-b1c2cca2d2dc.png)
 
