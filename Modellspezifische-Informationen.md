@@ -57,7 +57,7 @@ Bestätigte Anbindungen:
 - in meiner eigenen Heizung im operativen Einsatz (mit allen in der Anleitung aufgelisteten Adaptern getestet)
 
 
-# :end: 5578
+# :end: 5578 (EOL)
 3 Heizkreise Rk1-Rk3, 1 WW-Kreis Rk4, 17 Sensoren, 0-10V, Modbus, Gerätebus, Zählerbus (M-Bus), Modbus Slave RS-232 + RS-485
 
 [Übersicht](https://www.samsongroup.com/document/t55780de.pdf) &nbsp;&nbsp;&nbsp;&nbsp; [Handbuch](https://www.samsongroup.com/document/e55780de.pdf) &nbsp;&nbsp;&nbsp;&nbsp; [Infos Samson](https://www.samsongroup.com/de/produkte-anwendungen/produkte/automationssysteme/details/automationssystemtype/details/automationssystemtype/5578/)
