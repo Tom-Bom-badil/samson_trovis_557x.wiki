@@ -64,6 +64,7 @@ Bestätigte Anbindungen:
 
 Bestätigte Anbindungen:
 - [5578](https://github.com/Tom-Bom-badil/samson_trovis_557x/issues/3#issuecomment-1298406877) (LAN, [Aten SN3101](https://www.aten.com/de/de/products/datenkommunikation/secure-device-server/sn3101) + Digitus-Adapter, seitlich, 1->TxD, 2->RxD, 8->GND)
+- läuft neuerdings ebenfalls bei mir als Bastel-Trovis auf Pins 1/8
 
 
 # 5578-E
