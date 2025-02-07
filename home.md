@@ -1,7 +1,7 @@
 
 # Wozu dieses Projekt?
 
-Ziel ist das Lesen und Visualisieren der Parameter und Betriebsdaten von Samson Trovis 557x Heizungsreglern über Netzwerk und USB. Die Geräte werden auch als OEM unter eigenem Namen von anderen herstellern (Pewo PCR, Yados, Sauter) verbaut und vertrieben.
+Ziel ist das Lesen und Visualisieren der Parameter und Betriebsdaten von Samson Trovis 557x Heizungsreglern über Netzwerk und USB. Die Geräte werden auch als OEM unter eigenem Namen von anderen Herstellern (Pewo, Yados, Sauter) verbaut und vertrieben.
 
 Die Software wird für eine Trovis 5576-0003 entwickelt und auf meiner 'Bastelstrecke' (5578 + 5579) getestet, ist jedoch auch auf anderen Modellen mit Modbus-Schnittstelle lauffähig (z.B. 5571, 5573, 5573-1, 5578-E).
 
