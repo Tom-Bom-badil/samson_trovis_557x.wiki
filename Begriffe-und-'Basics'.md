@@ -91,7 +91,7 @@ Ein Protokoll ist sozusagen die gemeinsame 'Sprache', in der sich zwei Geräte u
 
 Es gibt viele verschiedene genormte Protokolle, die oft auch für bestimmte Schnittstellen / Verkabelungen / Anwendungsgebiete ausgelegt sind - z.B. CAN-Bus (Autos), Profibus (Industrie-Automatisierung), KNX (Hausautomation), M-Bus (Wärmemengenzähler, auch auf der Trovis) usw usw.
 
-Die meisten der Trovis-557x-Modelle (bis auf die 5575/Pewo PCR06/...) sprechen Modbus, ein sehr schlankes Protokoll, das es bereits seit Ende der 1970er Jahre gibt.
+Die Regler der Trovis 557x-Serie 'sprechen' unter anderem _Modbus_, ein sehr schlankes Protokoll, das es bereits seit Ende der 1970er Jahre gibt. Daneben kennen sie noch MBus für die Anbindung von Wärmemengenzählern sowie ein weiteres Protokoll für die interne Anbindung von Samson-Geräten untereinander und zu Gebäudeleitsystemen (vermutlich HART® Protokoll).
 
 Da Modbus eine reine Protokolldefinition ist, ist er unabhängig von der darunter liegenden Hardware ('Physical Network Layer'). Üblicherweise wird er aufgrund seiner Schlankheit bei seriellen Schnittstellen wie RS232, RS422 oder RS485 eingesetzt (siehe oben - [Schnittstelle I](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Begriffe-und-'Basics'#schnittstelle-i-an-der-trovis---das-was-in-der-buchse-drin-ist)).
 
