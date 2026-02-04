@@ -127,12 +127,12 @@ _**WAS**_ in welchem Speicherplatz eines Gerätes steht, definiert Modbus ebenfa
 
 Daher ist es wichtig, sich Listen der Register und Coils der anzuschließenden Geräte zu besorgen, denn diese sind immer hersteller- und/oder gerätespezifisch.
 
-Manche Daten müssen nach dem Auslesen oder vor dem Beschreiben sogar aufbereitet werden, denn Modbus-Register fassen nur 16 Bit und damit nur einen begrenzten Zahlenbereich (2^16 = 0..65.535). Bei einigen Implementierungen werden auch Register kombiniert - z.B. wird aus zwei 16Bit-Registern dann ein 32Bit-Register. In letzterem Fall muss man noch die Bytereihenfolge beachten, die der Hersteller in die Client-Firmware implementiert hat (siehe [Little/Big Endian](https://de.wikipedia.org/wiki/Byte-Reihenfolge)).
+Manche Daten müssen nach dem Auslesen oder vor dem Beschreiben sogar aufbereitet werden, denn Modbus-Register fassen nur 16 Bit und damit nur einen begrenzten Zahlenbereich (2<sup>16</sup> = 0..65535). Bei einigen Implementierungen werden auch Register kombiniert - z.B. wird aus zwei 16Bit-Registern dann ein 32Bit-Register. In letzterem Fall muss man noch die Bytereihenfolge beachten, die der Hersteller in die Client-Firmware implementiert hat (siehe [Little/Big Endian](https://de.wikipedia.org/wiki/Byte-Reihenfolge)).
 
 > Ein Beispiel: Register #40815 - #40817 auf einer Trovis enthalten den aktuellen Zählerstand des ersten von bis zu sechs gleichzeitig möglichen, per MBus angeschlossenen Wärmemengenzählern. Bei der Implementierung muss ich folgendes wissen (die drei Register enhalten beispielsweise die Zahlen 62 / 891 / 275):<br/><br/>
 _Zählerstand = Zehntausenderstellen + Einerstellen + Nachkommastellen<br/>_
-_Zählerstand = (#40815 x 10^4) + (#40816 x 10^0) + (#40817 x 10^-3)<br/>_
-_Zählerstand = 62x10^4 + 891x10^0 + 275x10^-3<br/>_
+_Zählerstand = (#40815 x 10<sup>4</sup>) + (#40816 x 10<sup>0</sup>) + (#40817 x 10<sup>-3</sup>)<br/>_
+_Zählerstand = 62x10<sup>4</sup> + 891x10<sup>0</sup> + 275x10<sup>-3</sup><br/>_
 _Zählerstand = 62.000 + 891 + 0,275<br/>_
 _Zählerstand = 62.891,275_<br/><br/>
 Man kann zwar alle drei Register einzeln auslesen, bekommt dann aber keinen plausiblen Gesamtwert, sofern die zugehörige Berechnungsformel nicht bekannt ist oder man nicht weiß, dass diese drei Register mathematisch ausgewertet und addiert werden müssen - z.B. weil der Hersteller dazu keine Informationen gegeben hat (das ist leider oft der Fall).
