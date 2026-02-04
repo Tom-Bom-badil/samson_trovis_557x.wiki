@@ -252,7 +252,7 @@ Es empfiehlt sich somit, das Raumsoll einmalig einzustellen und danach nur noch 
 
 Der Benutzer [@robhubi aus dem Haustechnikdialog-Forum](https://www.haustechnikdialog.de/Forum/p/3925649) hat mit sehr viel Geduld eine Näherungsformel für die gängigen Steigungen der Trovis-Heizkurve ermittelt:
 
-VTsoll = 24 + Niveau + 2\*Steigung\*(RTsoll-20) - (0,1+0,9\*Steigung) \* (1,5\*(AT-20) + 0,01 \* (AT-20)<sup>2</sup>)
+VT<sub>SOLL</sub> = 24 + Niveau + 2\*Steigung\*(RT<sub>SOLL</sub>-20) - (0,1+0,9\*Steigung) \* (1,5\*(AT-20) + 0,01 \* (AT-20)<sup>2</sup>)
 
 ![image](https://github.com/user-attachments/assets/fe7bdb80-ca42-4bee-9bd7-4e448399f9bc) 
 
