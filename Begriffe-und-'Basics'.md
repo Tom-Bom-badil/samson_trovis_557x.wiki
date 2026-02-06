@@ -254,6 +254,6 @@ Der Benutzer [@robhubi aus dem Haustechnikdialog-Forum](https://www.haustechnikd
 
 VT<sub>SOLL</sub> = 24 + Niveau + 2\*Steigung\*(RT<sub>SOLL</sub>-20) - (0,1+0,9\*Steigung) \* (1,5\*(AT-20) + 0,01 \* (AT-20)<sup>2</sup>)
 
-![image](https://github.com/user-attachments/assets/fe7bdb80-ca42-4bee-9bd7-4e448399f9bc) 
+![image](https://github.com/user-attachments/assets/27b5cde6-71c1-42c1-aeed-6809a95cb902) 
 
 Vielen Dank für Deine Mühen und Geduld, robhubi!!!
