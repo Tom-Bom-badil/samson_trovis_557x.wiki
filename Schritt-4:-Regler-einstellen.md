@@ -14,7 +14,7 @@ An der Trovis sind nur wenige Einstellungen vorzunehmen:
 
 Nun zurück zur Hauptebene, dann:
 
-- PA6 --> Stationsadresse (ST.-NR.) von 255 auf 247 ändern
+- PA6 --> Stationsadresse (ST.-NR.) von 255 auf <248 ändern (z.B. 247 oder 246)
 - PA6 --> Baudrate (BAUD) auf 19200 ändern
 
 Alle relevanten Modbus-Einstellungen sind damit gemacht.
