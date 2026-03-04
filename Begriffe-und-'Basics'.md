@@ -101,10 +101,10 @@ Oft kommen Anfragen wie: _"Mein Wechselrichter / Stromzähler / WP-Controller / 
 
 Solche Fragen können ohne weitere Informationen nicht beantwortet werden, denn so etwas wie 'Standard Modbus'-Geräte gibt es im Grunde nicht. Das Modbus-Protokoll definiert nur:
 
-* dass es adressierbare **Geräte** gibt (8 oder 16 Bit-Adressierung, also 1..256 oder 1..65.536 gleichzeitig mögliche Geräte),
-* dass es in diesen Geräten nummerierte **Speicherplätze** gibt, in denen Werte (16-bit Register) oder Statusinformationen / Schalter (Einzelbits = Coils = 0/1, an/aus, ja/nein) des Modbus-Gerätes abgelegt sind,
-* ob und wie man diese Speicherplätze **lesen und beschreiben** kann (Funktionscodes 1-15),
-* wie die **Datenpakete** für das Lesen und Schreiben sowie die zugehörigen Antworten inhaltlich aufzubauen sind.
+* dass es <ins>**adressierbare Geräte**</ins> gibt (8 oder 16 Bit-Adressierung, also 1..256 oder 1..65.536 gleichzeitig mögliche Geräte),
+* dass es in diesen Geräten <ins>**nummerierte Speicherplätze**</ins> gibt, in denen Werte (16-bit Register) oder Statusinformationen / Schalter (Einzelbits = Coils = 0/1, an/aus, ja/nein) des Modbus-Gerätes abgelegt sind,
+* ob und wie man diese Speicherplätze <ins>**lesen und beschreiben**</ins> kann (Funktionscodes 1-15),
+* wie der <ins>**inhaltliche Aufbau der Datenpakete**</ins> für das Lesen und Schreiben sowie die zugehörigen Antworten ist.
 
 Das war es auch schon - für eine funktionierende Geräteanbindung braucht es aber noch viel mehr (siehe nächster Abschnitt).
 
