@@ -254,6 +254,10 @@ Der Benutzer [@robhubi aus dem Haustechnikdialog-Forum](https://www.haustechnikd
 
 VT<sub>SOLL</sub> = 24 + Niveau + 2\*Steigung\*(RT<sub>SOLL</sub>-20) - (0,1+0,9\*Steigung) \* (1,5\*(AT-20) + 0,01 \* (AT-20)<sup>2</sup>)
 
+<img width="100%" alt="image22" src="https://github.com/user-attachments/assets/19ecd909-dc75-40ed-99f7-ea17f0b70f70" />
+
+<br/>Die Kennlinie lässt sich dann wie folgt visualisieren:
+
 ![image](https://github.com/user-attachments/assets/27b5cde6-71c1-42c1-aeed-6809a95cb902) 
 
 Vielen Dank für Deine Mühen und Geduld, robhubi!!!
