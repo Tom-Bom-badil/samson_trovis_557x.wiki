@@ -1,4 +1,11 @@
 
+> [!NOTE]
+> Note as of 09/2026: After being several years online,
+> this Repo and it's Wiki are currently undergoing a major revision.
+> Please expect broken links and moved files.
+
+
+
 # Wozu dieses Projekt?
 
 Ziel ist das Lesen und Visualisieren der Parameter und Betriebsdaten von Samson Trovis 557x Heizungsreglern über Netzwerk und USB. Die Geräte werden auch als OEM unter eigenem Namen von anderen Herstellern (Pewo, Yados, Sauter) verbaut und vertrieben.
