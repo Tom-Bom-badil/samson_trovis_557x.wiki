@@ -30,7 +30,38 @@
 * [USR-K7 (alternativer Adapter)](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Nachtrag:-Weitere-von-mir-getestete-Adapter#usr-k7)
 * [USR-TCP232-E2 (alternativer Adapter)](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Nachtrag:-Weitere-von-mir-getestete-Adapter#usr-tcp232-e2)
 
-# <img height="18px" alt="english" src="images/english_15px.png" /> Home Assistant Integration
+# <img height="18px" alt="english" src="images/english_15px.png" /> [Home Assistant Integration](./home-assistant/HA-Home)
+
+* [List of recent changes 🎈](./home-assistant/Change-log)
+* [For beta testers 🔥](./home-assistant/Beta-testing-guide)
+* [For developers 🧑‍💻](./home-assistant/Contributions-workflow)
+
+## 🚀 Getting started
+- [Supported controllers](./home-assistant/Supported-controllers)
+- [Connecting your TROVIS](./home-assistant/Connecting-your-TROVIS)
+- [Installation and setup](./home-assistant/Installation-and-setup)
+- [Troubleshooting](./home-assistant/Troubleshooting)
+
+## 🔌 Using the integration
+- [Your TROVIS in Home Assistant](./home-assistant/Your-TROVIS-in-Home-Assistant)
+- [Changing settings safely](./home-assistant/Changing-settings-safely)
+- [Understanding your TROVIS](./home-assistant/Understanding-your-TROVIS)
+
+## 🧑‍💻 Technical reference
+- [Architecture and internals](./home-assistant/Architecture-and-internals)
+- [Connections and transports](./home-assistant/Connections-and-transports)
+- [Config flow and reconfiguration](./home-assistant/Config-flow-and-reconfiguration)
+- [Coordinator and runtime updates](./home-assistant/Coordinator-and-runtime-updates)
+- [Devices and entities](./home-assistant/Devices-and-entities)
+- [Writing and write access](./home-assistant/Writing-and-write-access)
+- [Development and testing](./home-assistant/Development-and-Testing)
+
+## 🔢 Related projects
+
+- [`trovis-modbus`](https://github.com/Tom-Bom-badil/trovis-modbus)
+- [`modbus-connection`](https://github.com/home-assistant-libs/modbus-connection)
+- [`tmodbus`](https://github.com/wlcrs/tmodbus)
+- [`serialx`](https://github.com/puddly/serialx)
 
 
 # <img height="18px" alt="english" src="images/german_15px.png" /> SmartHomeNG Plugin
