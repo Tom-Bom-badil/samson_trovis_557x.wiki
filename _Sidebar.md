@@ -30,8 +30,9 @@
 * [USR-K7 (alternativer Adapter)](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Nachtrag:-Weitere-von-mir-getestete-Adapter#usr-k7)
 * [USR-TCP232-E2 (alternativer Adapter)](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Nachtrag:-Weitere-von-mir-getestete-Adapter#usr-tcp232-e2)
 
-## <img height="12px" alt="english" src="images/english_15px.png" /> [Home Assistant Integration](./home-assistant/HA-Home)
+## <img height="12px" alt="english" src="images/english_15px.png" /> Home Assistant Integration
 
+* [HA Start Page 🏠](HA-Home)
 * [List of recent changes 🎈](Change-log)
 * [For beta testers 🔥](Beta-testing-guide)
 * [For developers 🧑‍💻](Contributions-workflow)
