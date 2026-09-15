@@ -4,7 +4,7 @@
 
 > [!NOTE]
 > <img height="12px" alt="english" src="images/english_15px.png" /> **Note as of 09/2026:**<br/>_After being online and growing for several years,<br>
-> this Repo and it's Wiki are currently undergoing a major revision.<br>
+> this Repo and its Wiki are currently undergoing a major revision.<br>
 > You can expect broken links and moved files until the revision is finished._<br><br>
 > <img height="18px" alt="english" src="images/german_15px.png" /> **Hinweis, Stand 09/2026:**<br/>_Nachdem dieses Wiki viele Jahre online war und gewachsen ist,<br>
 > unterliegt es nun einer gründlichen Überarbeitung.<br>
@@ -185,7 +185,7 @@ Weiterhin habe ich auch erfolgreich einen
 ausprobiert, wie er auch für das Flashen von ESP-Modulen verwendet wird.<br/><br/>
 
 <blockquote>
-<strong>🔥 Update:</strong> Mittlerweile verwende ich den USR-K7, der den 232-T2 nach mehreren Jahren Betrieb abgelöst hat (siehe Ende der Bauanleitung). Dadurch wird keine virtuelle Software-Schnittstelle mehr benötigt.<br/>Auch ist die Anbindung von ESP's über die Jahre einfacher geworden; hierfür gibt es in den Diskussionen einige Beispiele.
+<strong>🔥 Update:</strong> Mittlerweile verwende ich den USR-K7, der den 232-T2 nach mehreren Jahren Betrieb abgelöst hat (siehe Ende der Bauanleitung). Dadurch wird keine virtuelle Software-Schnittstelle mehr benötigt.<br/>Auch ist die Anbindung von ESPs über die Jahre einfacher geworden; hierfür gibt es in den Diskussionen einige Beispiele.
 </blockquote>
 
 </li>
@@ -217,7 +217,7 @@ Als Werkzeug wird ein <strong>Lötkolben mit dem üblichen Lötzubehör</strong>
 
 <blockquote>
 <strong>🔥 Update:</strong>
-Mittlerweile gibt es auch RJ45-Kabel mit Schraubterminals günstig zu kaufen; somit sind nun auch lötfreie Verbinden möglich.
+Mittlerweile gibt es auch RJ45-Kabel mit Schraubterminals günstig zu kaufen; somit sind nun auch lötfreie Verbindungen möglich.
 <blockquote>
 </li>
 </ul>
