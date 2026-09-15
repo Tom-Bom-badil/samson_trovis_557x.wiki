@@ -23,7 +23,7 @@
 <td width="50%" valign="top">
 Diese Reise begann 2014 auf der Suche nach tiefergehenden Informationen über meinen Pewo PCR06 Heizungsregler. Mein Ziel war das Lesen und Visualisieren der eingestellten Parameter sowie der Betriebsdaten in meinem damaligen SmartHomeNG Home Automation System.
 
-<br>Es stellte sich heraus, dass der PCR06 identisch zur Samson TROVIS 5575 ist – dass es sich um eine ganze Produktfamilie handelt und dass die Regler als OEM auch noch unter anderen Namen auf dem Markt sind (Pewo, Yados, Sauter).
+<br>Es stellte sich heraus, dass der PCR06 identisch zur Samson TROVIS 5575 ist - dass es sich um eine ganze Produktfamilie handelt, und dass die Regler als OEM auch noch unter anderen Namen auf dem Markt sind (Pewo, Yados, Sauter).
 
 Heute wird die Software für meine mittlerweile getauschte 5576-0003 entwickelt und auf meiner „Bastelstrecke“ (5578 + 5579) sowohl mit Modbus/TCP als auch Modbus/RTU getestet. Sie ist auf allen Modellen mit Modbus-Schnittstelle lauffähig (5571, 5573(-1),5575, 5576, 5578(-E)).
 
@@ -32,7 +32,7 @@ Heute wird die Software für meine mittlerweile getauschte 5576-0003 entwickelt 
 <a href="https://github.com/Tom-Bom-badil/samson_trovis_557x/discussions/6#discussioncomment-5204224">diesen Hinweis</a>
 beachten. Danke an @edomi-fan, der nach mehreren Jahren das Geheimnis dieses Modells endlich lüften konnte!</blockquote>
 
-<br>Dieses Wiki soll weiterhin der Zusammenfassung von allen möglichen Informationen zu den verschiedenen Modellen sowie ihrer Anbindung dienen und gleichzeitig den Einstieg in das Thema „Modbus“ erleichtern (siehe Kapitel im Anhang).
+Dieses Wiki soll weiterhin der Zusammenfassung von allen möglichen Informationen zu den verschiedenen Modellen sowie ihrer Anbindung dienen und gleichzeitig den Einstieg in das Thema „Modbus“ erleichtern (siehe Kapitel im Anhang).
 
 <img width="100%" alt="Screenshot 1" src="images/shng-screensot-2017.png" />
 <p align="center"><sup>SmartHomeNG / SmartVISU, 2017</sup></p>
