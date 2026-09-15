@@ -1,10 +1,9 @@
+<img width="100%" alt="SAMSON TROVIS controllers" src="images/cover_pic.png" /><br/><br/>
 
 > [!NOTE]
-> Note as of 09/2026: After being several years online,
+> **_Note as of 09/2026:<br/>After being online for several years,
 > this Repo and it's Wiki are currently undergoing a major revision.
-> Please expect broken links and moved files.
-
-
+> Please expect broken links and moved files._**
 
 # Wozu dieses Projekt?
 

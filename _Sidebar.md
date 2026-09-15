@@ -1,3 +1,5 @@
+# <img height="18px" alt="english" src="images/german_15px.png" /> Bauanleitungen
+
 ## [Startseite](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki)
 * [Wozu dieses Projekt?](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki#wozu-dieses-projekt-seite-noch-im-aufbau)
 * [Wie funktioniert das?](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki#wie-funktioniert-das)
@@ -24,7 +26,15 @@
 * [Windows / Trovis View](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-5:-Erster-Test-von-Kabel-und-Adapter#windows-mit-trovis-view-usb-version)
 * [Linux / Bordmittel](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-5:-Erster-Test-von-Kabel-und-Adapter#linux-mit-bordmitteln)
 
-## [Schritt 6 - Smarthome (Beispiel)](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-6:-Smarthome-Anbindung)
+## :fire: [Update: Weitere Anleitungen](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Nachtrag:-Weitere-von-mir-getestete-Adapter)
+* [USR-K7 (alternativer Adapter)](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Nachtrag:-Weitere-von-mir-getestete-Adapter#usr-k7)
+* [USR-TCP232-E2 (alternativer Adapter)](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Nachtrag:-Weitere-von-mir-getestete-Adapter#usr-tcp232-e2)
+
+# <img height="18px" alt="english" src="images/english_15px.png" /> Home Assistant Integration
+
+
+# <img height="18px" alt="english" src="images/german_15px.png" /> SmartHomeNG Plugin
+
 * [smarthomeNG](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-6:-Smarthome-Anbindung#smarthomeng)
   * [Grundeinrichtung](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-6:-Smarthome-Anbindung#kopieren-des-plugins)
   * [Plugin kopieren](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-6:-Smarthome-Anbindung#kopieren-des-plugins)
@@ -34,15 +44,10 @@
   * [Neustart](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-6:-Smarthome-Anbindung#neustart)
 * [smartVISU-Beispielseite](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-6:-Smarthome-Anbindung#smartvisu)
 
-## :fire: [Update: Weitere Anleitungen](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Nachtrag:-Weitere-von-mir-getestete-Adapter)
-* [USR-K7 (alternativer Adapter)](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Nachtrag:-Weitere-von-mir-getestete-Adapter#usr-k7)
-* [USR-TCP232-E2 (alternativer Adapter)](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Nachtrag:-Weitere-von-mir-getestete-Adapter#usr-tcp232-e2)
 
 <br/>
 
-## Anhang: Info-Sammlung
-
-<br/>
+# <img height="18px" alt="german2" src="images/german_15px.png" /> Anhang: Info-Sammlung
 
 ## [Funktionierende Adapter](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Funktionierende-Adapter)
 
