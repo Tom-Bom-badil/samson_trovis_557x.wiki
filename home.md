@@ -182,11 +182,9 @@ Ein <strong>USB-, LAN- oder Wi-Fi-Adapter</strong> (ich selbst verwende den
 da ich von dieser Firma bereits einen RS485-Adapter an meiner Helios KWL im Einsatz habe).
 Weiterhin habe ich auch erfolgreich einen
 <a href="https://www.amazon.de/gp/product/B01N9RZK6I">USB-FTDI-Adapter</a>
-ausprobiert, wie er auch für das Flashen von ESP-Modulen verwendet wird.
+ausprobiert, wie er auch für das Flashen von ESP-Modulen verwendet wird.<br/>
 
-<br/><br/>
-
-<blockquote>
+<br/><blockquote>
 <strong>🔥 Update:</strong> Mittlerweile verwende ich den USR-K7, der den 232-T2 nach mehreren Jahren Betrieb abgelöst hat (siehe Ende der Bauanleitung). Dadurch wird keine virtuelle Software-Schnittstelle mehr benötigt.
 </blockquote>
 
