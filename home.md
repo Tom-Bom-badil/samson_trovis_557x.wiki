@@ -145,8 +145,8 @@ Accordingly, the project consists of two main parts:
 <p align="center">
     <a href="images/ready_to_go.png" target="_blank">
     <img width="90%" alt="Screenshot 2" src="images/ready_to_go.png" />
-    </a>
-    <sup>Making a new connection cable</sup>
+    </a><br/>
+    <sup>Ready to start!</sup>
 </p>
 
 </td>
@@ -156,17 +156,112 @@ Accordingly, the project consists of two main parts:
 
 <br/><br/>
 
-<a name="how-does-it-work"></a>
+<a name="requirements-and-costs"></a>
+<table width="100%">
 
-## Was wird benötigt, und was kostet das?
+<tr>
+<th width="50%">
+<img height="10px" alt="deutsch" src="images/german_15px.png" /> DE &nbsp; Was wird benötigt, und was kostet das?
+</th>
 
-Um eine Kommunikation mit dem Regler aufzubauen, wird folgendes benötigt:
+<th width="50%">
+<img height="10px" alt="english" src="images/english_15px.png" /> EN &nbsp; What's required, and how much is it?
+</th>
+</tr>
+<tr>
 
-* Ein **USB-, LAN- oder WiFi-Adapter**  (ich selbst verwende den [USR-TCP232-T2](https://www.usriot.com/products/serial-ttl-to-ethernet-module.html), da ich von dieser Firma bereits einen gut funktionierenden RS485-Adapter an meiner Helios KWL im Einsatz habe). Weiterhin habe ich auch erfolgreich einen [Standard-USB-FTDI-Adapter](https://www.amazon.de/gp/product/B01N9RZK6I) ausprobiert, wie er auch für das Flashen von ESP-Modulen verwendet wird.<br/><br/>
-:fire: Update: Mittlerweile verwende ich den USR-K7, der den 232-T2 nach mehreren Jahren Betrieb abgelöst hat (siehe Ende der Bauanleitung). Dadurch wird keine virtuelle Software-Schnittstelle mehr benötigt.<br/><br/>
-* Ein **altes LAN- oder RJ45-Telefonkabel mit 8 Pins** für die Verbindung des Adapters mit der seitliche Buchse am Gerät (=serielles Kabel Marke 'Eigenbau'). Wer sauber und schick arbeiten möchte, besorgt sich noch eine passende [**Buchsenleiste**](https://www.reichelt.de/Buchsenleisten/2/index.html?ACTION=2&LA=2&GROUPID=7435) (weiblich/female) für den Anschluß des Kabels an den Adapter, sowie etwas **Schrumpfschlauch** für die Isolierung der einzelnen Pins nach dem Löten.<br/><br/>
-* <s>Eine **virtuelle Software-Schnittstelle**, über die der Computer (z.B. Raspi, NAS oder PC) mit dem Regler kommuniziert. Diese kann entweder mit Bordmitteln oder als kostenloser Download realisiert werden.</s><br/><br/>Bei den Anbindungen mit den neueren Adaptern (mit _:fire: Update_ im Menü rechts gekennzeichnet) ist keine virtuelle Schnittstelle mehr notwendig, da diese per ModbusTCP angesprochen werden. Sie wird somit nur noch bei 'klassischen' Anbindungen per serieller Direktverbindung, USB oder ModbusRTU-Adaptern benötigt. 
+<td width="50%" valign="top">
 
-Als Werkzeug wird ein **Lötkoben mit dem üblichen Lötzubehör** benötigt (zum Anlöten des Kabels an die Buchsenleiste oder direkt an den TTL-Adapter).
+Um eine Kommunikation mit dem Regler aufzubauen, wird Folgendes benötigt:
 
-Wenn man irgendwo also noch ein altes Netzwerk- oder Telefonkabel herumzuliegen hat, liegen die Kosten mit einem günstigen USB-Adapter unter 10 Euro; mit einem LAN-Adapter etwas höher bei ca. 20-30 Euro (je nach verwendetem Adapter).
+<ul>
+
+<li>
+Ein <strong>USB-, LAN- oder Wi-Fi-Adapter</strong> (ich selbst verwende den
+<a href="https://www.usriot.com/products/serial-ttl-to-ethernet-module.html">USR-TCP232-T2</a>,
+da ich von dieser Firma bereits einen gut funktionierenden RS485-Adapter an meiner Helios KWL im Einsatz habe).
+Weiterhin habe ich auch erfolgreich einen
+<a href="https://www.amazon.de/gp/product/B01N9RZK6I">Standard-USB-FTDI-Adapter</a>
+ausprobiert, wie er auch für das Flashen von ESP-Modulen verwendet wird.
+
+<blockquote>
+<strong>🔥 Update:</strong> Mittlerweile verwende ich den USR-K7, der den 232-T2 nach mehreren Jahren Betrieb abgelöst hat (siehe Ende der Bauanleitung). Dadurch wird keine virtuelle Software-Schnittstelle mehr benötigt.
+</blockquote>
+
+</li>
+</ul>
+
+
+<ul>
+<li>
+Ein <strong>altes LAN- oder RJ45-Telefonkabel mit 8 Pins</strong> für die Verbindung des Adapters mit der seitlichen Buchse am Gerät (= serielles Kabel Marke „Eigenbau“).
+Wer sauber und schick arbeiten möchte, besorgt sich noch eine passende
+<a href="https://www.reichelt.de/Buchsenleisten/2/index.html?ACTION=2&LA=2&GROUPID=7435"><strong>Buchsenleiste</strong></a>
+(weiblich/female) für den Anschluss des Kabels an den Adapter sowie etwas <strong>Schrumpfschlauch</strong> für die Isolierung der einzelnen Pins nach dem Löten.
+</li>
+
+<li>
+<s>Eine <strong>virtuelle Software-Schnittstelle</strong>, über die der Computer (z. B. Raspi, NAS oder PC) mit dem Regler kommuniziert. Diese kann entweder mit Bordmitteln oder als kostenloser Download realisiert werden.</s>
+<blockquote>
+<strong>🔥 Update:</strong>
+Bei den Anbindungen mit den neueren Adaptern (mit 🔥im Menü rechts gekennzeichnet) ist keine virtuelle Schnittstelle mehr notwendig, da diese per Modbus/TCP angesprochen werden. Sie wird somit nur noch bei „klassischen“ Anbindungen per serieller Direktverbindung, USB oder Modbus-RTU-Adaptern benötigt.
+<blockquote>
+</li>
+
+</ul>
+
+Als Werkzeug wird ein <strong>Lötkolben mit dem üblichen Lötzubehör</strong> benötigt (zum Anlöten des Kabels an die Buchsenleiste oder direkt an den TTL-Adapter).
+
+Wenn man irgendwo also noch ein altes Netzwerk- oder Telefonkabel herumliegen hat, liegen die Kosten mit einem günstigen USB-Adapter unter 10 Euro; mit einem LAN-Adapter etwas höher bei ca. 20–30 Euro (je nach verwendetem Adapter).
+
+</td>
+
+
+<td width="50%" valign="top">
+
+To establish communication with the controller, the following components are required:
+
+<ul>
+
+<li>
+A <strong>USB, LAN or Wi-Fi adapter</strong> (I personally use the
+<a href="https://www.usriot.com/products/serial-ttl-to-ethernet-module.html">USR-TCP232-T2</a>,
+as I already had good experience with an RS485 adapter from the same manufacturer on my Helios ventilation system).
+I have also successfully tested a
+<a href="https://www.amazon.de/gp/product/B01N9RZK6I">standard USB FTDI adapter</a>,
+of the type commonly used for flashing ESP modules.
+
+<blockquote>
+<strong>🔥 Update:</strong> Meanwhile I am using the USR-K7, which replaced the 232-T2 after several years of operation (see the end of the assembly instructions). With this adapter, a virtual software interface is no longer required.
+</blockquote>
+
+</li>
+</ul>
+
+<ul>
+<li>
+An <strong>old LAN cable or 8-pin RJ45 telephone cable</strong> to connect the adapter to the socket on the side of the controller (= a homemade serial cable).
+For a cleaner and more professional setup, you may also want to use a suitable
+<a href="https://www.reichelt.de/Buchsenleisten/2/index.html?ACTION=2&LA=2&GROUPID=7435"><strong>female pin header</strong></a>
+for connecting the cable to the adapter, as well as some <strong>heat-shrink tubing</strong> to insulate the individual pins after soldering.
+</li>
+
+<li>
+<s>A <strong>virtual serial interface</strong> through which the computer (e.g. Raspberry Pi, NAS or PC) communicates with the controller. This can either be provided using built-in operating-system functionality or free software.</s>
+
+<blockquote>
+<strong>🔥 Update:</strong> 
+For connections using the newer adapters (marked with a 🔥 in the menu on the right), a virtual interface is no longer required because these adapters are accessed directly via Modbus/TCP. It is therefore only still needed for “classic” setups using a direct serial connection, USB or Modbus RTU adapters.
+</blockquote>
+</li>
+
+</ul>
+
+A <strong>soldering iron and the usual soldering equipment</strong> are required as tools (to solder the cable to the female pin header or directly to the TTL adapter).
+
+So, if you already have an old network or telephone cable lying around, the total cost can be less than €10 when using an inexpensive USB adapter. With a LAN adapter, the cost is somewhat higher at around €20–30, depending on the adapter used.
+
+</td>
+
+</tr>
+</table>
