@@ -5,7 +5,7 @@
 * [Wie funktioniert das?](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki#wie-funktioniert-das)
 * [Was wird benötigt?](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki#was-wird-ben%C3%B6tigt-und-was-kostet-das)
 
-## [Schritt 1 - Kabel](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-1:-Datenkabel-anfertigen)
+### [Schritt 1 - Kabel](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-1:-Datenkabel-anfertigen)
 * [Geeignete Kabel](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-1:-Datenkabel-anfertigen#ein-geeignetes-kabel-suchen)
 * [Beschaltung](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-1:-Datenkabel-anfertigen#die-beschaltung)
 * [Spannungsversorgung](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-1:-Datenkabel-anfertigen#spannungsversorgung-des-ttl-apdaters)
@@ -15,48 +15,48 @@
 * [USB-Adapter](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-2:-Adapter-einrichten#usb-adapter)
 * [LAN/WiFi-Adapter](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-2:-Adapter-einrichten#lanwifi-adapter)
 
-## [Schritt 3 - Schnittstelle](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-3:-Virtuelle-Schnittstelle-einrichten)
+### [Schritt 3 - Schnittstelle](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-3:-Virtuelle-Schnittstelle-einrichten)
 * [Für USB-Adapter](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-3:-Virtuelle-Schnittstelle-einrichten#f%C3%BCr-usb-adapter)
 * [Für LAN/WiFi-Adapter](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-3:-Virtuelle-Schnittstelle-einrichten#f%C3%BCr-lan-wifi-adapter)
 
-## [Schritt 4 - Regler](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-4:-Regler-einstellen)
+### [Schritt 4 - Regler](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-4:-Regler-einstellen)
 * [Reglereinstellungen](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-4:-Regler-einstellen#reglereinstellungen)
 
-## [Schritt 5 - Erster Test](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-5:-Erster-Test-von-Kabel-und-Adapter)
+### [Schritt 5 - Erster Test](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-5:-Erster-Test-von-Kabel-und-Adapter)
 * [Windows / Trovis View](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-5:-Erster-Test-von-Kabel-und-Adapter#windows-mit-trovis-view-usb-version)
 * [Linux / Bordmittel](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-5:-Erster-Test-von-Kabel-und-Adapter#linux-mit-bordmitteln)
 
-## :fire: [Update: Weitere Anleitungen](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Nachtrag:-Weitere-von-mir-getestete-Adapter)
+### :fire: [Update: Weitere Anleitungen](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Nachtrag:-Weitere-von-mir-getestete-Adapter)
 * [USR-K7 (alternativer Adapter)](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Nachtrag:-Weitere-von-mir-getestete-Adapter#usr-k7)
 * [USR-TCP232-E2 (alternativer Adapter)](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Nachtrag:-Weitere-von-mir-getestete-Adapter#usr-tcp232-e2)
 
-# <img height="18px" alt="english" src="images/english_15px.png" /> [Home Assistant Integration](./home-assistant/HA-Home)
+## <img height="12px" alt="english" src="images/english_15px.png" /> [Home Assistant Integration](./home-assistant/HA-Home)
 
 * [List of recent changes 🎈](Change-log)
-* [For beta testers 🔥](./home-assistant/Beta-testing-guide)
-* [For developers 🧑‍💻](./home-assistant/Contributions-workflow)
+* [For beta testers 🔥](Beta-testing-guide)
+* [For developers 🧑‍💻](Contributions-workflow)
 
-## 🚀 Getting started
-- [Supported controllers](./home-assistant/Supported-controllers)
-- [Connecting your TROVIS](./home-assistant/Connecting-your-TROVIS)
-- [Installation and setup](./home-assistant/Installation-and-setup)
-- [Troubleshooting](./home-assistant/Troubleshooting)
+### 🚀 Getting started
+- [Supported controllers](Supported-controllers)
+- [Connecting your TROVIS](Connecting-your-TROVIS)
+- [Installation and setup](Installation-and-setup)
+- [Troubleshooting](Troubleshooting)
 
-## 🔌 Using the integration
-- [Your TROVIS in Home Assistant](./home-assistant/Your-TROVIS-in-Home-Assistant)
-- [Changing settings safely](./home-assistant/Changing-settings-safely)
-- [Understanding your TROVIS](./home-assistant/Understanding-your-TROVIS)
+### 🔌 Using the integration
+- [Your TROVIS in Home Assistant](Your-TROVIS-in-Home-Assistant)
+- [Changing settings safely](Changing-settings-safely)
+- [Understanding your TROVIS](Understanding-your-TROVIS)
 
-## 🧑‍💻 Technical reference
-- [Architecture and internals](./home-assistant/Architecture-and-internals)
-- [Connections and transports](./home-assistant/Connections-and-transports)
-- [Config flow and reconfiguration](./home-assistant/Config-flow-and-reconfiguration)
-- [Coordinator and runtime updates](./home-assistant/Coordinator-and-runtime-updates)
-- [Devices and entities](./home-assistant/Devices-and-entities)
-- [Writing and write access](./home-assistant/Writing-and-write-access)
-- [Development and testing](./home-assistant/Development-and-Testing)
+### 🧑‍💻 Technical reference
+- [Architecture and internals](Architecture-and-internals)
+- [Connections and transports](Connections-and-transports)
+- [Config flow and reconfiguration](Config-flow-and-reconfiguration)
+- [Coordinator and runtime updates](Coordinator-and-runtime-updates)
+- [Devices and entities](Devices-and-entities)
+- [Writing and write access](Writing-and-write-access)
+- [Development and testing](Development-and-Testing)
 
-## 🔢 Related projects
+### 🔢 Related projects
 
 - [`trovis-modbus`](https://github.com/Tom-Bom-badil/trovis-modbus)
 - [`modbus-connection`](https://github.com/home-assistant-libs/modbus-connection)
@@ -64,7 +64,7 @@
 - [`serialx`](https://github.com/puddly/serialx)
 
 
-# <img height="18px" alt="english" src="images/german_15px.png" /> SmartHomeNG Plugin
+## <img height="12px" alt="english" src="images/german_15px.png" /> SmartHomeNG Plugin
 
 * [smarthomeNG](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-6:-Smarthome-Anbindung#smarthomeng)
   * [Grundeinrichtung](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-6:-Smarthome-Anbindung#kopieren-des-plugins)
@@ -78,9 +78,9 @@
 
 <br/>
 
-# <img height="18px" alt="german2" src="images/german_15px.png" /> Anhang: Info-Sammlung
+## <img height="12px" alt="german2" src="images/german_15px.png" /> Anhang: Info-Sammlung
 
-## [Funktionierende Adapter](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Funktionierende-Adapter)
+### [Funktionierende Adapter](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Funktionierende-Adapter)
 
 * [LAN/WLAN<br/>USR-TCP232-T2, USR-TCP232-410S, USR-K7, USR-DR301 (Hutschiene), Elfin-EE10 (WLAN)](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Funktionierende-Adapter#lanwlan)
 * [USB<br/>AZDelivery FT232RL, Waveshare USB 2 RS232/485/TTL](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Funktionierende-Adapter#usb)
@@ -88,7 +88,7 @@
 * [SPS<br/>S7 1200, Wago 750-889](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Funktionierende-Adapter#sps-speicherprogrammierbare-steuerungen)
 * [KNX<br/>Masifi Modbus Gateway](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Funktionierende-Adapter#knx)
 
-## [Funktionierende Anbindungen](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weitere-Anbindungen)
+### [Funktionierende Anbindungen](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weitere-Anbindungen)
 
 * [Edomi](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weitere-Anbindungen#edomi)
 * [espHome/HomeAssitant](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weitere-Anbindungen#homeassistant)
@@ -104,11 +104,11 @@
 * [Tasmota/MQTT](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weitere-Anbindungen#tasmota--mqtt-esp)
 * [Wago CODESYS](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Weitere-Anbindungen#wago-codesys)
 
-## [Modellspezifische Informationen](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Modellspezifische-Informationen)
+### [Modellspezifische Informationen](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Modellspezifische-Informationen)
 
 * [5571](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Modellspezifische-Informationen#5571), [5573](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Modellspezifische-Informationen#5573), [5573-1](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Modellspezifische-Informationen#5573-1), [5575](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Modellspezifische-Informationen#5575), [5576](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Modellspezifische-Informationen#5576),<br/>[5578](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Modellspezifische-Informationen#5578), [5578-E](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Modellspezifische-Informationen#5578-e), [5579](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Modellspezifische-Informationen#5579)
 
-## [Begriffe und 'Basics'](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Begriffe-und-'Basics')
+### [Begriffe und 'Basics'](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Begriffe-und-'Basics')
 
 * [Begriffe](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Begriffe-und-'Basics'#begriffe)
   * [Schnittstelle I - Trovis](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Begriffe-und-'Basics'#schnittstelle-i-an-der-trovis---das-was-in-der-buchse-drin-ist)
@@ -131,4 +131,4 @@
     * [Zeitsteuerungsprogramme](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Zeitsteuerungsprogramme)
     * [Trovis Heizkurve](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Begriffe-und-'Basics'#trovis-heizkennlinie-heizkurve)
 
-## [Aktualisierungen/internes](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Aktualisierte-Informationen)
+### [Aktualisierungen/internes](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Aktualisierte-Informationen)
