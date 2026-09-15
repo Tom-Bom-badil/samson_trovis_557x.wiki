@@ -32,7 +32,7 @@
 
 # <img height="18px" alt="english" src="images/english_15px.png" /> [Home Assistant Integration](./home-assistant/HA-Home)
 
-* [List of recent changes 🎈](./home-assistant/Change-log)
+* [List of recent changes 🎈](Change-log)
 * [For beta testers 🔥](./home-assistant/Beta-testing-guide)
 * [For developers 🧑‍💻](./home-assistant/Contributions-workflow)
 
