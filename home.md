@@ -184,7 +184,7 @@ Weiterhin habe ich auch erfolgreich einen
 <a href="https://www.amazon.de/gp/product/B01N9RZK6I">USB-FTDI-Adapter</a>
 ausprobiert, wie er auch für das Flashen von ESP-Modulen verwendet wird.
 
-<br/>
+<br/><br/>
 
 <blockquote>
 <strong>🔥 Update:</strong> Mittlerweile verwende ich den USR-K7, der den 232-T2 nach mehreren Jahren Betrieb abgelöst hat (siehe Ende der Bauanleitung). Dadurch wird keine virtuelle Software-Schnittstelle mehr benötigt.
@@ -209,7 +209,7 @@ Wer sauber und schick arbeiten möchte, besorgt sich noch eine passende
 
 <blockquote>
 <strong>🔥 Update:</strong>
-Bei den Anbindungen mit den neuen Adaptern (mit 🔥 rechts gekennzeichnet) ist keine virtuelle Schnittstelle mehr notwendig, da sie per Modbus/TCP arbeiten. Sie wird somit nur noch bei „klassischen“ Anbindungen per serieller Direktverbindung oder USB benötigt.
+Bei den Anbindungen mit den neuen Adaptern (mit 🔥 rechts gekennzeichnet) ist keine virtuelle Schnittstelle mehr notwendig, da sie per Modbus/TCP arbeiten. Virtuelle Schnittstellen werden somit nur noch bei „klassischen“ Anbindungen per serieller Direktverbindung oder USB benötigt.
 <blockquote>
 </li>
 
