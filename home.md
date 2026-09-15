@@ -15,7 +15,7 @@
 <table width="100%">
 
 <tr width="100%">
-<th width="50%"><img height="10px" alt="deutsch" src="images/german_15px.png" /> DE &nbsp; Wozu dieses Projekt?</th>
+<th width="50%"><img height="10px" alt="deutsch" src="images/german_15px.png" /><a name="project-purpose"></a> DE &nbsp; Wozu dieses Projekt?</th>
 <th width="50%"><img height="10px" alt="english" src="images/english_15px.png" /> EN &nbsp; What is this project about?</th>
 </tr>
 
