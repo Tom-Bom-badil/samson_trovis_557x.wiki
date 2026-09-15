@@ -91,7 +91,7 @@ directly with this button:
 
 <br/>
 
-[![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=Tom-Bom-badil&repository=trovis-modbus-hass&category=integration)
+[![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=Tom-Bom-badil&repository=samson_trovis_557x&category=integration)
 
 1. Open the repository using the button above.
 2. Add it to HACS if requested.
@@ -106,7 +106,7 @@ If the button does not work, add the repository manually in HACS:
 
 1. Open **HACS**.
 2. Open **Custom repositories**.
-3. Enter: `https://github.com/Tom-Bom-badil/trovis-modbus-hass`
+3. Enter: `https://github.com/Tom-Bom-badil/samson_trovis_557x`
 4. Select **Integration** as the repository type.
 5. Add the repository.
 6. Download the latest release.
@@ -123,10 +123,9 @@ If the button does not work, add the repository manually in HACS:
 
 HACS is strongly recommended because it also takes care of future updates. If you prefer a manual installation:
 
-1. Download the
-   [latest release](https://github.com/Tom-Bom-badil/trovis-modbus-hass/releases/latest).
+1. Download the [latest release](https://github.com/Tom-Bom-badil/samson_trovis_557x/releases/latest).
 
-2. Copy the folder `custom_components/trovis557x` into your Home Assistant configuration so that the resulting path is `/config/custom_components/trovis557x`.
+2. Copy the folder `custom_components/samson_trovis_557x` into your Home Assistant configuration so that the resulting path is `/config/custom_components/samson_trovis_557x`..
 
 3. Restart Home Assistant.
 
@@ -147,7 +146,7 @@ After Home Assistant has restarted, add the integration using one of the two met
 
 Use this button to open the TROVIS integration directly in Home Assistant:
 
-<br/>[![Open your Home Assistant instance and start setting up a new integration.](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=trovis557x)
+<br/>[![Open your Home Assistant instance and start setting up a new integration.](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=samson_trovis_557x)
 
 </td>
 <td width="50%" valign="top">
