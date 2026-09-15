@@ -184,6 +184,8 @@ Weiterhin habe ich auch erfolgreich einen
 <a href="https://www.amazon.de/gp/product/B01N9RZK6I">USB-FTDI-Adapter</a>
 ausprobiert, wie er auch für das Flashen von ESP-Modulen verwendet wird.
 
+<br/>
+
 <blockquote>
 <strong>🔥 Update:</strong> Mittlerweile verwende ich den USR-K7, der den 232-T2 nach mehreren Jahren Betrieb abgelöst hat (siehe Ende der Bauanleitung). Dadurch wird keine virtuelle Software-Schnittstelle mehr benötigt.
 </blockquote>
@@ -194,7 +196,7 @@ ausprobiert, wie er auch für das Flashen von ESP-Modulen verwendet wird.
 
 <ul>
 <li>
-Ein <strong>altes LAN- oder RJ45-Telefonkabel mit 8 Pins</strong> für die Verbindung des Adapters mit der seitlichen Buchse am Gerät (= serielles Kabel Marke „Eigenbau“).
+Ein <strong>altes LAN- oder RJ45-Telefonkabel mit 8 Pins</strong> für die seitliche Buchse am Gerät (= serielles Kabel Marke „Eigenbau“).
 Wer sauber und schick arbeiten möchte, besorgt sich noch eine passende
 <a href="https://www.reichelt.de/Buchsenleisten/2/index.html?ACTION=2&LA=2&GROUPID=7435"><strong>Buchsenleiste</strong></a>
 (weiblich/female) für den Anschluss des Kabels an den Adapter sowie etwas <strong>Schrumpfschlauch</strong> für die Isolierung der einzelnen Pins nach dem Löten.
@@ -202,9 +204,12 @@ Wer sauber und schick arbeiten möchte, besorgt sich noch eine passende
 
 <li>
 <s>Eine <strong>virtuelle Software-Schnittstelle</strong>, über die der Computer (z. B. Raspi, NAS oder PC) mit dem Regler kommuniziert. Diese kann entweder mit Bordmitteln oder als kostenloser Download realisiert werden.</s>
+
+<br/>
+
 <blockquote>
 <strong>🔥 Update:</strong>
-Bei den Anbindungen mit den neueren Adaptern (mit 🔥im Menü rechts gekennzeichnet) ist keine virtuelle Schnittstelle mehr notwendig, da diese per Modbus/TCP angesprochen werden. Sie wird somit nur noch bei „klassischen“ Anbindungen per serieller Direktverbindung, USB oder Modbus-RTU-Adaptern benötigt.
+Bei den Anbindungen mit den neuen Adaptern (mit 🔥 rechts gekennzeichnet) ist keine virtuelle Schnittstelle mehr notwendig, da sie per Modbus/TCP arbeiten. Sie wird somit nur noch bei „klassischen“ Anbindungen per serieller Direktverbindung oder USB benötigt.
 <blockquote>
 </li>
 
@@ -231,6 +236,8 @@ I have also successfully tested a
 <a href="https://www.amazon.de/gp/product/B01N9RZK6I">standard USB FTDI adapter</a>,
 of the type commonly used for flashing ESP modules.
 
+<br/>
+
 <blockquote>
 <strong>🔥 Update:</strong> Meanwhile I am using the USR-K7, which replaced the 232-T2 after several years of operation (see the end of the assembly instructions). With this adapter, a virtual software interface is no longer required.
 </blockquote>
@@ -248,6 +255,8 @@ for connecting the cable to the adapter, as well as some <strong>heat-shrink tub
 
 <li>
 <s>A <strong>virtual serial interface</strong> through which the computer (e.g. Raspberry Pi, NAS or PC) communicates with the controller. This can either be provided using built-in operating-system functionality or free software.</s>
+
+<br/>
 
 <blockquote>
 <strong>🔥 Update:</strong> 
