@@ -54,7 +54,7 @@ Today I develop the software for my TROVIS 5576-0003, which has replaced the ori
 <strong>Note:</strong> If you want to connect a 5575 / Pewo PCR-06, please read <a href="https://github.com/Tom-Bom-badil/samson_trovis_557x/discussions/6#discussioncomment-5204224">this note</a>. Many thanks to @edomi-fan, who finally managed to uncover the secret of this model after several years of tinkering!
 </blockquote>
 
-This wiki is intended to also serve as a collection of infos about the various controller models and how to connect them, while also providing an introduction to Modbus for readers who are new to the subject (see the chapters in the appendix).
+This wiki is intended to also serve as a collection of information about the various controller models and how to connect them, while also providing an introduction to Modbus for readers who are new to the subject (see the chapters in the appendix).
 
 For many years (until around mid-2026), this wiki was maintained exclusively in German. However, when TROVIS was used as the first reference and example project for changes in Home Assistant Core (`modbus-connection`), several international contributors joined the project. As a result, the wiki is now maintained at least partly in both German and English.
 
