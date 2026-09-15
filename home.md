@@ -179,9 +179,9 @@ Um eine Kommunikation mit dem Regler aufzubauen, wird Folgendes benötigt:
 <li>
 Ein <strong>USB-, LAN- oder Wi-Fi-Adapter</strong> (ich selbst verwende den
 <a href="https://www.usriot.com/products/serial-ttl-to-ethernet-module.html">USR-TCP232-T2</a>,
-da ich von dieser Firma bereits einen gut funktionierenden RS485-Adapter an meiner Helios KWL im Einsatz habe).
+da ich von dieser Firma bereits einen RS485-Adapter an meiner Helios KWL im Einsatz habe).
 Weiterhin habe ich auch erfolgreich einen
-<a href="https://www.amazon.de/gp/product/B01N9RZK6I">Standard-USB-FTDI-Adapter</a>
+<a href="https://www.amazon.de/gp/product/B01N9RZK6I">USB-FTDI-Adapter</a>
 ausprobiert, wie er auch für das Flashen von ESP-Modulen verwendet wird.
 
 <blockquote>
