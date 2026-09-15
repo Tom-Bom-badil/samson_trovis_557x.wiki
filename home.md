@@ -224,6 +224,13 @@ Mittlerweile gibt es auch RJ45-Kabel mit Schraubterminals günstig zu kaufen; so
 
 Wenn man irgendwo also noch ein altes Netzwerk- oder Telefonkabel herumliegen hat, liegen die Kosten mit einem günstigen USB-Adapter unter 10 Euro; mit einem LAN-Adapter etwas höher bei ca. 20–40 Euro (je nach verwendetem Adapter).
 
+<p align="center">
+    <a href="images/various_adapters2.png" target="_blank">
+    <img width="90%" alt="Screenshot 2" src="images/various_adapters2.png" />
+    </a><br/>
+    <sup>ser2net Adapters</sup>
+</p>
+
 </td>
 
 
@@ -280,6 +287,13 @@ Meanwhile, inexpensive RJ45 cables with screw terminals have also become availab
 </ul>
 
 So, if you already have an old network or telephone cable lying around, the total cost can be less than €10 when using an inexpensive USB adapter. With a LAN adapter, the cost is somewhat higher at around €20–40, depending on the adapter used.
+
+<p align="center">
+    <a href="images/solder-free-connections.png" target="_blank">
+    <img width="90%" alt="Screenshot 2" src="images/solder-free-connections.png" />
+    </a><br/>
+    <sup>Also possible: Solder-free installation.</sup>
+</p>
 
 </td>
 
