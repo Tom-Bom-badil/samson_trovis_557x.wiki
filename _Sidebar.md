@@ -1,38 +1,42 @@
-# <img height="18px" alt="english" src="images/german_15px.png" /> Bauanleitungen
-
-## [Startseite](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki)
+## <img height="18px" alt="english" src="images/german_15px.png" /> Wiki - Home <img height="12px" alt="english" src="images/english_15px.png" />
 * [Wozu dieses Projekt?](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki#wozu-dieses-projekt-seite-noch-im-aufbau)
 * [Wie funktioniert das?](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki#wie-funktioniert-das)
 * [Was wird benötigt?](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki#was-wird-ben%C3%B6tigt-und-was-kostet-das)
 
-### [Schritt 1 - Kabel](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-1:-Datenkabel-anfertigen)
+<br/>
+
+## <img height="18px" alt="english" src="images/german_15px.png" /> Bauanleitungen
+
+### Schritt 1 - Kabel
 * [Geeignete Kabel](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-1:-Datenkabel-anfertigen#ein-geeignetes-kabel-suchen)
 * [Beschaltung](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-1:-Datenkabel-anfertigen#die-beschaltung)
 * [Spannungsversorgung](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-1:-Datenkabel-anfertigen#spannungsversorgung-des-ttl-apdaters)
 * [Anschluss](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-1:-Datenkabel-anfertigen#und-wo-geh%C3%B6rt-das-kabel-rein)
 
-## [Schritt 2 - Adapter](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-2:-Adapter-einrichten)
+### Schritt 2 - Adapter
 * [USB-Adapter](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-2:-Adapter-einrichten#usb-adapter)
 * [LAN/WiFi-Adapter](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-2:-Adapter-einrichten#lanwifi-adapter)
 
-### [Schritt 3 - Schnittstelle](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-3:-Virtuelle-Schnittstelle-einrichten)
+### Schritt 3 - Schnittstelle
 * [Für USB-Adapter](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-3:-Virtuelle-Schnittstelle-einrichten#f%C3%BCr-usb-adapter)
 * [Für LAN/WiFi-Adapter](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-3:-Virtuelle-Schnittstelle-einrichten#f%C3%BCr-lan-wifi-adapter)
 
-### [Schritt 4 - Regler](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-4:-Regler-einstellen)
+### Schritt 4 - Regler
 * [Reglereinstellungen](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-4:-Regler-einstellen#reglereinstellungen)
 
-### [Schritt 5 - Erster Test](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-5:-Erster-Test-von-Kabel-und-Adapter)
+### Schritt 5 - Erster Test
 * [Windows / Trovis View](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-5:-Erster-Test-von-Kabel-und-Adapter#windows-mit-trovis-view-usb-version)
 * [Linux / Bordmittel](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Schritt-5:-Erster-Test-von-Kabel-und-Adapter#linux-mit-bordmitteln)
 
-### :fire: [Update: Weitere Anleitungen](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Nachtrag:-Weitere-von-mir-getestete-Adapter)
+### :fire: Update: Weitere Adapter
 * [USR-K7 (alternativer Adapter)](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Nachtrag:-Weitere-von-mir-getestete-Adapter#usr-k7)
 * [USR-TCP232-E2 (alternativer Adapter)](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/Nachtrag:-Weitere-von-mir-getestete-Adapter#usr-tcp232-e2)
 
+<br/>
+
 ## <img height="12px" alt="english" src="images/english_15px.png" /> Home Assistant Integration
 
-* [HA Start Page :home: 🏠](HA-Home)
+* [HA Start Page 🏠](HA-Home)
 * [List of recent changes 🎈](Change-log)
 * [For beta testers 🔥](Beta-testing-guide)
 * [For developers 🧑‍💻](Contributions-workflow)
@@ -64,6 +68,7 @@
 - [`tmodbus`](https://github.com/wlcrs/tmodbus)
 - [`serialx`](https://github.com/puddly/serialx)
 
+<br/>
 
 ## <img height="12px" alt="english" src="images/german_15px.png" /> SmartHomeNG Plugin
 
