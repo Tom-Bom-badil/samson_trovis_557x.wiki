@@ -34,6 +34,8 @@ beachten. Danke an @edomi-fan, der nach mehreren Jahren das Geheimnis dieses Mod
 
 Dieses Wiki soll weiterhin der Zusammenfassung von allen möglichen Informationen zu den verschiedenen Modellen sowie ihrer Anbindung dienen und gleichzeitig den Einstieg in das Thema „Modbus“ erleichtern (siehe Kapitel im Anhang).
 
+Das Wiki wurde über viele Jahre (bis ca. Mitte 2026) ausschließlich auf Deutsch geführt. Da im Rahmen von Umstellungen im Home Assistant Core (`modbus-connection`) Trovis aber als erstes Referenz- und Beispielprojekt verwendet wurde, kamen einige internationale Teilnehmer hinzu. Entsprechend wird es jetzt zumindest teilweise zweisprachig geführt.
+
 <a href="images/shng-screensot-2017.png" target="_blank">
   <img width="100%" alt="Screenshot 1" src="images/shng-screensot-2017.png" />
 </a>
@@ -53,6 +55,8 @@ Today I develop the software for my TROVIS 5576-0003, which has replaced the ori
 </blockquote>
 
 This wiki is intended to also serve as a collection of infos about the various controller models and how to connect them, while also providing an introduction to Modbus for readers who are new to the subject (see the chapters in the appendix).
+
+For many years (until around mid-2026), this wiki was maintained exclusively in German. However, when TROVIS was used as the first reference and example project for changes in Home Assistant Core (`modbus-connection`), several international contributors joined the project. As a result, the wiki is now maintained at least partly in both German and English.
 
 <a href="images/ha-yaml-screenshot-2025-2.png" target="_blank">
   <img width="100%" alt="Screenshot 2" src="images/ha-yaml-screenshot-2025-2.png" />
