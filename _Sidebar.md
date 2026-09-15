@@ -45,6 +45,7 @@
 - [Supported controllers](Supported-controllers)
 - [Connecting your TROVIS](Connecting-your-TROVIS)
 - [Installation and setup](Installation-and-setup)
+- [Current limits and migration](Current-Limits-and-Migration.md)
 - [Troubleshooting](Troubleshooting)
 
 ### 🔌 Using the integration
@@ -63,10 +64,10 @@
 
 ### 🔢 Related projects
 
-- [trovis-modbus](https://github.com/Tom-Bom-badil/trovis-modbus)
-- [modbus-connection](https://github.com/home-assistant-libs/modbus-connection)
-- [tmodbus](https://github.com/wlcrs/tmodbus)
-- [serialx](https://github.com/puddly/serialx)
+- [trovis-modbus library](https://github.com/Tom-Bom-badil/trovis-modbus)
+- [modbus-connection library](https://github.com/home-assistant-libs/modbus-connection)
+- [tmodbus library](https://github.com/wlcrs/tmodbus)
+- [serialx library](https://github.com/puddly/serialx)
 
 <br/>
 
