@@ -21,7 +21,7 @@
 
 <tr>
 <td width="50%" valign="top">
-Diese Reise begann 2014 auf der Suche nach tiefergehenden Informationen über meinen Pewo PCR06 Heizungsregler. Mein Ziel war das Lesen und Visualisieren der eingestellten Parameter sowie der Betriebsdaten in meinem damaligen SmartHomeNG Home Automation System.
+Diese Reise begann 2014 auf der Suche nach tiefergehenden Informationen über meinen Pewo PCR06 Heizungsregler. Mein Ziel war das Lesen und Visualisieren der eingestellten Parameter sowie der Betriebsdaten in meinem damaligen Python-basierten SmartHomeNG Home Automation System.
 
 <br>Es stellte sich heraus, dass der PCR06 identisch zur Samson TROVIS 5575 ist - dass es sich um eine ganze Produktfamilie handelt, und dass die Regler als OEM auch noch unter anderen Namen auf dem Markt sind (Pewo, Yados, Sauter).
 
@@ -40,7 +40,7 @@ Dieses Wiki soll weiterhin der Zusammenfassung von allen möglichen Informatione
 </td>
 
 <td width="50%" valign="top">
-This journey began in 2014 when I was looking for more detailed information about my Pewo PCR06 heating controller. My goal was to read and visualize its configuration parameters and operating data in the SmartHomeNG home automation system I was using at the time.
+This journey began in 2014 when I was looking for more detailed information about my Pewo PCR06 heating controller. My goal was to read and visualize its configuration parameters and operating data in my Python-based SmartHomeNG home automation system I was using at the time.
 
 <br/>It turned out that the Pewo PCR06 is identical to the Samson TROVIS 5575, that it belongs to an entire family of heating controllers, and that these controllers are also sold as OEM products under other brand names (Pewo, Yados, Sauter).
 
@@ -52,7 +52,7 @@ Today I develop the software for my TROVIS 5576-0003, which has replaced the ori
 
 This wiki is intended to also serve as a collection of infos about the various controller models and how to connect them, while also providing an introduction to Modbus for readers who are new to the subject (see the chapters in the appendix).
 
-<img width="100%" alt="Screenshot 1" src="images/ha-yaml-screenshot-2025.png" />
+<img width="100%" alt="Screenshot 1" src="images/ha-yaml-screenshot-2025-2.png" />
 <p align="center"><sup>HomeAssistant (YAML), 2025</sup></p>
 
 </td>
