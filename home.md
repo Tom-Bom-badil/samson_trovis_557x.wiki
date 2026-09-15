@@ -185,7 +185,7 @@ Weiterhin habe ich auch erfolgreich einen
 ausprobiert, wie er auch für das Flashen von ESP-Modulen verwendet wird.<br/><br/>
 
 <blockquote>
-<strong>🔥 Update:</strong> Mittlerweile verwende ich den USR-K7, der den 232-T2 nach mehreren Jahren Betrieb abgelöst hat (siehe Ende der Bauanleitung). Dadurch wird keine virtuelle Software-Schnittstelle mehr benötigt.
+<strong>🔥 Update:</strong> Mittlerweile verwende ich den USR-K7, der den 232-T2 nach mehreren Jahren Betrieb abgelöst hat (siehe Ende der Bauanleitung). Dadurch wird keine virtuelle Software-Schnittstelle mehr benötigt.<br/>Auch ist die Anbindung von ESP's über die Jahre einfacher geworden; hierfür gibt es in den Diskussionen einige Beispiele.
 </blockquote>
 
 </li>
@@ -241,7 +241,7 @@ I have also successfully tested a
 <a href="https://www.amazon.de/gp/product/B01N9RZK6I">standard USB FTDI adapter</a>, of the type commonly used for flashing ESP modules.<br/><br/>
 
 <blockquote>
-<strong>🔥 Update:</strong> Meanwhile I am using the USR-K7, which replaced the 232-T2 after several years of operation (see the end of the assembly instructions). With this adapter, a virtual software interface is no longer required.
+<strong>🔥 Update:</strong> Meanwhile I am using the USR-K7, which replaced the 232-T2 after several years of operation (see the end of the assembly instructions). With this adapter, a virtual software interface is no longer required.<br/>In addition, connecting ESP devices has also become easier over the years; several examples can be found in the discussions.
 </blockquote>
 
 </li>
