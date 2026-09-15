@@ -201,9 +201,7 @@ Wer sauber und schick arbeiten möchte, besorgt sich noch eine passende
 </li>
 
 <li>
-<s>Eine <strong>virtuelle Software-Schnittstelle</strong>, über die der Computer (z. B. Raspi, NAS oder PC) mit dem Regler kommuniziert. Diese kann entweder mit Bordmitteln oder als kostenloser Download realisiert werden.</s>
-
-<br/>
+<s>Eine <strong>virtuelle Software-Schnittstelle</strong>, über die der Computer (z. B. Raspi, NAS oder PC) mit dem Regler kommuniziert. Diese kann entweder mit Bordmitteln oder als kostenloser Download realisiert werden.</s><br/><br/>
 
 <blockquote>
 <strong>🔥 Update:</strong>
@@ -231,10 +229,7 @@ A <strong>USB, LAN or Wi-Fi adapter</strong> (I personally use the
 <a href="https://www.usriot.com/products/serial-ttl-to-ethernet-module.html">USR-TCP232-T2</a>,
 as I already had good experience with an RS485 adapter from the same manufacturer on my Helios ventilation system).
 I have also successfully tested a
-<a href="https://www.amazon.de/gp/product/B01N9RZK6I">standard USB FTDI adapter</a>,
-of the type commonly used for flashing ESP modules.
-
-<br/>
+<a href="https://www.amazon.de/gp/product/B01N9RZK6I">standard USB FTDI adapter</a>, of the type commonly used for flashing ESP modules.<br/><br/>
 
 <blockquote>
 <strong>🔥 Update:</strong> Meanwhile I am using the USR-K7, which replaced the 232-T2 after several years of operation (see the end of the assembly instructions). With this adapter, a virtual software interface is no longer required.
@@ -252,9 +247,7 @@ for connecting the cable to the adapter, as well as some <strong>heat-shrink tub
 </li>
 
 <li>
-<s>A <strong>virtual serial interface</strong> through which the computer (e.g. Raspberry Pi, NAS or PC) communicates with the controller. This can either be provided using built-in operating-system functionality or free software.</s>
-
-<br/>
+<s>A <strong>virtual serial interface</strong> through which the computer (e.g. Raspberry Pi, NAS or PC) communicates with the controller. This can either be provided using built-in operating-system functionality or free software.</s><br/><br/>
 
 <blockquote>
 <strong>🔥 Update:</strong> 
