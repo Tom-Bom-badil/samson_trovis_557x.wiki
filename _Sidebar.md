@@ -32,7 +32,7 @@
 
 ## <img height="12px" alt="english" src="images/english_15px.png" /> Home Assistant Integration
 
-* [HA Start Page 🏠](HA-Home)
+* [HA Start Page :home: 🏠](HA-Home)
 * [List of recent changes 🎈](Change-log)
 * [For beta testers 🔥](Beta-testing-guide)
 * [For developers 🧑‍💻](Contributions-workflow)
