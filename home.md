@@ -70,6 +70,7 @@ For many years (until around mid-2026), this wiki was maintained exclusively in 
 </tr>
 </table>
 
+<br/><br/>
 
 <a name="how-does-it-work"></a>
 
@@ -152,6 +153,10 @@ Accordingly, the project consists of two main parts:
 
 </tr>
 </table>
+
+<br/><br/>
+
+<a name="how-does-it-work"></a>
 
 ## Was wird benötigt, und was kostet das?
 
