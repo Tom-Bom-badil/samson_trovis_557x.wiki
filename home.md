@@ -30,15 +30,11 @@ Heute wird die Software für meine mittlerweile getauschte TROVIS 5576-0003 entw
 <blockquote>
 <strong>Hinweis:</strong> Soll eine 5575 / ein Pewo PCR-06 angebunden werden, bitte
 <a href="https://github.com/Tom-Bom-badil/samson_trovis_557x/discussions/6#discussioncomment-5204224">diesen Hinweis</a>
-beachten – danke an @edomi-fan, der nach mehreren Jahren Tüftelei das Geheimnis dieses Modells endlich lüften konnte!
-</blockquote>
+beachten. Danke an @edomi-fan, der nach mehreren Jahren das Geheimnis dieses Modells endlich lüften konnte!</blockquote>
 
-<br>Dieses Wiki soll weiterhin der Zusammenfassung von allen möglichen Informationen zu den verschiedenen Reglermodellen sowie ihrer Anbindung dienen und gleichzeitig den Einstieg in das Thema „Modbus“ erleichtern (siehe Kapitel im Anhang).
-
-<img src="images/1px_transparent.png" width="460" height="1" alt="" />
+<br>Dieses Wiki soll weiterhin der Zusammenfassung von allen möglichen Informationen zu den verschiedenen Modellen sowie ihrer Anbindung dienen und gleichzeitig den Einstieg in das Thema „Modbus“ erleichtern (siehe Kapitel im Anhang).
 
 <img width="100%" alt="Screenshot 1" src="images/shng-screensot-2017.png" />
-
 <p align="center"><sup>SmartHomeNG / SmartVISU, 2017</sup></p>
 
 </td>
@@ -46,18 +42,17 @@ beachten – danke an @edomi-fan, der nach mehreren Jahren Tüftelei das Geheimn
 <td width="50%" valign="top">
 This journey began in 2014 when I was looking for more detailed information about my Pewo PCR06 heating controller. My goal was to read and visualize its configuration parameters and operating data in the SmartHomeNG home automation system I was using at the time.
 
-<br/>It turned out that the PCR06 is identical to the Samson TROVIS 5575, that it belongs to an entire family of controllers, and that these controllers are also sold as OEM products under other brand names (Pewo, Yados, Sauter).
+<br/>It turned out that the Pewo PCR06 is identical to the Samson TROVIS 5575, that it belongs to an entire family of heating controllers, and that these controllers are also sold as OEM products under other brand names (Pewo, Yados, Sauter).
 
-Today, the software is developed for my TROVIS 5576-0003, which has since replaced the original controller, and is tested on my development setup (5578 + 5579) using both Modbus/TCP and Modbus/RTU. It runs on all models equipped with a Modbus interface (5571, 5573(-1),5575, 5576, 5578(-E)).
+Today I develop the software for my TROVIS 5576-0003, which has replaced the original controller, and is tested on my dev setup (5578 + 5579) using both Modbus/TCP and Modbus/RTU. It runs on all models equipped with a Modbus interface (5571, 5573(-1),5575, 5576, 5578(-E)).
 
-> **Note:** If you want to connect a 5575 / Pewo PCR-06, please read [this note](https://github.com/Tom-Bom-badil/samson_trovis_557x/discussions/6#discussioncomment-5204224). Many thanks to @edomi-fan, who finally managed to uncover the secret of this model after several years of tinkering!
+<blockquote>
+<strong>Note:</strong> If you want to connect a 5575 / Pewo PCR-06, please read <a href="https://github.com/Tom-Bom-badil/samson_trovis_557x/discussions/6#discussioncomment-5204224">this note</a>. Many thanks to @edomi-fan, who finally managed to uncover the secret of this model after several years of tinkering!
+</blockquote>
 
-This wiki is intended to continue serving as a collection of information about the various controller models and how to connect them, while also providing an introduction to Modbus for readers who are new to the subject (see the chapters in the appendix).
-
-<img src="images/1px_transparent.png" width="460" height="1" alt="" />
+<br>This wiki is intended to also serve as a collection of infos about the various controller models and how to connect them, while also providing an introduction to Modbus for readers who are new to the subject (see the chapters in the appendix).
 
 <img width="100%" alt="Screenshot 1" src="images/ha-yaml-screenshot-2025.png" />
-
 <p align="center"><sup>HomeAssistant (YAML), 2025</sup></p>
 
 </td>
