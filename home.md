@@ -3,7 +3,7 @@
 # Samson Trovis 557x Heating Controllers<br><small>(and compatible models from Yados, Sauter, Pewo ...)</small>
 
 > [!NOTE]
-> <img height="12px" alt="english" src="images/english_15px.png" />**Note as of 09/2026:**<br/>_After being online and growing for several years,<br>
+> <img height="12px" alt="english" src="images/english_15px.png" /> **Note as of 09/2026:**<br/>_After being online and growing for several years,<br>
 > this Repo and it's Wiki are currently undergoing a major revision.<br>
 > You can expect broken links and moved files until the revision is finished._<br><br>
 > <img height="18px" alt="english" src="images/german_15px.png" /> **Hinweis, Stand 09/2026:**<br/>_Nachdem dieses Wiki viele Jahre online war und gewachsen ist,<br>
@@ -12,10 +12,12 @@
 
 <br>
 
+<a name="project-purpose"></a>
+
 <table width="100%">
 
 <tr width="100%">
-<th width="50%"><img height="10px" alt="deutsch" src="images/german_15px.png" /><a name="project-purpose"></a> DE &nbsp; Wozu dieses Projekt?</th>
+<th width="50%"><img height="10px" alt="deutsch" src="images/german_15px.png" /> DE &nbsp; Wozu dieses Projekt?</th>
 <th width="50%"><img height="10px" alt="english" src="images/english_15px.png" /> EN &nbsp; What is this project about?</th>
 </tr>
 
@@ -69,20 +71,87 @@ For many years (until around mid-2026), this wiki was maintained exclusively in 
 </table>
 
 
-## Wie funktioniert das?
+<a name="how-does-it-work"></a>
+
+<table width="100%">
+
+<tr>
+<th width="50%">
+<img height="10px" alt="deutsch" src="images/german_15px.png" /> DE &nbsp; Wie funktioniert das?
+</th>
+
+<th width="50%">
+<img height="10px" alt="english" src="images/english_15px.png" /> EN &nbsp; How does it work?
+</th>
+</tr>
+
+<tr>
+
+<td width="50%" valign="top">
 
 Grundsätzlich verfügen die Regler -je nach Modell- über verschiedene Schnittstellen:
 
-* einen Gerätebus (vermutlich RS485 mit HART®-Protokoll) zur Kommunikation mit einem Leitsystem,
-* einen Zählerbus (M-Bus) für einen oder mehrere Wärmemengenzähler,
-* einen Systembus (RS232 mit Protokoll Modbus RTU), z.B. zur Kommunikation mit TrovisView.
+<ul>
+<li>einen <strong>Gerätebus</strong> (vermutlich RS485 mit HART®-Protokoll) zur Kommunikation mit einem Leitsystem,</li>
 
-In diesem Projekt wird der Systembus verwendet, um über Modbus sogenannte "Register" (16-bit Speicherplätze, engl. Parameters --> PA1..n) und "Schalter" (Einzelbits, engl. Coils --> CO1..n) mit den vorhandenen Einstellungen und Betriebswerten in regelmäßigen Intervallen auszulesen.
+<li>einen <strong>Zählerbus (M-Bus)</strong> für einen oder mehrere Wärmemengenzähler,</li>
 
-Das Projekt besteht demzufolge aus 2 Teilen:
+<li>einen <strong>Systembus</strong> (RS232 mit dem Protokoll Modbus RTU; teilweise auch per SPI an der Frontbuchse verfügbar), z. B. zur Kommunikation mit TROVIS-VIEW.</li>
+</ul>
 
-* Einem speziell gefertigten seriellen Kabel und dem richtigen Setup der Verbindung PC <--> Regler.
-* Einer Erweiterung für die von mir verwendete Heimautomation ([smarthomeNG](https://github.com/smarthomeNG/smarthome/wiki)) zum Lesen, Aufbereiten, Speichern und Anzeigen der Rohdaten. Diese soll gleichzeitig als Vorlage für weitere Anbindungen dienen (eine Liste der bestehenden Anbindungen findet man weiter unten im Inhaltsverzeichnis auf der rechten Seite).
+In diesem Projekt wird der Systembus verwendet, um über Modbus sogenannte <strong>Register</strong> (16-Bit-Speicherplätze, engl. Parameters → PA1..n) und <strong>Schalter</strong> (Einzelbits, engl. Coils → CO1..n) mit den vorhandenen Einstellungen und Betriebswerten in regelmäßigen Intervallen auszulesen.
+
+
+Das Projekt besteht demzufolge aus zwei Teilen:
+
+<ul>
+<li>Der <strong>hardwareseitigen Anbindung</strong> mit einem speziell gefertigten seriellen Kabel und dem richtigen Setup der Verbindung PC ↔ Regler (USB, LAN, WLAN – je nach verwendetem Adapter).</li>
+
+<li>Der <strong>softwareseitigen Anbindung</strong> an verschiedene Heimautomationssysteme. Hierfür wurde auch eine neutrale Bibliothek geschaffen, welche die Bedienung der TROVIS in Standard-Python-Funktionen übersetzt und von den einzelnen Systemen verwendet werden kann, ohne das berühmte Rad jedes Mal neu erfinden zu müssen.</li>
+</ul>
+
+<p align="center">
+    <a href="images/cable_tinkering.png" target="_blank">
+    <img width="90%" alt="Screenshot 2" src="images/cable_tinkering.png" />
+    </a>
+    <sup>Making a new connection cable</sup>
+</p>
+
+</td>
+
+<td width="50%" valign="top">
+
+Depending on the model, the controllers provide several different interfaces:
+
+<ul>
+<li>a <strong>device bus</strong> (likely RS485 using the HART® protocol) for communication with a higher-level control system,</li>
+
+<li>a <strong>meter bus (M-Bus)</strong> for one or more heat meters,</li>
+
+<li>a <strong>system bus</strong> (RS232 using the Modbus RTU protocol; on some models also available via SPI at the front connector), for example for communication with TROVIS-VIEW.</li>
+</ul>
+
+In this project, the system bus is used to periodically read the controller's current settings and operating values via Modbus. These are stored in so-called <strong>registers</strong> (16-bit memory locations, referred to as Parameters → PA1..n) and <strong>coils</strong> (individual bits → CO1..n).
+
+Accordingly, the project consists of two main parts:
+
+<ul>
+<li>The <strong>hardware connection</strong>, using a specially made serial cable and the appropriate setup for the connection between the PC and the controller (USB, LAN or Wi-Fi, depending on the adapter being used).</li>
+
+<li>The <strong>software integration</strong> with various home automation systems. For this purpose, a system-independent library was also created that translates interaction with the TROVIS controller into standard Python functions. This library can then be used by the individual systems without having to reinvent the wheel each time.</li>
+</ul>
+
+<p align="center">
+    <a href="images/ready_to_go.png" target="_blank">
+    <img width="90%" alt="Screenshot 2" src="images/ready_to_go.png" />
+    </a>
+    <sup>Making a new connection cable</sup>
+</p>
+
+</td>
+
+</tr>
+</table>
 
 ## Was wird benötigt, und was kostet das?
 
