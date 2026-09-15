@@ -50,7 +50,7 @@ Today I develop the software for my TROVIS 5576-0003, which has replaced the ori
 <strong>Note:</strong> If you want to connect a 5575 / Pewo PCR-06, please read <a href="https://github.com/Tom-Bom-badil/samson_trovis_557x/discussions/6#discussioncomment-5204224">this note</a>. Many thanks to @edomi-fan, who finally managed to uncover the secret of this model after several years of tinkering!
 </blockquote>
 
-<br>This wiki is intended to also serve as a collection of infos about the various controller models and how to connect them, while also providing an introduction to Modbus for readers who are new to the subject (see the chapters in the appendix).
+This wiki is intended to also serve as a collection of infos about the various controller models and how to connect them, while also providing an introduction to Modbus for readers who are new to the subject (see the chapters in the appendix).
 
 <img width="100%" alt="Screenshot 1" src="images/ha-yaml-screenshot-2025.png" />
 <p align="center"><sup>HomeAssistant (YAML), 2025</sup></p>
