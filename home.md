@@ -34,7 +34,9 @@ beachten. Danke an @edomi-fan, der nach mehreren Jahren das Geheimnis dieses Mod
 
 Dieses Wiki soll weiterhin der Zusammenfassung von allen möglichen Informationen zu den verschiedenen Modellen sowie ihrer Anbindung dienen und gleichzeitig den Einstieg in das Thema „Modbus“ erleichtern (siehe Kapitel im Anhang).
 
-<img width="100%" alt="Screenshot 1" src="images/shng-screensot-2017.png" />
+<a href="images/shng-screensot-2017.png" target="_blank">
+  <img width="100%" alt="Screenshot 1" src="images/shng-screensot-2017.png" />
+</a>
 <p align="center"><sup>SmartHomeNG / SmartVISU, 2017</sup></p>
 
 </td>
@@ -52,8 +54,10 @@ Today I develop the software for my TROVIS 5576-0003, which has replaced the ori
 
 This wiki is intended to also serve as a collection of infos about the various controller models and how to connect them, while also providing an introduction to Modbus for readers who are new to the subject (see the chapters in the appendix).
 
-<img width="100%" alt="Screenshot 1" src="images/ha-yaml-screenshot-2025-2.png" />
-<p align="center"><sup>HomeAssistant (YAML), 2025</sup></p>
+<a href="images/ha-yaml-screenshot-2025-2.png" target="_blank">
+  <img width="100%" alt="Screenshot 2" src="images/ha-yaml-screenshot-2025-2.png" />
+</a>
+<p align="center"><sup>HomeAssistant (YAML-config), 2025</sup></p>
 
 </td>
 
