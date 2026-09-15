@@ -8,19 +8,45 @@
 > You can expect broken links and moved files until the revision is finished._**<br><br>
 > <img height="18px" alt="english" src="images/german_15px.png" /> **_Hinweis, Stand 09/2026:<br/>Nachdem dieses Wiki viele Jahre online war und gewachsen ist,<br>
 > unterliegt es nun einer gründlichen Überarbeitung.<br>
-> Kaputte Links und verschobene Datei sind bis zum Ende der Überarbeitung erwartbar._**
+> Mit kaputten Links / verschobenen Dateien ist bis zum Ende der Überarbeitung zu rechnen._**
 
-## Wozu dieses Projekt?
+<table>
+<tr>
+<th width="50%"><img height="18px" alt="english" src="images/german_15px.png" /> 🇩🇪 &nbsp; Wozu dieses Projekt?</th>
+<th width="50%"><img height="12px" alt="english" src="images/english_15px.png" /> 🇬🇧 &nbsp; What is this project about?</th>
+</tr>
+<tr>
+<td valign="top">
+Diese Reise begann 2014 auf der Suche nach tiefergehenden Informationen über meinen Pewo PCR06 Heizungsregler. Mein Ziel war das Lesen und Visualisieren der eingestellten Parameter sowie der Betriebsdaten in meinem damaligen SmartHomeNG Home Automation System.
 
-Ziel ist das Lesen und Visualisieren der Parameter und Betriebsdaten von Samson Trovis 557x Heizungsreglern über Netzwerk und USB. Die Geräte werden auch als OEM unter eigenem Namen von anderen Herstellern (Pewo, Yados, Sauter) verbaut und vertrieben.
+<br>Es stellte sich heraus, dass der PCR06 identisch zur Samson TROVIS 5575 ist – dass es sich um eine ganze Produktfamilie handelt und dass die Regler als OEM auch noch unter anderen Namen auf dem Markt sind (Pewo, Yados, Sauter).
 
-Die Software wird für eine Trovis 5576-0003 entwickelt und auf meiner 'Bastelstrecke' (5578 + 5579) getestet, ist jedoch auch auf anderen Modellen mit Modbus-Schnittstelle lauffähig (z.B. 5571, 5573, 5573-1, 5578-E).
+Heute wird die Software für meine mittlerweile getauschte TROVIS 5576-0003 entwickelt und auf meiner „Bastelstrecke“ (5578 + 5579) sowohl mit Modbus/TCP als auch Modbus/RTU getestet. Sie ist auf allen Modellen mit Modbus-Schnittstelle lauffähig (z. B. 5571, 5573, 5573-1, 5575, 5576, 5578, 5578-E).
 
-> Hinweis: Soll eine 5575 / Pewo PCR-06 angebunden werden, bitte [diesen Hinweis](https://github.com/Tom-Bom-badil/samson_trovis_557x/discussions/6#discussioncomment-5204224) beachten - danke an @edomi-fan, der nach mehreren Jahren Tüftelei das Geheimnis dieses Modells endlich lüften konnte!
+<blockquote><strong>Hinweis:</strong> Soll eine 5575 / ein Pewo PCR-06 angebunden werden, bitte [diesen Hinweis](https://github.com/Tom-Bom-badil/samson_trovis_557x/discussions/6#discussioncomment-5204224) beachten – danke an @edomi-fan, der nach mehreren Jahren Tüftelei das Geheimnis dieses Modells endlich lüften konnte!</blockquote>
 
-Dieses Wiki soll weiterhin der Zusammenfassung von Informationen zu den verschiedenen Reglermodellen sowie ihrer Anbindungsmöglichkeiten dienen und den Einstieg in das Thema 'Modbus' erleichern (siehe Kapitel im Anhang).
+<br>Dieses Wiki soll weiterhin der Zusammenfassung von allen möglichen Informationen zu den verschiedenen Reglermodellen sowie ihrer Anbindung dienen und gleichzeitig den Einstieg in das Thema „Modbus“ erleichtern (siehe Kapitel im Anhang).
 
-![Beispiel](https://user-images.githubusercontent.com/20954551/196255234-71de8463-4bf9-4b84-9c23-816d685632e4.png)
+
+</td>
+
+<td valign="top">
+
+This journey began in 2014 when I was looking for more detailed information about my Pewo PCR06 heating controller. My goal was to read and visualize its configuration parameters and operating data in the SmartHomeNG home automation system I was using at the time.
+
+It turned out that the PCR06 is identical to the Samson TROVIS 5575, that it belongs to an entire family of controllers, and that these controllers are also sold as OEM products under other brand names (Pewo, Yados, Sauter).
+
+Today, the software is developed for my TROVIS 5576-0003, which has since replaced the original controller, and is tested on my development setup consisting of a 5578 and 5579. It can also be used with other models equipped with a Modbus interface (e.g. 5571, 5573, 5573-1, 5578-E).
+
+> **Note:** If you want to connect a 5575 / Pewo PCR-06, please read [this note](https://github.com/Tom-Bom-badil/samson_trovis_557x/discussions/6#discussioncomment-5204224). Many thanks to @edomi-fan, who finally managed to uncover the secret of this model after several years of tinkering!
+
+This wiki is intended to continue serving as a collection of information about the various controller models and how to connect them, while also providing an introduction to Modbus for readers who are new to the subject (see the chapters in the appendix).
+
+</td>
+</tr>
+</table>
+
+![Beispiel / Example](https://user-images.githubusercontent.com/20954551/196255234-71de8463-4bf9-4b84-9c23-816d685632e4.png)
 
 ## Wie funktioniert das?
 
