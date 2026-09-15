@@ -59,7 +59,7 @@ This wiki is intended to also serve as a collection of infos about the various c
 For many years (until around mid-2026), this wiki was maintained exclusively in German. However, when TROVIS was used as the first reference and example project for changes in Home Assistant Core (`modbus-connection`), several international contributors joined the project. As a result, the wiki is now maintained at least partly in both German and English.
 
 <a href="images/ha-yaml-screenshot-2025-2.png" target="_blank">
-  <img width="100%" alt="Screenshot 2" src="images/ha-yaml-screenshot-2025-2.png" />
+  <img width="100%" alt="Screenshot 2" src="images/ha-yaml-screenshot-2025-3.png" />
 </a>
 <p align="center"><sup>HomeAssistant (YAML-config), 2025</sup></p>
 
