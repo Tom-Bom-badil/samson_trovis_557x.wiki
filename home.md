@@ -25,7 +25,7 @@ Diese Reise begann 2014 auf der Suche nach tiefergehenden Informationen über me
 
 <br>Es stellte sich heraus, dass der PCR06 identisch zur Samson TROVIS 5575 ist – dass es sich um eine ganze Produktfamilie handelt und dass die Regler als OEM auch noch unter anderen Namen auf dem Markt sind (Pewo, Yados, Sauter).
 
-Heute wird die Software für meine mittlerweile getauschte TROVIS 5576-0003 entwickelt und auf meiner „Bastelstrecke“ (5578 + 5579) sowohl mit Modbus/TCP als auch Modbus/RTU getestet. Sie ist auf allen Modellen mit Modbus-Schnittstelle lauffähig (5571, 5573(-1),5575, 5576, 5578(-E)).
+Heute wird die Software für meine mittlerweile getauschte 5576-0003 entwickelt und auf meiner „Bastelstrecke“ (5578 + 5579) sowohl mit Modbus/TCP als auch Modbus/RTU getestet. Sie ist auf allen Modellen mit Modbus-Schnittstelle lauffähig (5571, 5573(-1),5575, 5576, 5578(-E)).
 
 <blockquote>
 <strong>Hinweis:</strong> Soll eine 5575 / ein Pewo PCR-06 angebunden werden, bitte
