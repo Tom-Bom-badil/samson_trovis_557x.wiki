@@ -1,11 +1,16 @@
 <img width="100%" alt="SAMSON TROVIS controllers" src="images/cover_pic.png" /><br/><br/>
 
-> [!NOTE]
-> **_Note as of 09/2026:<br/>After being online for several years,
-> this Repo and it's Wiki are currently undergoing a major revision.
-> Please expect broken links and moved files._**
+# Samson Trovis 557x Heating Controllers<br><small>(and compatible models from Yados, Sauter, Pewo ...)</small>
 
-# Wozu dieses Projekt?
+> [!NOTE]
+> <img height="12px" alt="english" src="images/english_15px.png" />**_Note as of 09/2026:<br/>After being online and growing for several years,<br>
+> this Repo and it's Wiki are currently undergoing a major revision.<br>
+> You can expect broken links and moved files until the revision is finished._**<br><br>
+> <img height="18px" alt="english" src="images/german_15px.png" /> **_Hinweis, Stand 09/2026:<br/>Nachdem dieses Wiki viele Jahre online war und gewachsen ist,<br>
+> unterliegt es nun einer gründlichen Überarbeitung.<br>
+> Kaputte Links und verschobene Datei sind bis zum Ende der Überarbeitung erwartbar._**
+
+## Wozu dieses Projekt?
 
 Ziel ist das Lesen und Visualisieren der Parameter und Betriebsdaten von Samson Trovis 557x Heizungsreglern über Netzwerk und USB. Die Geräte werden auch als OEM unter eigenem Namen von anderen Herstellern (Pewo, Yados, Sauter) verbaut und vertrieben.
 
@@ -17,7 +22,7 @@ Dieses Wiki soll weiterhin der Zusammenfassung von Informationen zu den verschie
 
 ![Beispiel](https://user-images.githubusercontent.com/20954551/196255234-71de8463-4bf9-4b84-9c23-816d685632e4.png)
 
-# Wie funktioniert das?
+## Wie funktioniert das?
 
 Grundsätzlich verfügen die Regler -je nach Modell- über verschiedene Schnittstellen:
 
@@ -32,7 +37,7 @@ Das Projekt besteht demzufolge aus 2 Teilen:
 * Einem speziell gefertigten seriellen Kabel und dem richtigen Setup der Verbindung PC <--> Regler.
 * Einer Erweiterung für die von mir verwendete Heimautomation ([smarthomeNG](https://github.com/smarthomeNG/smarthome/wiki)) zum Lesen, Aufbereiten, Speichern und Anzeigen der Rohdaten. Diese soll gleichzeitig als Vorlage für weitere Anbindungen dienen (eine Liste der bestehenden Anbindungen findet man weiter unten im Inhaltsverzeichnis auf der rechten Seite).
 
-# Was wird benötigt, und was kostet das?
+## Was wird benötigt, und was kostet das?
 
 Um eine Kommunikation mit dem Regler aufzubauen, wird folgendes benötigt:
 
