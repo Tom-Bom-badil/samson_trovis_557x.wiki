@@ -211,9 +211,18 @@ Bei den Anbindungen mit den neuen Adaptern (mit 🔥 rechts gekennzeichnet) ist 
 
 </ul>
 
-Als Werkzeug wird ein <strong>Lötkolben mit dem üblichen Lötzubehör</strong> benötigt (zum Anlöten des Kabels an die Buchsenleiste oder direkt an den TTL-Adapter).
+<ul>
+<li>
+Als Werkzeug wird ein <strong>Lötkolben mit dem üblichen Lötzubehör</strong> benötigt (zum Anlöten des Kabels an die Buchsenleiste oder direkt an den TTL-Adapter).<br/><br/>
 
-Wenn man irgendwo also noch ein altes Netzwerk- oder Telefonkabel herumliegen hat, liegen die Kosten mit einem günstigen USB-Adapter unter 10 Euro; mit einem LAN-Adapter etwas höher bei ca. 20–30 Euro (je nach verwendetem Adapter).
+<blockquote>
+<strong>🔥 Update:</strong>
+Mittlerweile gibt es auch RJ45-Kabel mit Schraubterminals günstig zu kaufen; somit sind nun auch lötfreie Verbinden möglich.
+<blockquote>
+</li>
+</ul>
+
+Wenn man irgendwo also noch ein altes Netzwerk- oder Telefonkabel herumliegen hat, liegen die Kosten mit einem günstigen USB-Adapter unter 10 Euro; mit einem LAN-Adapter etwas höher bei ca. 20–40 Euro (je nach verwendetem Adapter).
 
 </td>
 
@@ -254,12 +263,23 @@ for connecting the cable to the adapter, as well as some <strong>heat-shrink tub
 For connections using the newer adapters (marked with a 🔥 in the menu on the right), a virtual interface is no longer required because these adapters are accessed directly via Modbus/TCP. It is therefore only still needed for “classic” setups using a direct serial connection, USB or Modbus RTU adapters.
 </blockquote>
 </li>
-
 </ul>
 
-A <strong>soldering iron and the usual soldering equipment</strong> are required as tools (to solder the cable to the female pin header or directly to the TTL adapter).
+<ul>
+<li>
+A <strong>soldering iron and the usual soldering equipment</strong> are required as tools (to solder the cable to the female pin header or directly to the TTL adapter).<br/><br/>
 
-So, if you already have an old network or telephone cable lying around, the total cost can be less than €10 when using an inexpensive USB adapter. With a LAN adapter, the cost is somewhat higher at around €20–30, depending on the adapter used.
+<blockquote>
+<strong>🔥 Update:</strong>
+Meanwhile, inexpensive RJ45 cables with screw terminals have also become available, enabling solderless connections.
+<blockquote>
+</li>
+</ul>
+
+</li>
+</ul>
+
+So, if you already have an old network or telephone cable lying around, the total cost can be less than €10 when using an inexpensive USB adapter. With a LAN adapter, the cost is somewhat higher at around €20–40, depending on the adapter used.
 
 </td>
 
