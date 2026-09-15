@@ -63,10 +63,10 @@
 
 ### 🔢 Related projects
 
-- [`trovis-modbus`](https://github.com/Tom-Bom-badil/trovis-modbus)
-- [`modbus-connection`](https://github.com/home-assistant-libs/modbus-connection)
-- [`tmodbus`](https://github.com/wlcrs/tmodbus)
-- [`serialx`](https://github.com/puddly/serialx)
+- [trovis-modbus](https://github.com/Tom-Bom-badil/trovis-modbus)
+- [modbus-connection](https://github.com/home-assistant-libs/modbus-connection)
+- [tmodbus](https://github.com/wlcrs/tmodbus)
+- [serialx](https://github.com/puddly/serialx)
 
 <br/>
 
