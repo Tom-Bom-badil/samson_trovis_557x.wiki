@@ -184,7 +184,7 @@ Weiterhin habe ich auch erfolgreich einen
 <a href="https://www.amazon.de/gp/product/B01N9RZK6I">USB-FTDI-Adapter</a>
 ausprobiert, wie er auch für das Flashen von ESP-Modulen verwendet wird.<br/>
 
-<br/><blockquote>
+<blockquote>
 <strong>🔥 Update:</strong> Mittlerweile verwende ich den USR-K7, der den 232-T2 nach mehreren Jahren Betrieb abgelöst hat (siehe Ende der Bauanleitung). Dadurch wird keine virtuelle Software-Schnittstelle mehr benötigt.
 </blockquote>
 
