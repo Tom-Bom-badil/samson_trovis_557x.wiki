@@ -1,6 +1,6 @@
-## <img height="18px" alt="german" src="images/german_15px.png" /> Wiki - Home <img height="18px" alt="english" src="images/english_15px.png" />
-* [Wozu dieses Projekt?<br/>What is this project about?](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/home#project-purpose)
-* [Wie funktioniert das?<br/>How does it work?](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/home#how-does-it-work)
+## <img height="18px" alt="german" src="images/german_15px.png" /> Wiki - Start <img height="18px" alt="english" src="images/english_15px.png" />
+* [Wozu dieses Projekt?<br/>What is this project about?](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/home#project-purpose)<br/><br/>
+* [Wie funktioniert das?<br/>How does it work?](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/home#how-does-it-work)<br/><br/>
 * [Was wird benötigt? Kosten?<br/>What's required? Costs?](https://github.com/Tom-Bom-badil/samson_trovis_557x/wiki/home#requirements-and-costs)
 
 <br/>
