@@ -8,32 +8,31 @@ if you want to help developing the integration further.
 
 ```mermaid
 
-    %%{init: {"themeCSS": ".nodeLabel, .nodeLabel p, .edgeLabel, .edgeLabel p { font-size: 12px !important; line-height: 1.2 !important; background-color: transparent !important; } .labelBkg { background-color: transparent !important; } .edgeLabel rect { fill: transparent !important; opacity: 0 !important; } "}}%%
+    %%{init: {"themeCSS": ".nodeLabel, .nodeLabel p, .edgeLabel, .edgeLabel p { font-size: 10px !important; line-height: 1.2 !important; background-color: transparent !important; } .labelBkg { background-color: transparent !important; } .edgeLabel rect { fill: transparent !important; opacity: 0 !important; } "}}%%
 
     flowchart TB
 
-    main[":main branch
+    main["<b>:main branch</b>
     Holds current release
     Locked - *NO* PR's!"]
 
-    develop[":develop branch
+    develop["<b>:develop branch</b>
     central mergepoint,
     development + beta code
     Fork from here!"]
 
     main ~~~ develop
-    develop -.->|New release only:<br/>FF merge.| main
-
+    develop -.->|New release only:<br/>Fast Forward merging.| main
 
     develop_tom[":develop_tom
     working branch
 
     my changes go here"]
 
-    develop_you[":develop_you
+    develop_you["<b>:develop_you</b>
     your working branch
-    (created from :develop)
-    → your changes go here ←"]
+    (made from :develop)
+    → your changes here ←"]
 
     develop_someone[":develop_someone
     working branch
@@ -45,12 +44,10 @@ if you want to help developing the integration further.
 
     their changes go here"]
 
-    develop <-.->|My FF merges| develop_tom
+    develop <-.->|My changes| develop_tom
     develop <-.->|Your PR's| develop_you
     develop <-.->|Their PR's| develop_someone
     develop <-.->|Their PR's| develop_sometwo
-
-
 
     style main stroke:red,color:red
     style develop stroke:green,color:green
