@@ -6,7 +6,7 @@ Siehe auch: [SAMSON-Firmwareübersicht und Handbücher](https://leusch.samsongro
 
 ## **1. Dokumentierte Regler und Untermodelle**
 
-Die Firmwarestände beziehen sich auf die neuesten Handbuchversionen, die ich nachweisen konnte.
+Die Firmwarestände beziehen sich auf die neuesten Handbuchversionen.
 
 | Reglertyp  | Untermodell         | Unterscheidungsmerkmale                                            | Firmwarestand |
 | ---------- | ------------------- | ------------------------------------------------------------------ | ----:|
@@ -26,6 +26,8 @@ Die Firmwarestände beziehen sich auf die neuesten Handbuchversionen, die ich na
 
 ## **2. Dokumentierte Firmware-Einschränkungen**
 
+Die Einschränkungen beziehen sich auf die neuesten Handbuchversionen.
+
 | Modell                  | Firmware             | Einschränkung                                                                                |
 | ----------------------- | -------------------- | -------------------------------------------------------------------------------------------- |
 | **5573-110x / 5573-11** | 3.06.xx              | Explizit nicht funktionsfähig                                                                |
@@ -37,6 +39,8 @@ Die Firmwarestände beziehen sich auf die neuesten Handbuchversionen, die ich na
 | **5575-002x**           | Gerätebus-Funktionen | Hardwarebedingt nicht nutzbar, unabhängig vom Firmwarestand                                  |
 
 ## **3. Konsolidierte Firmware-Änderungshistorie**
+
+Die Historie wurde aus den die neuesten Handbuchversionen zusammengetragen und konsolidiert.
 
 | Neue Version | Vorgänger | Liste der Änderungen |
 |:---|:---|:---|
